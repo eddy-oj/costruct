@@ -1,0 +1,326 @@
+.admin-traffic__ranges {
+  display: flex;
+  gap: 4px;
+  padding: 3px;
+  border: 1px solid var(--admin-border);
+  border-radius: 9px;
+}
+
+.admin-traffic__ranges button {
+  padding: 6px 11px;
+  border: 0;
+  border-radius: 6px;
+  color: var(--admin-muted);
+  background: transparent;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.admin-traffic__ranges button[aria-pressed="true"] {
+  color: var(--admin-on-accent);
+  background: var(--admin-accent);
+  font-weight: 700;
+}
+
+.admin-traffic .admin-traffic__tiles article strong {
+  font-size: 28px;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+  text-transform: none;
+}
+
+.admin-traffic__chart {
+  margin: 18px 0 0;
+  padding: 16px;
+  border: 1px solid var(--admin-border);
+  border-radius: 9px;
+  background: var(--admin-surface-raised);
+}
+
+.admin-traffic__chart figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px 16px;
+  margin-bottom: 14px;
+}
+
+.admin-traffic__chart figcaption strong {
+  color: var(--admin-text);
+  font-size: 14px;
+}
+
+.admin-traffic__chart figcaption span {
+  color: var(--admin-muted);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.admin-traffic__plot {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 8px;
+  height: 180px;
+}
+
+.admin-traffic__axis {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: var(--admin-subtle);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.admin-traffic__bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+  border-bottom: 1px solid var(--admin-border-strong);
+  list-style: none;
+}
+
+/* The hit target is the whole column, so short bars are still easy to hover. */
+.admin-traffic__bars li {
+  display: flex;
+  flex: 1 1 0;
+  align-items: flex-end;
+  height: 100%;
+  min-width: 0;
+  cursor: default;
+}
+
+.admin-traffic__bars li:focus-visible {
+  outline: 2px solid var(--admin-accent);
+  outline-offset: 1px;
+}
+
+.admin-traffic__bars i {
+  width: 100%;
+  border-radius: 4px 4px 0 0;
+  background: var(--admin-accent);
+  opacity: .82;
+}
+
+.admin-traffic__bars li.is-active i {
+  opacity: 1;
+}
+
+.admin-traffic__bars li.is-active {
+  background: var(--admin-accent-surface);
+}
+
+.admin-traffic__dates {
+  display: flex;
+  gap: 2px;
+  margin-top: 6px;
+  padding-left: calc(8px + 2ch);
+  color: var(--admin-subtle);
+  font-size: 11px;
+}
+
+.admin-traffic__dates span {
+  flex: 1 1 0;
+  min-width: 0;
+  overflow: visible;
+  white-space: nowrap;
+}
+
+.admin-traffic__dates span:last-child {
+  direction: rtl;
+}
+
+.admin-traffic__chart details {
+  margin-top: 12px;
+  color: var(--admin-muted);
+  font-size: 13px;
+}
+
+.admin-traffic__chart details summary {
+  cursor: pointer;
+}
+
+.admin-traffic .admin-traffic__tables {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+}
+
+.admin-traffic table {
+  width: 100%;
+  border-collapse: collapse;
+  color: var(--admin-text);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.admin-traffic__table caption {
+  padding-bottom: 8px;
+  color: var(--admin-muted);
+  font-size: 13px;
+  font-weight: 700;
+  text-align: left;
+}
+
+.admin-traffic table :is(th, td) {
+  padding: 7px 8px;
+  border-bottom: 1px solid var(--admin-border);
+  text-align: right;
+}
+
+.admin-traffic table :is(thead th, tbody th) {
+  font-weight: 600;
+}
+
+.admin-traffic table thead th {
+  color: var(--admin-subtle);
+  font-size: 12px;
+}
+
+.admin-traffic table :is(th:first-child, td[colspan]) {
+  text-align: left;
+}
+
+.admin-traffic__note {
+  margin: 16px 0 0;
+  color: var(--admin-muted);
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .admin-traffic .admin-traffic__tables {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .admin-traffic .admin-traffic__tiles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .admin-operations.admin-traffic > header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+.admin-traffic__consent-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin: 14px 0 0;
+  color: var(--admin-muted);
+  font-size: 13px;
+}
+
+.admin-traffic__consent-summary div {
+  display: flex;
+  gap: 8px;
+}
+
+.admin-traffic__consent-summary dd {
+  margin: 0;
+  color: var(--admin-text);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.admin-traffic__visitors {
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid var(--admin-border);
+}
+
+.admin-traffic__visitors > header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px 20px;
+  margin-bottom: 12px;
+}
+
+.admin-traffic__visitors h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.admin-traffic__visitors header p {
+  margin: 4px 0 0;
+  color: var(--admin-muted);
+  font-size: 13px;
+}
+
+.admin-traffic__filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.admin-traffic__filters label {
+  display: grid;
+  gap: 4px;
+  color: var(--admin-muted);
+  font-size: 12px;
+}
+
+.admin-traffic__filters :is(select, input[type="search"]) {
+  min-width: 150px;
+  padding: 6px 8px;
+  border: 1px solid var(--admin-border);
+  border-radius: 7px;
+  color: var(--admin-text);
+  background: var(--admin-surface-raised);
+  font-size: 13px;
+}
+
+.admin-traffic__filters .admin-traffic__check {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-bottom: 6px;
+}
+
+.admin-traffic__log {
+  overflow-x: auto;
+}
+
+.admin-traffic__log table :is(th, td) {
+  text-align: left;
+  white-space: nowrap;
+  vertical-align: top;
+}
+
+.admin-traffic__log small {
+  display: block;
+  color: var(--admin-muted);
+  font-size: 11px;
+}
+
+.admin-traffic__log code {
+  font-size: 12px;
+}
+
+.admin-traffic__consent {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--admin-border);
+  font-size: 12px;
+}
+
+.admin-traffic__consent.is-granted {
+  border-color: var(--admin-accent);
+}
+
+.admin-traffic__pager {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 10px;
+  color: var(--admin-muted);
+  font-size: 13px;
+}

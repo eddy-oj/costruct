@@ -1,0 +1,9081 @@
+{
+  "license": "CC BY 4.0 — United Nations Economic Commission for Europe",
+  "retrieved": "2026-09-14",
+  "units": [
+    {
+      "code": "A1",
+      "name": "15 °C calorie",
+      "symbol": "cal₁₅"
+    },
+    {
+      "code": "M36",
+      "name": "30-day month",
+      "symbol": ""
+    },
+    {
+      "code": "A59",
+      "name": "8-part cloud cover",
+      "symbol": ""
+    },
+    {
+      "code": "84",
+      "name": "A unit of pressure defining the number of kilopounds force per square inch. Use kip per square inch (common code N20).",
+      "symbol": "klbf/in²"
+    },
+    {
+      "code": "AL",
+      "name": "access line",
+      "symbol": ""
+    },
+    {
+      "code": "E50",
+      "name": "accounting unit",
+      "symbol": ""
+    },
+    {
+      "code": "ACR",
+      "name": "acre",
+      "symbol": "acre"
+    },
+    {
+      "code": "M67",
+      "name": "acre-foot (based on U.S. survey foot)",
+      "symbol": "acre-ft (US survey)"
+    },
+    {
+      "code": "E25",
+      "name": "active unit",
+      "symbol": ""
+    },
+    {
+      "code": "ACT",
+      "name": "activity",
+      "symbol": ""
+    },
+    {
+      "code": "M37",
+      "name": "actual/360",
+      "symbol": ""
+    },
+    {
+      "code": "AH",
+      "name": "additional minute",
+      "symbol": ""
+    },
+    {
+      "code": "MD",
+      "name": "air dry metric ton",
+      "symbol": ""
+    },
+    {
+      "code": "E28",
+      "name": "air dry ton",
+      "symbol": ""
+    },
+    {
+      "code": "ASM",
+      "name": "alcoholic strength by mass",
+      "symbol": ""
+    },
+    {
+      "code": "ASU",
+      "name": "alcoholic strength by volume",
+      "symbol": ""
+    },
+    {
+      "code": "AWG",
+      "name": "american wire gauge",
+      "symbol": "AWG"
+    },
+    {
+      "code": "AMP",
+      "name": "ampere",
+      "symbol": "A"
+    },
+    {
+      "code": "AMH",
+      "name": "ampere hour",
+      "symbol": "A·h"
+    },
+    {
+      "code": "N95",
+      "name": "ampere minute",
+      "symbol": "A·min"
+    },
+    {
+      "code": "A2",
+      "name": "ampere per centimetre",
+      "symbol": "A/cm"
+    },
+    {
+      "code": "H31",
+      "name": "ampere per kilogram",
+      "symbol": "A/kg"
+    },
+    {
+      "code": "AE",
+      "name": "ampere per metre",
+      "symbol": "A/m"
+    },
+    {
+      "code": "A3",
+      "name": "ampere per millimetre",
+      "symbol": "A/mm"
+    },
+    {
+      "code": "N93",
+      "name": "ampere per pascal",
+      "symbol": "A/Pa"
+    },
+    {
+      "code": "A4",
+      "name": "ampere per square centimetre",
+      "symbol": "A/cm²"
+    },
+    {
+      "code": "A41",
+      "name": "ampere per square metre",
+      "symbol": "A/m²"
+    },
+    {
+      "code": "A6",
+      "name": "ampere per square metre kelvin squared",
+      "symbol": "A/(m²·K²)"
+    },
+    {
+      "code": "A7",
+      "name": "ampere per square millimetre",
+      "symbol": "A/mm²"
+    },
+    {
+      "code": "A8",
+      "name": "ampere second",
+      "symbol": "A·s"
+    },
+    {
+      "code": "A5",
+      "name": "ampere square metre",
+      "symbol": "A·m²"
+    },
+    {
+      "code": "A10",
+      "name": "ampere square metre per joule second",
+      "symbol": "A·m²/(J·s)"
+    },
+    {
+      "code": "H32",
+      "name": "ampere squared second",
+      "symbol": "A²·s"
+    },
+    {
+      "code": "A11",
+      "name": "angstrom",
+      "symbol": "Å"
+    },
+    {
+      "code": "AQ",
+      "name": "anti-hemophilic factor (AHF) unit",
+      "symbol": ""
+    },
+    {
+      "code": "ARE",
+      "name": "are",
+      "symbol": "a"
+    },
+    {
+      "code": "AY",
+      "name": "assembly",
+      "symbol": ""
+    },
+    {
+      "code": "AS",
+      "name": "assortment",
+      "symbol": ""
+    },
+    {
+      "code": "A12",
+      "name": "astronomical unit",
+      "symbol": "ua"
+    },
+    {
+      "code": "H48",
+      "name": "attofarad",
+      "symbol": "aF"
+    },
+    {
+      "code": "A13",
+      "name": "attojoule",
+      "symbol": "aJ"
+    },
+    {
+      "code": "AI",
+      "name": "average minute per call",
+      "symbol": ""
+    },
+    {
+      "code": "AA",
+      "name": "ball",
+      "symbol": ""
+    },
+    {
+      "code": "BAR",
+      "name": "bar [unit of pressure]",
+      "symbol": "bar"
+    },
+    {
+      "code": "F92",
+      "name": "bar cubic metre per second",
+      "symbol": "bar·m³/s"
+    },
+    {
+      "code": "F91",
+      "name": "bar litre per second",
+      "symbol": "bar·l/s"
+    },
+    {
+      "code": "J56",
+      "name": "bar per bar",
+      "symbol": "bar/bar"
+    },
+    {
+      "code": "F81",
+      "name": "bar per kelvin",
+      "symbol": "bar/K"
+    },
+    {
+      "code": "A14",
+      "name": "barn",
+      "symbol": "b"
+    },
+    {
+      "code": "A15",
+      "name": "barn per electronvolt",
+      "symbol": "b/eV"
+    },
+    {
+      "code": "A17",
+      "name": "barn per steradian",
+      "symbol": "b/sr"
+    },
+    {
+      "code": "A16",
+      "name": "barn per steradian electronvolt",
+      "symbol": "b/(sr·eV)"
+    },
+    {
+      "code": "J57",
+      "name": "barrel (UK petroleum)",
+      "symbol": "bbl (UK liq.)"
+    },
+    {
+      "code": "J59",
+      "name": "barrel (UK petroleum) per day",
+      "symbol": "bbl (UK liq.)/d"
+    },
+    {
+      "code": "J60",
+      "name": "barrel (UK petroleum) per hour",
+      "symbol": "bbl (UK liq.)/h"
+    },
+    {
+      "code": "J58",
+      "name": "barrel (UK petroleum) per minute",
+      "symbol": "bbl (UK liq.)/min"
+    },
+    {
+      "code": "J61",
+      "name": "barrel (UK petroleum) per second",
+      "symbol": "bbl (UK liq.)/s"
+    },
+    {
+      "code": "J62",
+      "name": "barrel (US petroleum) per hour",
+      "symbol": "bbl (US)/h"
+    },
+    {
+      "code": "J63",
+      "name": "barrel (US petroleum) per second",
+      "symbol": "bbl (US)/s"
+    },
+    {
+      "code": "BLL",
+      "name": "barrel (US)",
+      "symbol": "barrel (US)"
+    },
+    {
+      "code": "B1",
+      "name": "barrel (US) per day",
+      "symbol": ""
+    },
+    {
+      "code": "5A",
+      "name": "barrel (US) per minute",
+      "symbol": "barrel (US)/min"
+    },
+    {
+      "code": "B4",
+      "name": "barrel, imperial",
+      "symbol": ""
+    },
+    {
+      "code": "BB",
+      "name": "base box",
+      "symbol": ""
+    },
+    {
+      "code": "5B",
+      "name": "batch",
+      "symbol": ""
+    },
+    {
+      "code": "B3",
+      "name": "batting pound",
+      "symbol": ""
+    },
+    {
+      "code": "J38",
+      "name": "baud",
+      "symbol": ""
+    },
+    {
+      "code": "BPM",
+      "name": "beats per minute",
+      "symbol": ""
+    },
+    {
+      "code": "M19",
+      "name": "Beaufort",
+      "symbol": ""
+    },
+    {
+      "code": "BQL",
+      "name": "becquerel",
+      "symbol": "Bq"
+    },
+    {
+      "code": "A19",
+      "name": "becquerel per cubic metre",
+      "symbol": "Bq/m³"
+    },
+    {
+      "code": "A18",
+      "name": "becquerel per kilogram",
+      "symbol": "Bq/kg"
+    },
+    {
+      "code": "M72",
+      "name": "bel",
+      "symbol": "B"
+    },
+    {
+      "code": "P43",
+      "name": "bel per metre",
+      "symbol": "B/m"
+    },
+    {
+      "code": "H82",
+      "name": "big point",
+      "symbol": ""
+    },
+    {
+      "code": "BIL",
+      "name": "billion (EUR)",
+      "symbol": ""
+    },
+    {
+      "code": "N96",
+      "name": "biot",
+      "symbol": "Bi"
+    },
+    {
+      "code": "A99",
+      "name": "bit",
+      "symbol": ""
+    },
+    {
+      "code": "F01",
+      "name": "bit per cubic metre",
+      "symbol": ""
+    },
+    {
+      "code": "E88",
+      "name": "bit per metre",
+      "symbol": ""
+    },
+    {
+      "code": "B10",
+      "name": "bit per second",
+      "symbol": ""
+    },
+    {
+      "code": "E89",
+      "name": "bit per square metre",
+      "symbol": ""
+    },
+    {
+      "code": "H21",
+      "name": "blank",
+      "symbol": ""
+    },
+    {
+      "code": "BFT",
+      "name": "board foot",
+      "symbol": ""
+    },
+    {
+      "code": "D63",
+      "name": "book",
+      "symbol": ""
+    },
+    {
+      "code": "BHP",
+      "name": "brake horse power",
+      "symbol": "BHP"
+    },
+    {
+      "code": "N66",
+      "name": "British thermal unit (39 ºF)",
+      "symbol": "Btu (39 ºF)"
+    },
+    {
+      "code": "N67",
+      "name": "British thermal unit (59 ºF)",
+      "symbol": "Btu (59 ºF)"
+    },
+    {
+      "code": "N68",
+      "name": "British thermal unit (60 ºF)",
+      "symbol": "Btu (60 ºF)"
+    },
+    {
+      "code": "BTU",
+      "name": "British thermal unit (international table)",
+      "symbol": "BtuIT"
+    },
+    {
+      "code": "J40",
+      "name": "British thermal unit (international table) foot per hour square foot degree Fahrenheit",
+      "symbol": "BtuIT·ft/(h·ft²·°F)"
+    },
+    {
+      "code": "J41",
+      "name": "British thermal unit (international table) inch per hour square foot degree Fahrenheit",
+      "symbol": "BtuIT·in/(h·ft²·°F)"
+    },
+    {
+      "code": "J42",
+      "name": "British thermal unit (international table) inch per second square foot degree Fahrenheit",
+      "symbol": "BtuIT·in/(s·ft²·°F)"
+    },
+    {
+      "code": "N58",
+      "name": "British thermal unit (international table) per cubic foot",
+      "symbol": "BtuIT/ft³"
+    },
+    {
+      "code": "N60",
+      "name": "British thermal unit (international table) per degree Fahrenheit",
+      "symbol": "BtuIT/ºF"
+    },
+    {
+      "code": "N62",
+      "name": "British thermal unit (international table) per degree Rankine",
+      "symbol": "BtuIT/ºR"
+    },
+    {
+      "code": "2I",
+      "name": "British thermal unit (international table) per hour",
+      "symbol": "BtuIT/h"
+    },
+    {
+      "code": "N74",
+      "name": "British thermal unit (international table) per hour square foot degree Fahrenheit",
+      "symbol": "BtuIT/(h·ft²·ºF)"
+    },
+    {
+      "code": "A23",
+      "name": "British thermal unit (international table) per hour square foot degree Rankine",
+      "symbol": "BtuIT/(h·ft²·°R)"
+    },
+    {
+      "code": "J44",
+      "name": "British thermal unit (international table) per minute",
+      "symbol": "BtuIT/min"
+    },
+    {
+      "code": "AZ",
+      "name": "British thermal unit (international table) per pound",
+      "symbol": "BtuIT/lb"
+    },
+    {
+      "code": "J43",
+      "name": "British thermal unit (international table) per pound degree Fahrenheit",
+      "symbol": "BtuIT/(lb·°F)"
+    },
+    {
+      "code": "A21",
+      "name": "British thermal unit (international table) per pound degree Rankine",
+      "symbol": "Btu/IT(lb·°R)"
+    },
+    {
+      "code": "J45",
+      "name": "British thermal unit (international table) per second",
+      "symbol": "BtuIT/s"
+    },
+    {
+      "code": "A22",
+      "name": "British thermal unit (international table) per second foot degree Rankine",
+      "symbol": "BtuIT/(s·ft·°R)"
+    },
+    {
+      "code": "N76",
+      "name": "British thermal unit (international table) per second square foot degree Fahrenheit",
+      "symbol": "BtuIT/(s·ft²·ºF)"
+    },
+    {
+      "code": "A20",
+      "name": "British thermal unit (international table) per second square foot degree Rankine",
+      "symbol": "BtuIT/(s·ft²·°R)"
+    },
+    {
+      "code": "P37",
+      "name": "British thermal unit (international table) per square foot",
+      "symbol": "BtuIT/ft²"
+    },
+    {
+      "code": "N50",
+      "name": "British thermal unit (international table) per square foot hour",
+      "symbol": "BtuIT/(ft²·h)"
+    },
+    {
+      "code": "N53",
+      "name": "British thermal unit (international table) per square foot second",
+      "symbol": "BtuIT/(ft²·s)"
+    },
+    {
+      "code": "N55",
+      "name": "British thermal unit (international table) per square inch second",
+      "symbol": "BtuIT/(in²·s)"
+    },
+    {
+      "code": "J39",
+      "name": "British thermal unit (mean)",
+      "symbol": "Btu"
+    },
+    {
+      "code": "J46",
+      "name": "British thermal unit (thermochemical) foot per hour square foot degree Fahrenheit",
+      "symbol": "Btuth·ft/(h·ft²·°F)"
+    },
+    {
+      "code": "J48",
+      "name": "British thermal unit (thermochemical) inch per hour square foot degree Fahrenheit",
+      "symbol": "Btuth·in/(h·ft²·°F)"
+    },
+    {
+      "code": "J49",
+      "name": "British thermal unit (thermochemical) inch per second square foot degree Fahrenheit",
+      "symbol": "Btuth·in/(s·ft²·°F)"
+    },
+    {
+      "code": "N59",
+      "name": "British thermal unit (thermochemical) per cubic foot",
+      "symbol": "Btuth/ft³"
+    },
+    {
+      "code": "N61",
+      "name": "British thermal unit (thermochemical) per degree Fahrenheit",
+      "symbol": "Btuth/ºF"
+    },
+    {
+      "code": "N63",
+      "name": "British thermal unit (thermochemical) per degree Rankine",
+      "symbol": "Btuth/ºR"
+    },
+    {
+      "code": "J47",
+      "name": "British thermal unit (thermochemical) per hour",
+      "symbol": "Btuth/h"
+    },
+    {
+      "code": "N75",
+      "name": "British thermal unit (thermochemical) per hour square foot degree Fahrenheit",
+      "symbol": "Btuth/(h·ft²·ºF)"
+    },
+    {
+      "code": "J51",
+      "name": "British thermal unit (thermochemical) per minute",
+      "symbol": "Btuth/min"
+    },
+    {
+      "code": "N73",
+      "name": "British thermal unit (thermochemical) per pound",
+      "symbol": "Btuth/lb"
+    },
+    {
+      "code": "J50",
+      "name": "British thermal unit (thermochemical) per pound degree Fahrenheit",
+      "symbol": "Btuth/(lb·°F)"
+    },
+    {
+      "code": "N64",
+      "name": "British thermal unit (thermochemical) per pound degree Rankine",
+      "symbol": "(Btuth/°R)/lb"
+    },
+    {
+      "code": "J52",
+      "name": "British thermal unit (thermochemical) per second",
+      "symbol": "Btuth/s"
+    },
+    {
+      "code": "N77",
+      "name": "British thermal unit (thermochemical) per second square foot degree Fahrenheit",
+      "symbol": "Btuth/(s·ft²·ºF)"
+    },
+    {
+      "code": "P38",
+      "name": "British thermal unit (thermochemical) per square foot",
+      "symbol": "Btuth/ft²"
+    },
+    {
+      "code": "N51",
+      "name": "British thermal unit (thermochemical) per square foot hour",
+      "symbol": "Btuth/(ft²·h)"
+    },
+    {
+      "code": "N52",
+      "name": "British thermal unit (thermochemical) per square foot minute",
+      "symbol": "Btuth/(ft²·min)"
+    },
+    {
+      "code": "N54",
+      "name": "British thermal unit (thermochemical) per square foot second",
+      "symbol": "Btuth/(ft²·s)"
+    },
+    {
+      "code": "AB",
+      "name": "bulk pack",
+      "symbol": ""
+    },
+    {
+      "code": "BUI",
+      "name": "bushel (UK)",
+      "symbol": "bushel (UK)"
+    },
+    {
+      "code": "J64",
+      "name": "bushel (UK) per day",
+      "symbol": "bu (UK)/d"
+    },
+    {
+      "code": "J65",
+      "name": "bushel (UK) per hour",
+      "symbol": "bu (UK)/h"
+    },
+    {
+      "code": "J66",
+      "name": "bushel (UK) per minute",
+      "symbol": "bu (UK)/min"
+    },
+    {
+      "code": "J67",
+      "name": "bushel (UK) per second",
+      "symbol": "bu (UK)/s"
+    },
+    {
+      "code": "J68",
+      "name": "bushel (US dry) per day",
+      "symbol": "bu (US dry)/d"
+    },
+    {
+      "code": "J69",
+      "name": "bushel (US dry) per hour",
+      "symbol": "bu (US dry)/h"
+    },
+    {
+      "code": "J70",
+      "name": "bushel (US dry) per minute",
+      "symbol": "bu (US dry)/min"
+    },
+    {
+      "code": "J71",
+      "name": "bushel (US dry) per second",
+      "symbol": "bu (US dry)/s"
+    },
+    {
+      "code": "BUA",
+      "name": "bushel (US)",
+      "symbol": "bu (US)"
+    },
+    {
+      "code": "AD",
+      "name": "byte",
+      "symbol": ""
+    },
+    {
+      "code": "P93",
+      "name": "byte per second",
+      "symbol": ""
+    },
+    {
+      "code": "KA",
+      "name": "cake",
+      "symbol": ""
+    },
+    {
+      "code": "C0",
+      "name": "call",
+      "symbol": ""
+    },
+    {
+      "code": "N69",
+      "name": "calorie (20 ºC)",
+      "symbol": "cal₂₀"
+    },
+    {
+      "code": "D70",
+      "name": "calorie (international table)",
+      "symbol": "calIT"
+    },
+    {
+      "code": "D75",
+      "name": "calorie (international table) per gram",
+      "symbol": "calIT/g"
+    },
+    {
+      "code": "J76",
+      "name": "calorie (international table) per gram degree Celsius",
+      "symbol": "calIT/(g·°C)"
+    },
+    {
+      "code": "D76",
+      "name": "calorie (international table) per gram kelvin",
+      "symbol": "calIT/(g·K)"
+    },
+    {
+      "code": "D71",
+      "name": "calorie (international table) per second centimetre kelvin",
+      "symbol": "calIT/(s·cm·K)"
+    },
+    {
+      "code": "D72",
+      "name": "calorie (international table) per second square centimetre kelvin",
+      "symbol": "calIT/(s·cm²·K)"
+    },
+    {
+      "code": "J75",
+      "name": "calorie (mean)",
+      "symbol": "cal"
+    },
+    {
+      "code": "D35",
+      "name": "calorie (thermochemical)",
+      "symbol": "calth"
+    },
+    {
+      "code": "J78",
+      "name": "calorie (thermochemical) per centimetre second degree Celsius",
+      "symbol": "calth/(cm·s·°C)"
+    },
+    {
+      "code": "B36",
+      "name": "calorie (thermochemical) per gram",
+      "symbol": "calth/g"
+    },
+    {
+      "code": "J79",
+      "name": "calorie (thermochemical) per gram degree Celsius",
+      "symbol": "calth/(g·°C)"
+    },
+    {
+      "code": "D37",
+      "name": "calorie (thermochemical) per gram kelvin",
+      "symbol": "calth/(g·K)"
+    },
+    {
+      "code": "J81",
+      "name": "calorie (thermochemical) per minute",
+      "symbol": "calth/min"
+    },
+    {
+      "code": "J82",
+      "name": "calorie (thermochemical) per second",
+      "symbol": "calth/s"
+    },
+    {
+      "code": "D38",
+      "name": "calorie (thermochemical) per second centimetre kelvin",
+      "symbol": "calth/(s·cm·K)"
+    },
+    {
+      "code": "D39",
+      "name": "calorie (thermochemical) per second square centimetre kelvin",
+      "symbol": "calth/(s·cm²·K)"
+    },
+    {
+      "code": "P39",
+      "name": "calorie (thermochemical) per square centimetre",
+      "symbol": "calth/cm²"
+    },
+    {
+      "code": "N56",
+      "name": "calorie (thermochemical) per square centimetre minute",
+      "symbol": "calth/(cm²·min)"
+    },
+    {
+      "code": "N57",
+      "name": "calorie (thermochemical) per square centimetre second",
+      "symbol": "calth/(cm²·s)"
+    },
+    {
+      "code": "CDL",
+      "name": "candela",
+      "symbol": "cd"
+    },
+    {
+      "code": "P32",
+      "name": "candela per square foot",
+      "symbol": "cd/ft²"
+    },
+    {
+      "code": "P28",
+      "name": "candela per square inch",
+      "symbol": "cd/in²"
+    },
+    {
+      "code": "A24",
+      "name": "candela per square metre",
+      "symbol": "cd/m²"
+    },
+    {
+      "code": "CG",
+      "name": "card",
+      "symbol": ""
+    },
+    {
+      "code": "CCT",
+      "name": "carrying capacity in metric ton",
+      "symbol": ""
+    },
+    {
+      "code": "CNT",
+      "name": "cental (UK)",
+      "symbol": ""
+    },
+    {
+      "code": "CGM",
+      "name": "centigram",
+      "symbol": "cg"
+    },
+    {
+      "code": "CLT",
+      "name": "centilitre",
+      "symbol": "cl"
+    },
+    {
+      "code": "CMT",
+      "name": "centimetre",
+      "symbol": "cm"
+    },
+    {
+      "code": "J89",
+      "name": "centimetre of mercury",
+      "symbol": "cm Hg"
+    },
+    {
+      "code": "N13",
+      "name": "centimetre of mercury (0 ºC)",
+      "symbol": "cmHg (0 ºC)"
+    },
+    {
+      "code": "N14",
+      "name": "centimetre of water (4 ºC)",
+      "symbol": "cmH₂O (4 °C)"
+    },
+    {
+      "code": "G04",
+      "name": "centimetre per bar",
+      "symbol": "cm/bar"
+    },
+    {
+      "code": "H49",
+      "name": "centimetre per hour",
+      "symbol": "cm/h"
+    },
+    {
+      "code": "F51",
+      "name": "centimetre per kelvin",
+      "symbol": "cm/K"
+    },
+    {
+      "code": "2M",
+      "name": "centimetre per second",
+      "symbol": "cm/s"
+    },
+    {
+      "code": "J85",
+      "name": "centimetre per second bar",
+      "symbol": "(cm/s)/bar"
+    },
+    {
+      "code": "J84",
+      "name": "centimetre per second kelvin",
+      "symbol": "(cm/s)/K"
+    },
+    {
+      "code": "M39",
+      "name": "centimetre per second squared",
+      "symbol": "cm/s²"
+    },
+    {
+      "code": "J72",
+      "name": "centinewton metre",
+      "symbol": "cN·m"
+    },
+    {
+      "code": "C7",
+      "name": "centipoise",
+      "symbol": "cP"
+    },
+    {
+      "code": "J74",
+      "name": "centipoise per bar",
+      "symbol": "cP/bar"
+    },
+    {
+      "code": "J73",
+      "name": "centipoise per kelvin",
+      "symbol": "cP/K"
+    },
+    {
+      "code": "4C",
+      "name": "centistokes",
+      "symbol": "cSt"
+    },
+    {
+      "code": "M49",
+      "name": "chain (based on U.S. survey foot)",
+      "symbol": "ch (US survey)"
+    },
+    {
+      "code": "A25",
+      "name": "cheval vapeur",
+      "symbol": "CV"
+    },
+    {
+      "code": "M47",
+      "name": "circular mil",
+      "symbol": "cmil"
+    },
+    {
+      "code": "J83",
+      "name": "clo",
+      "symbol": "clo"
+    },
+    {
+      "code": "C9",
+      "name": "coil group",
+      "symbol": ""
+    },
+    {
+      "code": "L95",
+      "name": "common year",
+      "symbol": "y (365 days)"
+    },
+    {
+      "code": "CTG",
+      "name": "content gram",
+      "symbol": ""
+    },
+    {
+      "code": "CTN",
+      "name": "content ton (metric)",
+      "symbol": ""
+    },
+    {
+      "code": "H78",
+      "name": "conventional centimetre of water",
+      "symbol": "cm H₂O"
+    },
+    {
+      "code": "N23",
+      "name": "conventional metre of water",
+      "symbol": "mH₂O"
+    },
+    {
+      "code": "HN",
+      "name": "conventional millimetre of mercury",
+      "symbol": "mm Hg"
+    },
+    {
+      "code": "HP",
+      "name": "conventional millimetre of water",
+      "symbol": "mm H₂O"
+    },
+    {
+      "code": "WCD",
+      "name": "cord",
+      "symbol": ""
+    },
+    {
+      "code": "M68",
+      "name": "cord (128 ft3)",
+      "symbol": "cord"
+    },
+    {
+      "code": "COU",
+      "name": "coulomb",
+      "symbol": "C"
+    },
+    {
+      "code": "A26",
+      "name": "coulomb metre",
+      "symbol": "C·m"
+    },
+    {
+      "code": "A27",
+      "name": "coulomb metre squared per volt",
+      "symbol": "C·m²/V"
+    },
+    {
+      "code": "A28",
+      "name": "coulomb per cubic centimetre",
+      "symbol": "C/cm³"
+    },
+    {
+      "code": "A29",
+      "name": "coulomb per cubic metre",
+      "symbol": "C/m³"
+    },
+    {
+      "code": "A30",
+      "name": "coulomb per cubic millimetre",
+      "symbol": "C/mm³"
+    },
+    {
+      "code": "CKG",
+      "name": "coulomb per kilogram",
+      "symbol": "C/kg"
+    },
+    {
+      "code": "A31",
+      "name": "coulomb per kilogram second",
+      "symbol": "C/(kg·s)"
+    },
+    {
+      "code": "P10",
+      "name": "coulomb per metre",
+      "symbol": "C/m"
+    },
+    {
+      "code": "A32",
+      "name": "coulomb per mole",
+      "symbol": "C/mol"
+    },
+    {
+      "code": "A33",
+      "name": "coulomb per square centimetre",
+      "symbol": "C/cm²"
+    },
+    {
+      "code": "A34",
+      "name": "coulomb per square metre",
+      "symbol": "C/m²"
+    },
+    {
+      "code": "A35",
+      "name": "coulomb per square millimetre",
+      "symbol": "C/mm²"
+    },
+    {
+      "code": "J53",
+      "name": "coulomb square metre per kilogram",
+      "symbol": "C·m²/kg"
+    },
+    {
+      "code": "B17",
+      "name": "credit",
+      "symbol": ""
+    },
+    {
+      "code": "CMQ",
+      "name": "cubic centimetre",
+      "symbol": "cm³"
+    },
+    {
+      "code": "G94",
+      "name": "cubic centimetre per bar",
+      "symbol": "cm³/bar"
+    },
+    {
+      "code": "J87",
+      "name": "cubic centimetre per cubic metre",
+      "symbol": "cm³/m³"
+    },
+    {
+      "code": "G47",
+      "name": "cubic centimetre per day",
+      "symbol": "cm³/d"
+    },
+    {
+      "code": "G78",
+      "name": "cubic centimetre per day bar",
+      "symbol": "cm³/(d·bar)"
+    },
+    {
+      "code": "G61",
+      "name": "cubic centimetre per day kelvin",
+      "symbol": "cm³/(d·K)"
+    },
+    {
+      "code": "G48",
+      "name": "cubic centimetre per hour",
+      "symbol": "cm³/h"
+    },
+    {
+      "code": "G79",
+      "name": "cubic centimetre per hour bar",
+      "symbol": "cm³/(h·bar)"
+    },
+    {
+      "code": "G62",
+      "name": "cubic centimetre per hour kelvin",
+      "symbol": "cm³/(h·K)"
+    },
+    {
+      "code": "G27",
+      "name": "cubic centimetre per kelvin",
+      "symbol": "cm³/K"
+    },
+    {
+      "code": "G49",
+      "name": "cubic centimetre per minute",
+      "symbol": "cm³/min"
+    },
+    {
+      "code": "G80",
+      "name": "cubic centimetre per minute bar",
+      "symbol": "cm³/(min·bar)"
+    },
+    {
+      "code": "G63",
+      "name": "cubic centimetre per minute kelvin",
+      "symbol": "cm³/(min·K)"
+    },
+    {
+      "code": "A36",
+      "name": "cubic centimetre per mole",
+      "symbol": "cm³/mol"
+    },
+    {
+      "code": "2J",
+      "name": "cubic centimetre per second",
+      "symbol": "cm³/s"
+    },
+    {
+      "code": "G81",
+      "name": "cubic centimetre per second bar",
+      "symbol": "cm³/(s·bar)"
+    },
+    {
+      "code": "G64",
+      "name": "cubic centimetre per second kelvin",
+      "symbol": "cm³/(s·K)"
+    },
+    {
+      "code": "DMA",
+      "name": "cubic decametre",
+      "symbol": "dam³"
+    },
+    {
+      "code": "DMQ",
+      "name": "cubic decimetre",
+      "symbol": "dm³"
+    },
+    {
+      "code": "J91",
+      "name": "cubic decimetre per cubic metre",
+      "symbol": "dm³/m³"
+    },
+    {
+      "code": "J90",
+      "name": "cubic decimetre per day",
+      "symbol": "dm³/d"
+    },
+    {
+      "code": "E92",
+      "name": "cubic decimetre per hour",
+      "symbol": "dm³/h"
+    },
+    {
+      "code": "N28",
+      "name": "cubic decimetre per kilogram",
+      "symbol": "dm³/kg"
+    },
+    {
+      "code": "J92",
+      "name": "cubic decimetre per minute",
+      "symbol": "dm³/min"
+    },
+    {
+      "code": "A37",
+      "name": "cubic decimetre per mole",
+      "symbol": "dm³/mol"
+    },
+    {
+      "code": "J93",
+      "name": "cubic decimetre per second",
+      "symbol": "dm³/s"
+    },
+    {
+      "code": "FTQ",
+      "name": "cubic foot",
+      "symbol": "ft³"
+    },
+    {
+      "code": "K22",
+      "name": "cubic foot per day",
+      "symbol": "ft³/d"
+    },
+    {
+      "code": "K21",
+      "name": "cubic foot per degree Fahrenheit",
+      "symbol": "ft³/°F"
+    },
+    {
+      "code": "2K",
+      "name": "cubic foot per hour",
+      "symbol": "ft³/h"
+    },
+    {
+      "code": "2L",
+      "name": "cubic foot per minute",
+      "symbol": "ft³/min"
+    },
+    {
+      "code": "36",
+      "name": "cubic foot per minute per square foot",
+      "symbol": "ft³/(min/ft²)"
+    },
+    {
+      "code": "N29",
+      "name": "cubic foot per pound",
+      "symbol": "ft³/lb"
+    },
+    {
+      "code": "K23",
+      "name": "cubic foot per psi",
+      "symbol": "ft³/psi"
+    },
+    {
+      "code": "E17",
+      "name": "cubic foot per second",
+      "symbol": ""
+    },
+    {
+      "code": "H19",
+      "name": "cubic hectometre",
+      "symbol": "hm³"
+    },
+    {
+      "code": "INQ",
+      "name": "cubic inch",
+      "symbol": "in³"
+    },
+    {
+      "code": "G56",
+      "name": "cubic inch per hour",
+      "symbol": "in³/h"
+    },
+    {
+      "code": "G57",
+      "name": "cubic inch per minute",
+      "symbol": "in³/min"
+    },
+    {
+      "code": "N30",
+      "name": "cubic inch per pound",
+      "symbol": "in³/lb"
+    },
+    {
+      "code": "G58",
+      "name": "cubic inch per second",
+      "symbol": "in³/s"
+    },
+    {
+      "code": "H20",
+      "name": "cubic kilometre",
+      "symbol": "km³"
+    },
+    {
+      "code": "MTQ",
+      "name": "cubic metre",
+      "symbol": "m³"
+    },
+    {
+      "code": "MQD",
+      "name": "Cubic Metre Day",
+      "symbol": ""
+    },
+    {
+      "code": "MQM",
+      "name": "Cubic Metre Month",
+      "symbol": ""
+    },
+    {
+      "code": "G96",
+      "name": "cubic metre per bar",
+      "symbol": "m³/bar"
+    },
+    {
+      "code": "A38",
+      "name": "cubic metre per coulomb",
+      "symbol": "m³/C"
+    },
+    {
+      "code": "H60",
+      "name": "cubic metre per cubic metre",
+      "symbol": "m³/m³"
+    },
+    {
+      "code": "G52",
+      "name": "cubic metre per day",
+      "symbol": "m³/d"
+    },
+    {
+      "code": "G86",
+      "name": "cubic metre per day bar",
+      "symbol": "m³/(d·bar)"
+    },
+    {
+      "code": "G69",
+      "name": "cubic metre per day kelvin",
+      "symbol": "m³/(d·K)"
+    },
+    {
+      "code": "MQH",
+      "name": "cubic metre per hour",
+      "symbol": "m³/h"
+    },
+    {
+      "code": "G87",
+      "name": "cubic metre per hour bar",
+      "symbol": "m³/(h·bar)"
+    },
+    {
+      "code": "G70",
+      "name": "cubic metre per hour kelvin",
+      "symbol": "m³/(h·K)"
+    },
+    {
+      "code": "G29",
+      "name": "cubic metre per kelvin",
+      "symbol": "m³/K"
+    },
+    {
+      "code": "A39",
+      "name": "cubic metre per kilogram",
+      "symbol": "m³/kg"
+    },
+    {
+      "code": "G53",
+      "name": "cubic metre per minute",
+      "symbol": "m³/min"
+    },
+    {
+      "code": "G88",
+      "name": "cubic metre per minute bar",
+      "symbol": "m³/(min·bar)"
+    },
+    {
+      "code": "G71",
+      "name": "cubic metre per minute kelvin",
+      "symbol": "m³/(min·K)"
+    },
+    {
+      "code": "A40",
+      "name": "cubic metre per mole",
+      "symbol": "m³/mol"
+    },
+    {
+      "code": "M71",
+      "name": "cubic metre per pascal",
+      "symbol": "m³/Pa"
+    },
+    {
+      "code": "MQS",
+      "name": "cubic metre per second",
+      "symbol": "m³/s"
+    },
+    {
+      "code": "G89",
+      "name": "cubic metre per second bar",
+      "symbol": "m³/(s·bar)"
+    },
+    {
+      "code": "G72",
+      "name": "cubic metre per second kelvin",
+      "symbol": "m³/(s·K)"
+    },
+    {
+      "code": "N45",
+      "name": "cubic metre per second pascal",
+      "symbol": "(m³/s)/Pa"
+    },
+    {
+      "code": "P87",
+      "name": "cubic metre per second square metre",
+      "symbol": "(m³/s)/m²"
+    },
+    {
+      "code": "MQW",
+      "name": "Cubic Metre Week",
+      "symbol": ""
+    },
+    {
+      "code": "M69",
+      "name": "cubic mile (UK statute)",
+      "symbol": "mi³"
+    },
+    {
+      "code": "MMQ",
+      "name": "cubic millimetre",
+      "symbol": "mm³"
+    },
+    {
+      "code": "L21",
+      "name": "cubic millimetre per cubic metre",
+      "symbol": "mm³/m³"
+    },
+    {
+      "code": "YDQ",
+      "name": "cubic yard",
+      "symbol": "yd³"
+    },
+    {
+      "code": "M12",
+      "name": "cubic yard per day",
+      "symbol": "yd³/d"
+    },
+    {
+      "code": "M11",
+      "name": "cubic yard per degree Fahrenheit",
+      "symbol": "yd³/°F"
+    },
+    {
+      "code": "M13",
+      "name": "cubic yard per hour",
+      "symbol": "yd³/h"
+    },
+    {
+      "code": "M15",
+      "name": "cubic yard per minute",
+      "symbol": "yd³/min"
+    },
+    {
+      "code": "M14",
+      "name": "cubic yard per psi",
+      "symbol": "yd³/psi"
+    },
+    {
+      "code": "M16",
+      "name": "cubic yard per second",
+      "symbol": "yd³/s"
+    },
+    {
+      "code": "G21",
+      "name": "cup [unit of volume]",
+      "symbol": "cup (US)"
+    },
+    {
+      "code": "CUR",
+      "name": "curie",
+      "symbol": "Ci"
+    },
+    {
+      "code": "A42",
+      "name": "curie per kilogram",
+      "symbol": "Ci/kg"
+    },
+    {
+      "code": "B7",
+      "name": "cycle",
+      "symbol": ""
+    },
+    {
+      "code": "DAY",
+      "name": "day",
+      "symbol": "d"
+    },
+    {
+      "code": "A43",
+      "name": "deadweight tonnage",
+      "symbol": ""
+    },
+    {
+      "code": "DEC",
+      "name": "decade",
+      "symbol": ""
+    },
+    {
+      "code": "P41",
+      "name": "decade (logarithmic)",
+      "symbol": "dec"
+    },
+    {
+      "code": "DJ",
+      "name": "decagram",
+      "symbol": "dag"
+    },
+    {
+      "code": "A44",
+      "name": "decalitre",
+      "symbol": "dal"
+    },
+    {
+      "code": "A45",
+      "name": "decametre",
+      "symbol": "dam"
+    },
+    {
+      "code": "H75",
+      "name": "decapascal",
+      "symbol": "daPa"
+    },
+    {
+      "code": "DAA",
+      "name": "decare",
+      "symbol": "daa"
+    },
+    {
+      "code": "2N",
+      "name": "decibel",
+      "symbol": "dB"
+    },
+    {
+      "code": "H51",
+      "name": "decibel per kilometre",
+      "symbol": "dB/km"
+    },
+    {
+      "code": "H52",
+      "name": "decibel per metre",
+      "symbol": "dB/m"
+    },
+    {
+      "code": "DBW",
+      "name": "Decibel watt",
+      "symbol": ""
+    },
+    {
+      "code": "DBM",
+      "name": "Decibel-milliwatts",
+      "symbol": ""
+    },
+    {
+      "code": "DG",
+      "name": "decigram",
+      "symbol": "dg"
+    },
+    {
+      "code": "DLT",
+      "name": "decilitre",
+      "symbol": "dl"
+    },
+    {
+      "code": "22",
+      "name": "decilitre per gram",
+      "symbol": "dl/g"
+    },
+    {
+      "code": "DMT",
+      "name": "decimetre",
+      "symbol": "dm"
+    },
+    {
+      "code": "DN",
+      "name": "decinewton metre",
+      "symbol": "dN·m"
+    },
+    {
+      "code": "A47",
+      "name": "decitex",
+      "symbol": ""
+    },
+    {
+      "code": "DTN",
+      "name": "decitonne",
+      "symbol": "dt or dtn"
+    },
+    {
+      "code": "DD",
+      "name": "degree [unit of angle]",
+      "symbol": "°"
+    },
+    {
+      "code": "M45",
+      "name": "degree [unit of angle] per second squared",
+      "symbol": "°/s²"
+    },
+    {
+      "code": "J13",
+      "name": "degree API",
+      "symbol": ""
+    },
+    {
+      "code": "J17",
+      "name": "degree Balling",
+      "symbol": ""
+    },
+    {
+      "code": "J14",
+      "name": "degree Baume (origin scale)",
+      "symbol": ""
+    },
+    {
+      "code": "J15",
+      "name": "degree Baume (US heavy)",
+      "symbol": ""
+    },
+    {
+      "code": "J16",
+      "name": "degree Baume (US light)",
+      "symbol": ""
+    },
+    {
+      "code": "J18",
+      "name": "degree Brix",
+      "symbol": ""
+    },
+    {
+      "code": "CEL",
+      "name": "degree Celsius",
+      "symbol": "°C"
+    },
+    {
+      "code": "F60",
+      "name": "degree Celsius per bar",
+      "symbol": "°C/bar"
+    },
+    {
+      "code": "H12",
+      "name": "degree Celsius per hour",
+      "symbol": "°C/h"
+    },
+    {
+      "code": "E98",
+      "name": "degree Celsius per kelvin",
+      "symbol": "°C/K"
+    },
+    {
+      "code": "H13",
+      "name": "degree Celsius per minute",
+      "symbol": "°C/min"
+    },
+    {
+      "code": "H14",
+      "name": "degree Celsius per second",
+      "symbol": "°C/s"
+    },
+    {
+      "code": "E10",
+      "name": "degree day",
+      "symbol": ""
+    },
+    {
+      "code": "FAH",
+      "name": "degree Fahrenheit",
+      "symbol": "°F"
+    },
+    {
+      "code": "N84",
+      "name": "degree Fahrenheit hour per British thermal unit (international table)",
+      "symbol": "ºF/(BtuIT/h)"
+    },
+    {
+      "code": "N85",
+      "name": "degree Fahrenheit hour per British thermal unit (thermochemical)",
+      "symbol": "ºF/(Btuth/h)"
+    },
+    {
+      "code": "J22",
+      "name": "degree Fahrenheit hour square foot per British thermal unit (international table)",
+      "symbol": "°F·h·ft²/BtuIT"
+    },
+    {
+      "code": "N88",
+      "name": "degree Fahrenheit hour square foot per British thermal unit (international table) inch",
+      "symbol": "ºF·h·ft²/(BtuIT·in)"
+    },
+    {
+      "code": "J19",
+      "name": "degree Fahrenheit hour square foot per British thermal unit (thermochemical)",
+      "symbol": "°F·h·ft²/Btuth"
+    },
+    {
+      "code": "N89",
+      "name": "degree Fahrenheit hour square foot per British thermal unit (thermochemical) inch",
+      "symbol": "ºF·h·ft²/(Btuth·in)"
+    },
+    {
+      "code": "J21",
+      "name": "degree Fahrenheit per bar",
+      "symbol": "°F/bar"
+    },
+    {
+      "code": "J23",
+      "name": "degree Fahrenheit per hour",
+      "symbol": "°F/h"
+    },
+    {
+      "code": "J20",
+      "name": "degree Fahrenheit per kelvin",
+      "symbol": "°F/K"
+    },
+    {
+      "code": "J24",
+      "name": "degree Fahrenheit per minute",
+      "symbol": "°F/min"
+    },
+    {
+      "code": "J25",
+      "name": "degree Fahrenheit per second",
+      "symbol": "°F/s"
+    },
+    {
+      "code": "N86",
+      "name": "degree Fahrenheit second per British thermal unit (international table)",
+      "symbol": "ºF/(BtuIT/s)"
+    },
+    {
+      "code": "N87",
+      "name": "degree Fahrenheit second per British thermal unit (thermochemical)",
+      "symbol": "ºF/(Btuth/s)"
+    },
+    {
+      "code": "J27",
+      "name": "degree Oechsle",
+      "symbol": ""
+    },
+    {
+      "code": "H27",
+      "name": "degree per metre",
+      "symbol": "°/m"
+    },
+    {
+      "code": "E96",
+      "name": "degree per second",
+      "symbol": "°/s"
+    },
+    {
+      "code": "PLA",
+      "name": "degree Plato",
+      "symbol": ""
+    },
+    {
+      "code": "A48",
+      "name": "degree Rankine",
+      "symbol": "°R"
+    },
+    {
+      "code": "J28",
+      "name": "degree Rankine per hour",
+      "symbol": "°R/h"
+    },
+    {
+      "code": "J29",
+      "name": "degree Rankine per minute",
+      "symbol": "°R/min"
+    },
+    {
+      "code": "J30",
+      "name": "degree Rankine per second",
+      "symbol": "°R/s"
+    },
+    {
+      "code": "J31",
+      "name": "degree Twaddell",
+      "symbol": ""
+    },
+    {
+      "code": "M83",
+      "name": "denier",
+      "symbol": "den"
+    },
+    {
+      "code": "A49",
+      "name": "denier",
+      "symbol": ""
+    },
+    {
+      "code": "B19",
+      "name": "digit",
+      "symbol": ""
+    },
+    {
+      "code": "Q25",
+      "name": "dioptre",
+      "symbol": ""
+    },
+    {
+      "code": "DPT",
+      "name": "displacement tonnage",
+      "symbol": ""
+    },
+    {
+      "code": "E27",
+      "name": "dose",
+      "symbol": ""
+    },
+    {
+      "code": "E39",
+      "name": "dots per inch",
+      "symbol": ""
+    },
+    {
+      "code": "DZN",
+      "name": "dozen",
+      "symbol": ""
+    },
+    {
+      "code": "DZP",
+      "name": "dozen pack",
+      "symbol": ""
+    },
+    {
+      "code": "DPR",
+      "name": "dozen pair",
+      "symbol": ""
+    },
+    {
+      "code": "DPC",
+      "name": "dozen piece",
+      "symbol": ""
+    },
+    {
+      "code": "DRL",
+      "name": "dozen roll",
+      "symbol": ""
+    },
+    {
+      "code": "DRI",
+      "name": "dram (UK)",
+      "symbol": ""
+    },
+    {
+      "code": "DRA",
+      "name": "dram (US)",
+      "symbol": ""
+    },
+    {
+      "code": "BLD",
+      "name": "dry barrel (US)",
+      "symbol": "bbl (US)"
+    },
+    {
+      "code": "GLD",
+      "name": "dry gallon (US)",
+      "symbol": "dry gal (US)"
+    },
+    {
+      "code": "PTD",
+      "name": "dry pint (US)",
+      "symbol": "dry pt (US)"
+    },
+    {
+      "code": "DB",
+      "name": "dry pound",
+      "symbol": ""
+    },
+    {
+      "code": "QTD",
+      "name": "dry quart (US)",
+      "symbol": "dry qt (US)"
+    },
+    {
+      "code": "DT",
+      "name": "dry ton",
+      "symbol": ""
+    },
+    {
+      "code": "DU",
+      "name": "dyne",
+      "symbol": "dyn"
+    },
+    {
+      "code": "J94",
+      "name": "dyne centimetre",
+      "symbol": "dyn·cm"
+    },
+    {
+      "code": "M97",
+      "name": "dyne metre",
+      "symbol": "dyn·m"
+    },
+    {
+      "code": "DX",
+      "name": "dyne per centimetre",
+      "symbol": "dyn/cm"
+    },
+    {
+      "code": "D9",
+      "name": "dyne per square centimetre",
+      "symbol": "dyn/cm²"
+    },
+    {
+      "code": "A51",
+      "name": "dyne second per centimetre",
+      "symbol": "dyn·s/cm"
+    },
+    {
+      "code": "A52",
+      "name": "dyne second per centimetre to the fifth power",
+      "symbol": "dyn·s/cm⁵"
+    },
+    {
+      "code": "A50",
+      "name": "dyne second per cubic centimetre",
+      "symbol": "dyn·s/cm³"
+    },
+    {
+      "code": "EA",
+      "name": "each",
+      "symbol": ""
+    },
+    {
+      "code": "EB",
+      "name": "electronic mail box",
+      "symbol": ""
+    },
+    {
+      "code": "A53",
+      "name": "electronvolt",
+      "symbol": "eV"
+    },
+    {
+      "code": "A54",
+      "name": "electronvolt per metre",
+      "symbol": "eV/m"
+    },
+    {
+      "code": "A55",
+      "name": "electronvolt square metre",
+      "symbol": "eV·m²"
+    },
+    {
+      "code": "A56",
+      "name": "electronvolt square metre per kilogram",
+      "symbol": "eV·m²/kg"
+    },
+    {
+      "code": "EQ",
+      "name": "equivalent gallon",
+      "symbol": ""
+    },
+    {
+      "code": "A57",
+      "name": "erg",
+      "symbol": "erg"
+    },
+    {
+      "code": "A58",
+      "name": "erg per centimetre",
+      "symbol": "erg/cm"
+    },
+    {
+      "code": "A60",
+      "name": "erg per cubic centimetre",
+      "symbol": "erg/cm³"
+    },
+    {
+      "code": "A61",
+      "name": "erg per gram",
+      "symbol": "erg/g"
+    },
+    {
+      "code": "A62",
+      "name": "erg per gram second",
+      "symbol": "erg/g·s"
+    },
+    {
+      "code": "A63",
+      "name": "erg per second",
+      "symbol": "erg/s"
+    },
+    {
+      "code": "A64",
+      "name": "erg per second square centimetre",
+      "symbol": "erg/(s·cm²)"
+    },
+    {
+      "code": "A65",
+      "name": "erg per square centimetre second",
+      "symbol": "erg/(cm²·s)"
+    },
+    {
+      "code": "A66",
+      "name": "erg square centimetre",
+      "symbol": "erg·cm²"
+    },
+    {
+      "code": "A67",
+      "name": "erg square centimetre per gram",
+      "symbol": "erg·cm²/g"
+    },
+    {
+      "code": "Q11",
+      "name": "erlang",
+      "symbol": ""
+    },
+    {
+      "code": "E58",
+      "name": "exabit per second",
+      "symbol": ""
+    },
+    {
+      "code": "A68",
+      "name": "exajoule",
+      "symbol": "EJ"
+    },
+    {
+      "code": "E67",
+      "name": "exbibit per cubic metre",
+      "symbol": ""
+    },
+    {
+      "code": "E65",
+      "name": "exbibit per metre",
+      "symbol": ""
+    },
+    {
+      "code": "E66",
+      "name": "exbibit per square metre",
+      "symbol": ""
+    },
+    {
+      "code": "E59",
+      "name": "exbibyte",
+      "symbol": ""
+    },
+    {
+      "code": "FIT",
+      "name": "failures in time",
+      "symbol": ""
+    },
+    {
+      "code": "FAR",
+      "name": "farad",
+      "symbol": "F"
+    },
+    {
+      "code": "H33",
+      "name": "farad per kilometre",
+      "symbol": "F/km"
+    },
+    {
+      "code": "A69",
+      "name": "farad per metre",
+      "symbol": "F/m"
+    },
+    {
+      "code": "AK",
+      "name": "fathom",
+      "symbol": "fth"
+    },
+    {
+      "code": "A70",
+      "name": "femtojoule",
+      "symbol": "fJ"
+    },
+    {
+      "code": "Q32",
+      "name": "femtolitre",
+      "symbol": "fl"
+    },
+    {
+      "code": "A71",
+      "name": "femtometre",
+      "symbol": "fm"
+    },
+    {
+      "code": "FBM",
+      "name": "fibre metre",
+      "symbol": ""
+    },
+    {
+      "code": "P5",
+      "name": "five pack",
+      "symbol": ""
+    },
+    {
+      "code": "1I",
+      "name": "fixed rate",
+      "symbol": ""
+    },
+    {
+      "code": "FL",
+      "name": "flake ton",
+      "symbol": ""
+    },
+    {
+      "code": "OZI",
+      "name": "fluid ounce (UK)",
+      "symbol": "fl oz (UK)"
+    },
+    {
+      "code": "OZA",
+      "name": "fluid ounce (US)",
+      "symbol": "fl oz (US)"
+    },
+    {
+      "code": "FOT",
+      "name": "foot",
+      "symbol": "ft"
+    },
+    {
+      "code": "M51",
+      "name": "foot (U.S. survey)",
+      "symbol": "ft (US survey)"
+    },
+    {
+      "code": "K25",
+      "name": "foot of mercury",
+      "symbol": "ft Hg"
+    },
+    {
+      "code": "K24",
+      "name": "foot of water",
+      "symbol": "ft H₂O"
+    },
+    {
+      "code": "N15",
+      "name": "foot of water (39.2 ºF)",
+      "symbol": "ftH₂O (39,2 ºF)"
+    },
+    {
+      "code": "K13",
+      "name": "foot per degree Fahrenheit",
+      "symbol": "ft/°F"
+    },
+    {
+      "code": "K14",
+      "name": "foot per hour",
+      "symbol": "ft/h"
+    },
+    {
+      "code": "FR",
+      "name": "foot per minute",
+      "symbol": "ft/min"
+    },
+    {
+      "code": "K17",
+      "name": "foot per psi",
+      "symbol": "ft/psi"
+    },
+    {
+      "code": "FS",
+      "name": "foot per second",
+      "symbol": "ft/s"
+    },
+    {
+      "code": "K18",
+      "name": "foot per second degree Fahrenheit",
+      "symbol": "(ft/s)/°F"
+    },
+    {
+      "code": "K19",
+      "name": "foot per second psi",
+      "symbol": "(ft/s)/psi"
+    },
+    {
+      "code": "A73",
+      "name": "foot per second squared",
+      "symbol": "ft/s²"
+    },
+    {
+      "code": "E33",
+      "name": "foot per thousand",
+      "symbol": ""
+    },
+    {
+      "code": "85",
+      "name": "foot pound-force",
+      "symbol": "ft·lbf"
+    },
+    {
+      "code": "K15",
+      "name": "foot pound-force per hour",
+      "symbol": "ft·lbf/h"
+    },
+    {
+      "code": "K16",
+      "name": "foot pound-force per minute",
+      "symbol": "ft·lbf/min"
+    },
+    {
+      "code": "A74",
+      "name": "foot pound-force per second",
+      "symbol": "ft·lbf/s"
+    },
+    {
+      "code": "N46",
+      "name": "foot poundal",
+      "symbol": "ft·pdl"
+    },
+    {
+      "code": "N27",
+      "name": "foot to the fourth power",
+      "symbol": "ft⁴"
+    },
+    {
+      "code": "P27",
+      "name": "footcandle",
+      "symbol": "ftc"
+    },
+    {
+      "code": "P29",
+      "name": "footlambert",
+      "symbol": "ftL"
+    },
+    {
+      "code": "FNU",
+      "name": "Formazin nephelometric unit",
+      "symbol": ""
+    },
+    {
+      "code": "21",
+      "name": "forty foot container",
+      "symbol": ""
+    },
+    {
+      "code": "N94",
+      "name": "franklin",
+      "symbol": "Fr"
+    },
+    {
+      "code": "A75",
+      "name": "freight ton",
+      "symbol": ""
+    },
+    {
+      "code": "H79",
+      "name": "French gauge",
+      "symbol": "Fg"
+    },
+    {
+      "code": "M50",
+      "name": "furlong",
+      "symbol": "fur"
+    },
+    {
+      "code": "A76",
+      "name": "gal",
+      "symbol": "Gal"
+    },
+    {
+      "code": "GLI",
+      "name": "gallon (UK)",
+      "symbol": "gal (UK)"
+    },
+    {
+      "code": "K26",
+      "name": "gallon (UK) per day",
+      "symbol": "gal (UK)/d"
+    },
+    {
+      "code": "K27",
+      "name": "gallon (UK) per hour",
+      "symbol": "gal (UK)/h"
+    },
+    {
+      "code": "K28",
+      "name": "gallon (UK) per second",
+      "symbol": "gal (UK)/s"
+    },
+    {
+      "code": "K30",
+      "name": "gallon (US liquid) per second",
+      "symbol": "gal (US liq.)/s"
+    },
+    {
+      "code": "GLL",
+      "name": "gallon (US)",
+      "symbol": "gal (US)"
+    },
+    {
+      "code": "GB",
+      "name": "gallon (US) per day",
+      "symbol": ""
+    },
+    {
+      "code": "G50",
+      "name": "gallon (US) per hour",
+      "symbol": "gal/h"
+    },
+    {
+      "code": "P12",
+      "name": "gamma",
+      "symbol": "γ"
+    },
+    {
+      "code": "B30",
+      "name": "gibibit",
+      "symbol": ""
+    },
+    {
+      "code": "E71",
+      "name": "gibibit per cubic metre",
+      "symbol": ""
+    },
+    {
+      "code": "E69",
+      "name": "gibibit per metre",
+      "symbol": ""
+    },
+    {
+      "code": "E70",
+      "name": "gibibit per square metre",
+      "symbol": ""
+    },
+    {
+      "code": "E62",
+      "name": "gibibyte",
+      "symbol": ""
+    },
+    {
+      "code": "GBQ",
+      "name": "gigabecquerel",
+      "symbol": "GBq"
+    },
+    {
+      "code": "B68",
+      "name": "gigabit",
+      "symbol": ""
+    },
+    {
+      "code": "B80",
+      "name": "gigabit per second",
+      "symbol": ""
+    },
+    {
+      "code": "E34",
+      "name": "gigabyte",
+      "symbol": ""
+    },
+    {
+      "code": "E68",
+      "name": "gigabyte per second",
+      "symbol": ""
+    },
+    {
+      "code": "A84",
+      "name": "gigacoulomb per cubic metre",
+      "symbol": "GC/m³"
+    },
+    {
+      "code": "A85",
+      "name": "gigaelectronvolt",
+      "symbol": "GeV"
+    },
+    {
+      "code": "A86",
+      "name": "gigahertz",
+      "symbol": "GHz"
+    },
+    {
+      "code": "M18",
+      "name": "gigahertz metre",
+      "symbol": "GHz·m"
+    },
+    {
+      "code": "GV",
+      "name": "gigajoule",
+      "symbol": "GJ"
+    },
+    {
+      "code": "A87",
+      "name": "gigaohm",
+      "symbol": "GΩ"
+    },
+    {
+      "code": "A88",
+      "name": "gigaohm metre",
+      "symbol": "GΩ·m"
+    },
+    {
+      "code": "M26",
+      "name": "gigaohm per metre",
+      "symbol": "GΩ/m"
+    },
+    {
+      "code": "A89",
+      "name": "gigapascal",
+      "symbol": "GPa"
+    },
+    {
+      "code": "A90",
+      "name": "gigawatt",
+      "symbol": "GW"
+    },
+    {
+      "code": "GWH",
+      "name": "gigawatt hour",
+      "symbol": "GW·h"
+    },
+    {
+      "code": "N97",
+      "name": "gilbert",
+      "symbol": "Gi"
+    },
+    {
+      "code": "GII",
+      "name": "gill (UK)",
+      "symbol": ""
+    },
+    {
+      "code": "K32",
+      "name": "gill (UK) per day",
+      "symbol": "gi (UK)/d"
+    },
+    {
+      "code": "K33",
+      "name": "gill (UK) per hour",
+      "symbol": "gi (UK)/h"
+    },
+    {
+      "code": "K34",
+      "name": "gill (UK) per minute",
+      "symbol": "gi (UK)/min"
+    },
+    {
+      "code": "K35",
+      "name": "gill (UK) per second",
+      "symbol": "gi (UK)/s"
+    },
+    {
+      "code": "GIA",
+      "name": "gill (US)",
+      "symbol": ""
+    },
+    {
+      "code": "K36",
+      "name": "gill (US) per day",
+      "symbol": "gi (US)/d"
+    },
+    {
+      "code": "K37",
+      "name": "gill (US) per hour",
+      "symbol": "gi (US)/h"
+    },
+    {
+      "code": "K38",
+      "name": "gill (US) per minute",
+      "symbol": "gi (US)/min"
+    },
+    {
+      "code": "K39",
+      "name": "gill (US) per second",
+      "symbol": "gi (US)/s"
+    },
+    {
+      "code": "A91",
+      "name": "gon",
+      "symbol": "gon"
+    },
+    {
+      "code": "GRN",
+      "name": "grain",
+      "symbol": "gr"
+    },
+    {
+      "code": "K41",
+      "name": "grain per gallon (US)",
+      "symbol": "gr/gal (US)"
+    },
+    {
+      "code": "GRM",
+      "name": "gram",
+      "symbol": "g"
+    },
+    {
+      "code": "M99",
+      "name": "gram centimetre per second",
+      "symbol": "g·(cm/s)"
+    },
+    {
+      "code": "H84",
+      "name": "gram millimetre",
+      "symbol": "g·mm"
+    },
+    {
+      "code": "GFI",
+      "name": "gram of fissile isotope",
+      "symbol": ""
+    },
+    {
+      "code": "F74",
+      "name": "gram per bar",
+      "symbol": "g/bar"
+    },
+    {
+      "code": "N41",
+      "name": "gram per centimetre second",
+      "symbol": "g/(cm·s)"
+    },
+    {
+      "code": "23",
+      "name": "gram per cubic centimetre",
+      "symbol": "g/cm³"
+    },
+    {
+      "code": "G11",
+      "name": "gram per cubic centimetre bar",
+      "symbol": "g/(cm³·bar)"
+    },
+    {
+      "code": "G33",
+      "name": "gram per cubic centimetre kelvin",
+      "symbol": "g/(cm³·K)"
+    },
+    {
+      "code": "F23",
+      "name": "gram per cubic decimetre",
+      "symbol": "g/dm³"
+    },
+    {
+      "code": "G12",
+      "name": "gram per cubic decimetre bar",
+      "symbol": "g/(dm³·bar)"
+    },
+    {
+      "code": "G34",
+      "name": "gram per cubic decimetre kelvin",
+      "symbol": "g/(dm³·K)"
+    },
+    {
+      "code": "A93",
+      "name": "gram per cubic metre",
+      "symbol": "g/m³"
+    },
+    {
+      "code": "G14",
+      "name": "gram per cubic metre bar",
+      "symbol": "g/(m³·bar)"
+    },
+    {
+      "code": "G36",
+      "name": "gram per cubic metre kelvin",
+      "symbol": "g/(m³·K)"
+    },
+    {
+      "code": "F26",
+      "name": "gram per day",
+      "symbol": "g/d"
+    },
+    {
+      "code": "F62",
+      "name": "gram per day bar",
+      "symbol": "g/(d·bar)"
+    },
+    {
+      "code": "F35",
+      "name": "gram per day kelvin",
+      "symbol": "g/(d·K)"
+    },
+    {
+      "code": "F25",
+      "name": "gram per hertz",
+      "symbol": "g/Hz"
+    },
+    {
+      "code": "F27",
+      "name": "gram per hour",
+      "symbol": "g/h"
+    },
+    {
+      "code": "F63",
+      "name": "gram per hour bar",
+      "symbol": "g/(h·bar)"
+    },
+    {
+      "code": "F36",
+      "name": "gram per hour kelvin",
+      "symbol": "g/(h·K)"
+    },
+    {
+      "code": "F14",
+      "name": "gram per kelvin",
+      "symbol": "g/K"
+    },
+    {
+      "code": "GL",
+      "name": "gram per litre",
+      "symbol": "g/l"
+    },
+    {
+      "code": "G13",
+      "name": "gram per litre bar",
+      "symbol": "g/(l·bar)"
+    },
+    {
+      "code": "G35",
+      "name": "gram per litre kelvin",
+      "symbol": "g/(l·K)"
+    },
+    {
+      "code": "GF",
+      "name": "gram per metre (gram per 100 centimetres)",
+      "symbol": "g/m"
+    },
+    {
+      "code": "GJ",
+      "name": "gram per millilitre",
+      "symbol": "g/ml"
+    },
+    {
+      "code": "G15",
+      "name": "gram per millilitre bar",
+      "symbol": "g/(ml·bar)"
+    },
+    {
+      "code": "G37",
+      "name": "gram per millilitre kelvin",
+      "symbol": "g/(ml·K)"
+    },
+    {
+      "code": "H76",
+      "name": "gram per millimetre",
+      "symbol": "g/mm"
+    },
+    {
+      "code": "F28",
+      "name": "gram per minute",
+      "symbol": "g/min"
+    },
+    {
+      "code": "F64",
+      "name": "gram per minute bar",
+      "symbol": "g/(min·bar)"
+    },
+    {
+      "code": "F37",
+      "name": "gram per minute kelvin",
+      "symbol": "g/(min·K)"
+    },
+    {
+      "code": "A94",
+      "name": "gram per mole",
+      "symbol": "g/mol"
+    },
+    {
+      "code": "F29",
+      "name": "gram per second",
+      "symbol": "g/s"
+    },
+    {
+      "code": "F65",
+      "name": "gram per second bar",
+      "symbol": "g/(s·bar)"
+    },
+    {
+      "code": "F38",
+      "name": "gram per second kelvin",
+      "symbol": "g/(s·K)"
+    },
+    {
+      "code": "25",
+      "name": "gram per square centimetre",
+      "symbol": "g/cm²"
+    },
+    {
+      "code": "GM",
+      "name": "gram per square metre",
+      "symbol": "g/m²"
+    },
+    {
+      "code": "N24",
+      "name": "gram per square millimetre",
+      "symbol": "g/mm²"
+    },
+    {
+      "code": "GDW",
+      "name": "gram, dry weight",
+      "symbol": ""
+    },
+    {
+      "code": "GIC",
+      "name": "gram, including container",
+      "symbol": ""
+    },
+    {
+      "code": "GIP",
+      "name": "gram, including inner packaging",
+      "symbol": ""
+    },
+    {
+      "code": "K31",
+      "name": "gram-force per square centimetre",
+      "symbol": "gf/cm²"
+    },
+    {
+      "code": "A95",
+      "name": "gray",
+      "symbol": "Gy"
+    },
+    {
+      "code": "P61",
+      "name": "gray per hour",
+      "symbol": "Gy/h"
+    },
+    {
+      "code": "P57",
+      "name": "gray per minute",
+      "symbol": "Gy/min"
+    },
+    {
+      "code": "A96",
+      "name": "gray per second",
+      "symbol": "Gy/s"
+    },
+    {
+      "code": "GGR",
+      "name": "great gross",
+      "symbol": ""
+    },
+    {
+      "code": "GRO",
+      "name": "gross",
+      "symbol": ""
+    },
+    {
+      "code": "E4",
+      "name": "gross kilogram",
+      "symbol": ""
+    },
+    {
+      "code": "10",
+      "name": "group",
+      "symbol": ""
+    },
+    {
+      "code": "X1",
+      "name": "Gunter's chain",
+      "symbol": "ch (UK)"
+    },
+    {
+      "code": "SAN",
+      "name": "half year (6 months)",
+      "symbol": ""
+    },
+    {
+      "code": "Z11",
+      "name": "hanging container",
+      "symbol": ""
+    },
+    {
+      "code": "HA",
+      "name": "hank",
+      "symbol": ""
+    },
+    {
+      "code": "Q15",
+      "name": "hartley",
+      "symbol": ""
+    },
+    {
+      "code": "Q18",
+      "name": "hartley per second",
+      "symbol": ""
+    },
+    {
+      "code": "HEA",
+      "name": "head",
+      "symbol": ""
+    },
+    {
+      "code": "HAR",
+      "name": "hectare",
+      "symbol": "ha"
+    },
+    {
+      "code": "HBA",
+      "name": "hectobar",
+      "symbol": "hbar"
+    },
+    {
+      "code": "HGM",
+      "name": "hectogram",
+      "symbol": "hg"
+    },
+    {
+      "code": "HLT",
+      "name": "hectolitre",
+      "symbol": "hl"
+    },
+    {
+      "code": "HPA",
+      "name": "hectolitre of pure alcohol",
+      "symbol": ""
+    },
+    {
+      "code": "HMT",
+      "name": "hectometre",
+      "symbol": "hm"
+    },
+    {
+      "code": "A97",
+      "name": "hectopascal",
+      "symbol": "hPa"
+    },
+    {
+      "code": "F94",
+      "name": "hectopascal cubic metre per second",
+      "symbol": "hPa·m³/s"
+    },
+    {
+      "code": "F93",
+      "name": "hectopascal litre per second",
+      "symbol": "hPa·l/s"
+    },
+    {
+      "code": "E99",
+      "name": "hectopascal per bar",
+      "symbol": "hPa/bar"
+    },
+    {
+      "code": "F82",
+      "name": "hectopascal per kelvin",
+      "symbol": "hPa/K"
+    },
+    {
+      "code": "P82",
+      "name": "hectopascal per metre",
+      "symbol": "hPa/m"
+    },
+    {
+      "code": "P35",
+      "name": "Hefner-Kerze",
+      "symbol": "HK"
+    },
+    {
+      "code": "81",
+      "name": "henry",
+      "symbol": "H"
+    },
+    {
+      "code": "H03",
+      "name": "henry per kiloohm",
+      "symbol": "H/kΩ"
+    },
+    {
+      "code": "A98",
+      "name": "henry per metre",
+      "symbol": "H/m"
+    },
+    {
+      "code": "H04",
+      "name": "henry per ohm",
+      "symbol": "H/Ω"
+    },
+    {
+      "code": "HTZ",
+      "name": "hertz",
+      "symbol": "Hz"
+    },
+    {
+      "code": "H34",
+      "name": "hertz metre",
+      "symbol": "Hz·m"
+    },
+    {
+      "code": "K42",
+      "name": "horsepower (boiler)",
+      "symbol": "boiler hp"
+    },
+    {
+      "code": "K43",
+      "name": "horsepower (electric)",
+      "symbol": "electric hp"
+    },
+    {
+      "code": "HUR",
+      "name": "hour",
+      "symbol": "h"
+    },
+    {
+      "code": "CEN",
+      "name": "hundred",
+      "symbol": ""
+    },
+    {
+      "code": "BP",
+      "name": "hundred board foot",
+      "symbol": ""
+    },
+    {
+      "code": "HBX",
+      "name": "hundred boxes",
+      "symbol": ""
+    },
+    {
+      "code": "HC",
+      "name": "hundred count",
+      "symbol": ""
+    },
+    {
+      "code": "HH",
+      "name": "hundred cubic foot",
+      "symbol": ""
+    },
+    {
+      "code": "FF",
+      "name": "hundred cubic metre",
+      "symbol": ""
+    },
+    {
+      "code": "HIU",
+      "name": "hundred international unit",
+      "symbol": ""
+    },
+    {
+      "code": "HDW",
+      "name": "hundred kilogram, dry weight",
+      "symbol": ""
+    },
+    {
+      "code": "HKM",
+      "name": "hundred kilogram, net mass",
+      "symbol": ""
+    },
+    {
+      "code": "CLF",
+      "name": "hundred leave",
+      "symbol": ""
+    },
+    {
+      "code": "JPS",
+      "name": "hundred metre",
+      "symbol": ""
+    },
+    {
+      "code": "CNP",
+      "name": "hundred pack",
+      "symbol": ""
+    },
+    {
+      "code": "CWA",
+      "name": "hundred pound (cwt) / hundred weight (US)",
+      "symbol": "cwt (US)"
+    },
+    {
+      "code": "CWI",
+      "name": "hundred weight (UK)",
+      "symbol": "cwt (UK)"
+    },
+    {
+      "code": "5J",
+      "name": "hydraulic horse power",
+      "symbol": ""
+    },
+    {
+      "code": "G3",
+      "name": "Imperial gallon per minute",
+      "symbol": "gal (UK) /min"
+    },
+    {
+      "code": "INH",
+      "name": "inch",
+      "symbol": "in"
+    },
+    {
+      "code": "F79",
+      "name": "inch of mercury",
+      "symbol": "inHg"
+    },
+    {
+      "code": "N16",
+      "name": "inch of mercury (32 ºF)",
+      "symbol": "inHG (32 ºF)"
+    },
+    {
+      "code": "N17",
+      "name": "inch of mercury (60 ºF)",
+      "symbol": "inHg (60 ºF)"
+    },
+    {
+      "code": "F78",
+      "name": "inch of water",
+      "symbol": "inH₂O"
+    },
+    {
+      "code": "N18",
+      "name": "inch of water (39.2 ºF)",
+      "symbol": "inH₂O (39,2 ºF)"
+    },
+    {
+      "code": "N19",
+      "name": "inch of water (60 ºF)",
+      "symbol": "inH₂O (60 ºF)"
+    },
+    {
+      "code": "K45",
+      "name": "inch per degree Fahrenheit",
+      "symbol": "in/°F"
+    },
+    {
+      "code": "B82",
+      "name": "inch per linear foot",
+      "symbol": ""
+    },
+    {
+      "code": "M63",
+      "name": "inch per minute",
+      "symbol": "in/min"
+    },
+    {
+      "code": "K46",
+      "name": "inch per psi",
+      "symbol": "in/psi"
+    },
+    {
+      "code": "IU",
+      "name": "inch per second",
+      "symbol": "in/s"
+    },
+    {
+      "code": "K47",
+      "name": "inch per second degree Fahrenheit",
+      "symbol": "(in/s)/°F"
+    },
+    {
+      "code": "K48",
+      "name": "inch per second psi",
+      "symbol": "(in/s)/psi"
+    },
+    {
+      "code": "IV",
+      "name": "inch per second squared",
+      "symbol": "in/s²"
+    },
+    {
+      "code": "H57",
+      "name": "inch per two pi radiant",
+      "symbol": "in/revolution"
+    },
+    {
+      "code": "M61",
+      "name": "inch per year",
+      "symbol": "in/y"
+    },
+    {
+      "code": "IA",
+      "name": "inch pound (pound inch)",
+      "symbol": "in·lb"
+    },
+    {
+      "code": "N47",
+      "name": "inch poundal",
+      "symbol": "in·pdl"
+    },
+    {
+      "code": "D69",
+      "name": "inch to the fourth power",
+      "symbol": "in⁴"
+    },
+    {
+      "code": "P36",
+      "name": "international candle",
+      "symbol": "IK"
+    },
+    {
+      "code": "ISD",
+      "name": "international sugar degree",
+      "symbol": ""
+    },
+    {
+      "code": "IUG",
+      "name": "international unit per gram",
+      "symbol": ""
+    },
+    {
+      "code": "E51",
+      "name": "job",
+      "symbol": ""
+    },
+    {
+      "code": "JOU",
+      "name": "joule",
+      "symbol": "J"
+    },
+    {
+      "code": "B8",
+      "name": "joule per cubic metre",
+      "symbol": "J/m³"
+    },
+    {
+      "code": "P17",
+      "name": "joule per day",
+      "symbol": "J/d"
+    },
+    {
+      "code": "D95",
+      "name": "joule per gram",
+      "symbol": "J/g"
+    },
+    {
+      "code": "P16",
+      "name": "joule per hour",
+      "symbol": "J/h"
+    },
+    {
+      "code": "JE",
+      "name": "joule per kelvin",
+      "symbol": "J/K"
+    },
+    {
+      "code": "J2",
+      "name": "joule per kilogram",
+      "symbol": "J/kg"
+    },
+    {
+      "code": "B11",
+      "name": "joule per kilogram kelvin",
+      "symbol": "J/(kg·K)"
+    },
+    {
+      "code": "B12",
+      "name": "joule per metre",
+      "symbol": "J/m"
+    },
+    {
+      "code": "B14",
+      "name": "joule per metre to the fourth power",
+      "symbol": "J/m⁴"
+    },
+    {
+      "code": "P15",
+      "name": "joule per minute",
+      "symbol": "J/min"
+    },
+    {
+      "code": "B15",
+      "name": "joule per mole",
+      "symbol": "J/mol"
+    },
+    {
+      "code": "B16",
+      "name": "joule per mole kelvin",
+      "symbol": "J/(mol·K)"
+    },
+    {
+      "code": "Q41",
+      "name": "Joule per normalised cubic metre",
+      "symbol": ""
+    },
+    {
+      "code": "P14",
+      "name": "joule per second",
+      "symbol": "J/s"
+    },
+    {
+      "code": "E43",
+      "name": "joule per square centimetre",
+      "symbol": "J/cm²"
+    },
+    {
+      "code": "B13",
+      "name": "joule per square metre",
+      "symbol": "J/m²"
+    },
+    {
+      "code": "Q42",
+      "name": "Joule per standard cubic metre",
+      "symbol": ""
+    },
+    {
+      "code": "Q10",
+      "name": "joule per tesla",
+      "symbol": ""
+    },
+    {
+      "code": "B18",
+      "name": "joule second",
+      "symbol": "J·s"
+    },
+    {
+      "code": "D73",
+      "name": "joule square metre",
+      "symbol": "J·m²"
+    },
+    {
+      "code": "B20",
+      "name": "joule square metre per kilogram",
+      "symbol": "J·m²/kg"
+    },
+    {
+      "code": "KAT",
+      "name": "katal",
+      "symbol": "kat"
+    },
+    {
+      "code": "KEL",
+      "name": "kelvin",
+      "symbol": "K"
+    },
+    {
+      "code": "H35",
+      "name": "kelvin metre per watt",
+      "symbol": "K·m/W"
+    },
+    {
+      "code": "F61",
+      "name": "kelvin per bar",
+      "symbol": "K/bar"
+    },
+    {
+      "code": "F10",
+      "name": "kelvin per hour",
+      "symbol": "K/h"
+    },
+    {
+      "code": "F02",
+      "name": "kelvin per kelvin",
+      "symbol": "K/K"
+    },
+    {
+      "code": "F11",
+      "name": "kelvin per minute",
+      "symbol": "K/min"
+    },
+    {
+      "code": "N79",
+      "name": "kelvin per pascal",
+      "symbol": "K/Pa"
+    },
+    {
+      "code": "F12",
+      "name": "kelvin per second",
+      "symbol": "K/s"
+    },
+    {
+      "code": "B21",
+      "name": "kelvin per watt",
+      "symbol": "K/W"
+    },
+    {
+      "code": "C21",
+      "name": "kibibit",
+      "symbol": ""
+    },
+    {
+      "code": "E74",
+      "name": "kibibit per cubic metre",
+      "symbol": ""
+    },
+    {
+      "code": "E72",
+      "name": "kibibit per metre",
+      "symbol": ""
+    },
+    {
+      "code": "E73",
+      "name": "kibibit per square metre",
+      "symbol": ""
+    },
+    {
+      "code": "E64",
+      "name": "kibibyte",
+      "symbol": ""
+    },
+    {
+      "code": "B22",
+      "name": "kiloampere",
+      "symbol": "kA"
+    },
+    {
+      "code": "TAH",
+      "name": "kiloampere hour (thousand ampere hour)",
+      "symbol": "kA·h"
+    },
+    {
+      "code": "B24",
+      "name": "kiloampere per metre",
+      "symbol": "kA/m"
+    },
+    {
+      "code": "B23",
+      "name": "kiloampere per square metre",
+      "symbol": "kA/m²"
+    },
+    {
+      "code": "KBA",
+      "name": "kilobar",
+      "symbol": "kbar"
+    },
+    {
+      "code": "K50",
+      "name": "kilobaud",
+      "symbol": ""
+    },
+    {
+      "code": "2Q",
+      "name": "kilobecquerel",
+      "symbol": "kBq"
+    },
+    {
+      "code": "B25",
+      "name": "kilobecquerel per kilogram",
+      "symbol": "kBq/kg"
+    },
+    {
+      "code": "C37",
+      "name": "kilobit",
+      "symbol": ""
+    },
+    {
+      "code": "C74",
+      "name": "kilobit per second",
+      "symbol": ""
+    },
+    {
+      "code": "2P",
+      "name": "kilobyte",
+      "symbol": ""
+    },
+    {
+      "code": "P94",
+      "name": "kilobyte per second",
+      "symbol": ""
+    },
+    {
+      "code": "E14",
+      "name": "kilocalorie (international table)",
+      "symbol": "kcalIT"
+    },
+    {
+      "code": "N65",
+      "name": "kilocalorie (international table) per gram kelvin",
+      "symbol": "(kcalIT/K)/g"
+    },
+    {
+      "code": "K52",
+      "name": "kilocalorie (international table) per hour metre degree Celsius",
+      "symbol": "kcal/(m·h·°C)"
+    },
+    {
+      "code": "K51",
+      "name": "kilocalorie (mean)",
+      "symbol": "kcal"
+    },
+    {
+      "code": "K53",
+      "name": "kilocalorie (thermochemical)",
+      "symbol": "kcalth"
+    },
+    {
+      "code": "E15",
+      "name": "kilocalorie (thermochemical) per hour",
+      "symbol": "kcalth/h"
+    },
+    {
+      "code": "K54",
+      "name": "kilocalorie (thermochemical) per minute",
+      "symbol": "kcalth/min"
+    },
+    {
+      "code": "K55",
+      "name": "kilocalorie (thermochemical) per second",
+      "symbol": "kcalth/s"
+    },
+    {
+      "code": "P33",
+      "name": "kilocandela",
+      "symbol": "kcd"
+    },
+    {
+      "code": "KB",
+      "name": "kilocharacter",
+      "symbol": ""
+    },
+    {
+      "code": "B26",
+      "name": "kilocoulomb",
+      "symbol": "kC"
+    },
+    {
+      "code": "B27",
+      "name": "kilocoulomb per cubic metre",
+      "symbol": "kC/m³"
+    },
+    {
+      "code": "B28",
+      "name": "kilocoulomb per square metre",
+      "symbol": "kC/m²"
+    },
+    {
+      "code": "2R",
+      "name": "kilocurie",
+      "symbol": "kCi"
+    },
+    {
+      "code": "B29",
+      "name": "kiloelectronvolt",
+      "symbol": "keV"
+    },
+    {
+      "code": "N90",
+      "name": "kilofarad",
+      "symbol": "kF"
+    },
+    {
+      "code": "KGM",
+      "name": "kilogram",
+      "symbol": "kg"
+    },
+    {
+      "code": "M98",
+      "name": "kilogram centimetre per second",
+      "symbol": "kg·(cm/s)"
+    },
+    {
+      "code": "KDW",
+      "name": "kilogram drained net weight",
+      "symbol": ""
+    },
+    {
+      "code": "M94",
+      "name": "kilogram metre",
+      "symbol": "kg·m"
+    },
+    {
+      "code": "B31",
+      "name": "kilogram metre per second",
+      "symbol": "kg·m/s"
+    },
+    {
+      "code": "M77",
+      "name": "kilogram metre per second squared",
+      "symbol": "kg·m/s²"
+    },
+    {
+      "code": "B32",
+      "name": "kilogram metre squared",
+      "symbol": "kg·m²"
+    },
+    {
+      "code": "B33",
+      "name": "kilogram metre squared per second",
+      "symbol": "kg·m²/s"
+    },
+    {
+      "code": "KNS",
+      "name": "kilogram named substance",
+      "symbol": ""
+    },
+    {
+      "code": "KCC",
+      "name": "kilogram of choline chloride",
+      "symbol": ""
+    },
+    {
+      "code": "KHY",
+      "name": "kilogram of hydrogen peroxide",
+      "symbol": ""
+    },
+    {
+      "code": "TMS",
+      "name": "kilogram of imported meat, less offal",
+      "symbol": ""
+    },
+    {
+      "code": "KMA",
+      "name": "kilogram of methylamine",
+      "symbol": ""
+    },
+    {
+      "code": "KNI",
+      "name": "kilogram of nitrogen",
+      "symbol": ""
+    },
+    {
+      "code": "KPP",
+      "name": "kilogram of phosphorus pentoxide (phosphoric anhydride)",
+      "symbol": ""
+    },
+    {
+      "code": "KPH",
+      "name": "kilogram of potassium hydroxide (caustic potash)",
+      "symbol": ""
+    },
+    {
+      "code": "KPO",
+      "name": "kilogram of potassium oxide",
+      "symbol": ""
+    },
+    {
+      "code": "KSH",
+      "name": "kilogram of sodium hydroxide (caustic soda)",
+      "symbol": ""
+    },
+    {
+      "code": "KSD",
+      "name": "kilogram of substance 90 % dry",
+      "symbol": ""
+    },
+    {
+      "code": "KWO",
+      "name": "kilogram of tungsten trioxide",
+      "symbol": ""
+    },
+    {
+      "code": "KUR",
+      "name": "kilogram of uranium",
+      "symbol": ""
+    },
+    {
+      "code": "H53",
+      "name": "kilogram per bar",
+      "symbol": "kg/bar"
+    },
+    {
+      "code": "G31",
+      "name": "kilogram per cubic centimetre",
+      "symbol": "kg/cm³"
+    },
+    {
+      "code": "G16",
+      "name": "kilogram per cubic centimetre bar",
+      "symbol": "kg/(cm³·bar)"
+    },
+    {
+      "code": "G38",
+      "name": "kilogram per cubic centimetre kelvin",
+      "symbol": "kg/(cm³·K)"
+    },
+    {
+      "code": "B34",
+      "name": "kilogram per cubic decimetre",
+      "symbol": "kg/dm³"
+    },
+    {
+      "code": "H55",
+      "name": "kilogram per cubic decimetre bar",
+      "symbol": "(kg/dm³)/bar"
+    },
+    {
+      "code": "H54",
+      "name": "kilogram per cubic decimetre kelvin",
+      "symbol": "(kg/dm³)/K"
+    },
+    {
+      "code": "KMQ",
+      "name": "kilogram per cubic metre",
+      "symbol": "kg/m³"
+    },
+    {
+      "code": "G18",
+      "name": "kilogram per cubic metre bar",
+      "symbol": "kg/(m³·bar)"
+    },
+    {
+      "code": "G40",
+      "name": "kilogram per cubic metre kelvin",
+      "symbol": "kg/(m³·K)"
+    },
+    {
+      "code": "M73",
+      "name": "kilogram per cubic metre pascal",
+      "symbol": "(kg/m³)/Pa"
+    },
+    {
+      "code": "F30",
+      "name": "kilogram per day",
+      "symbol": "kg/d"
+    },
+    {
+      "code": "F66",
+      "name": "kilogram per day bar",
+      "symbol": "kg/(d·bar)"
+    },
+    {
+      "code": "F39",
+      "name": "kilogram per day kelvin",
+      "symbol": "kg/(d·K)"
+    },
+    {
+      "code": "E93",
+      "name": "kilogram per hour",
+      "symbol": "kg/h"
+    },
+    {
+      "code": "F67",
+      "name": "kilogram per hour bar",
+      "symbol": "kg/(h·bar)"
+    },
+    {
+      "code": "F40",
+      "name": "kilogram per hour kelvin",
+      "symbol": "kg/(h·K)"
+    },
+    {
+      "code": "F15",
+      "name": "kilogram per kelvin",
+      "symbol": "kg/K"
+    },
+    {
+      "code": "M29",
+      "name": "kilogram per kilogram",
+      "symbol": "kg/kg"
+    },
+    {
+      "code": "M31",
+      "name": "kilogram per kilometre",
+      "symbol": "kg/km"
+    },
+    {
+      "code": "F24",
+      "name": "kilogram per kilomole",
+      "symbol": "kg/kmol"
+    },
+    {
+      "code": "B35",
+      "name": "kilogram per litre",
+      "symbol": "kg/l or kg/L"
+    },
+    {
+      "code": "G17",
+      "name": "kilogram per litre bar",
+      "symbol": "kg/(l·bar)"
+    },
+    {
+      "code": "G39",
+      "name": "kilogram per litre kelvin",
+      "symbol": "kg/(l·K)"
+    },
+    {
+      "code": "KL",
+      "name": "kilogram per metre",
+      "symbol": "kg/m"
+    },
+    {
+      "code": "N39",
+      "name": "kilogram per metre day",
+      "symbol": "kg/(m·d)"
+    },
+    {
+      "code": "N40",
+      "name": "kilogram per metre hour",
+      "symbol": "kg/(m·h)"
+    },
+    {
+      "code": "N38",
+      "name": "kilogram per metre minute",
+      "symbol": "kg/(m·min)"
+    },
+    {
+      "code": "N37",
+      "name": "kilogram per metre second",
+      "symbol": "kg/(m·s)"
+    },
+    {
+      "code": "KW",
+      "name": "kilogram per millimetre",
+      "symbol": "kg/mm"
+    },
+    {
+      "code": "KI",
+      "name": "kilogram per millimetre width",
+      "symbol": ""
+    },
+    {
+      "code": "F31",
+      "name": "kilogram per minute",
+      "symbol": "kg/min"
+    },
+    {
+      "code": "F68",
+      "name": "kilogram per minute bar",
+      "symbol": "kg/(min·bar)"
+    },
+    {
+      "code": "F41",
+      "name": "kilogram per minute kelvin",
+      "symbol": "kg/(min·K)"
+    },
+    {
+      "code": "D74",
+      "name": "kilogram per mole",
+      "symbol": "kg/mol"
+    },
+    {
+      "code": "M74",
+      "name": "kilogram per pascal",
+      "symbol": "kg/Pa"
+    },
+    {
+      "code": "KGS",
+      "name": "kilogram per second",
+      "symbol": "kg/s"
+    },
+    {
+      "code": "F69",
+      "name": "kilogram per second bar",
+      "symbol": "kg/(s·bar)"
+    },
+    {
+      "code": "F42",
+      "name": "kilogram per second kelvin",
+      "symbol": "kg/(s·K)"
+    },
+    {
+      "code": "M87",
+      "name": "kilogram per second pascal",
+      "symbol": "(kg/s)/Pa"
+    },
+    {
+      "code": "D5",
+      "name": "kilogram per square centimetre",
+      "symbol": "kg/cm²"
+    },
+    {
+      "code": "28",
+      "name": "kilogram per square metre",
+      "symbol": "kg/m²"
+    },
+    {
+      "code": "Q28",
+      "name": "kilogram per square metre pascal second",
+      "symbol": ""
+    },
+    {
+      "code": "H56",
+      "name": "kilogram per square metre second",
+      "symbol": "kg/(m²·s)"
+    },
+    {
+      "code": "F18",
+      "name": "kilogram square centimetre",
+      "symbol": "kg·cm²"
+    },
+    {
+      "code": "F19",
+      "name": "kilogram square millimetre",
+      "symbol": "kg·mm²"
+    },
+    {
+      "code": "MND",
+      "name": "kilogram, dry weight",
+      "symbol": ""
+    },
+    {
+      "code": "KIC",
+      "name": "kilogram, including container",
+      "symbol": ""
+    },
+    {
+      "code": "KIP",
+      "name": "kilogram, including inner packaging",
+      "symbol": ""
+    },
+    {
+      "code": "B37",
+      "name": "kilogram-force",
+      "symbol": "kgf"
+    },
+    {
+      "code": "B38",
+      "name": "kilogram-force metre",
+      "symbol": "kgf·m"
+    },
+    {
+      "code": "B39",
+      "name": "kilogram-force metre per second",
+      "symbol": "kgf·m/s"
+    },
+    {
+      "code": "E44",
+      "name": "kilogram-force metre per square centimetre",
+      "symbol": ""
+    },
+    {
+      "code": "E42",
+      "name": "kilogram-force per square centimetre",
+      "symbol": "kgf/cm²"
+    },
+    {
+      "code": "B40",
+      "name": "kilogram-force per square metre",
+      "symbol": "kgf/m²"
+    },
+    {
+      "code": "E41",
+      "name": "kilogram-force per square millimetre",
+      "symbol": "kgf·m/cm²"
+    },
+    {
+      "code": "P24",
+      "name": "kilohenry",
+      "symbol": "kH"
+    },
+    {
+      "code": "KHZ",
+      "name": "kilohertz",
+      "symbol": "kHz"
+    },
+    {
+      "code": "M17",
+      "name": "kilohertz metre",
+      "symbol": "kHz·m"
+    },
+    {
+      "code": "KJO",
+      "name": "kilojoule",
+      "symbol": "kJ"
+    },
+    {
+      "code": "P21",
+      "name": "kilojoule per day",
+      "symbol": "kJ/d"
+    },
+    {
+      "code": "Q31",
+      "name": "kilojoule per gram",
+      "symbol": "kJ/g"
+    },
+    {
+      "code": "P20",
+      "name": "kilojoule per hour",
+      "symbol": "kJ/h"
+    },
+    {
+      "code": "B41",
+      "name": "kilojoule per kelvin",
+      "symbol": "kJ/K"
+    },
+    {
+      "code": "B42",
+      "name": "kilojoule per kilogram",
+      "symbol": "kJ/kg"
+    },
+    {
+      "code": "B43",
+      "name": "kilojoule per kilogram kelvin",
+      "symbol": "kJ/(kg·K)"
+    },
+    {
+      "code": "P19",
+      "name": "kilojoule per minute",
+      "symbol": "kJ/min"
+    },
+    {
+      "code": "B44",
+      "name": "kilojoule per mole",
+      "symbol": "kJ/mol"
+    },
+    {
+      "code": "P18",
+      "name": "kilojoule per second",
+      "symbol": "kJ/s"
+    },
+    {
+      "code": "K6",
+      "name": "kilolitre",
+      "symbol": "kl"
+    },
+    {
+      "code": "4X",
+      "name": "kilolitre per hour",
+      "symbol": "kl/h"
+    },
+    {
+      "code": "KLX",
+      "name": "kilolux",
+      "symbol": "klx"
+    },
+    {
+      "code": "KMT",
+      "name": "kilometre",
+      "symbol": "km"
+    },
+    {
+      "code": "KTM",
+      "name": "kilometre",
+      "symbol": "km"
+    },
+    {
+      "code": "KMH",
+      "name": "kilometre per hour",
+      "symbol": "km/h"
+    },
+    {
+      "code": "M62",
+      "name": "kilometre per second",
+      "symbol": "km/s"
+    },
+    {
+      "code": "M38",
+      "name": "kilometre per second squared",
+      "symbol": "km/s²"
+    },
+    {
+      "code": "B45",
+      "name": "kilomole",
+      "symbol": "kmol"
+    },
+    {
+      "code": "B46",
+      "name": "kilomole per cubic metre",
+      "symbol": "kmol/m³"
+    },
+    {
+      "code": "K60",
+      "name": "kilomole per cubic metre bar",
+      "symbol": "(kmol/m³)/bar"
+    },
+    {
+      "code": "K59",
+      "name": "kilomole per cubic metre kelvin",
+      "symbol": "(kmol/m³)/K"
+    },
+    {
+      "code": "K58",
+      "name": "kilomole per hour",
+      "symbol": "kmol/h"
+    },
+    {
+      "code": "P47",
+      "name": "kilomole per kilogram",
+      "symbol": "kmol/kg"
+    },
+    {
+      "code": "K61",
+      "name": "kilomole per minute",
+      "symbol": "kmol/min"
+    },
+    {
+      "code": "E94",
+      "name": "kilomole per second",
+      "symbol": "kmol/s"
+    },
+    {
+      "code": "B47",
+      "name": "kilonewton",
+      "symbol": "kN"
+    },
+    {
+      "code": "B48",
+      "name": "kilonewton metre",
+      "symbol": "kN·m"
+    },
+    {
+      "code": "N31",
+      "name": "kilonewton per metre",
+      "symbol": "kN/m"
+    },
+    {
+      "code": "KNM",
+      "name": "kilonewton per square metre",
+      "symbol": "KN/m2"
+    },
+    {
+      "code": "B49",
+      "name": "kiloohm",
+      "symbol": "kΩ"
+    },
+    {
+      "code": "B50",
+      "name": "kiloohm metre",
+      "symbol": "kΩ·m"
+    },
+    {
+      "code": "KPA",
+      "name": "kilopascal",
+      "symbol": "kPa"
+    },
+    {
+      "code": "F03",
+      "name": "kilopascal per bar",
+      "symbol": "kPa/bar"
+    },
+    {
+      "code": "F83",
+      "name": "kilopascal per kelvin",
+      "symbol": "kPa/K"
+    },
+    {
+      "code": "P81",
+      "name": "kilopascal per metre",
+      "symbol": "kPa/m"
+    },
+    {
+      "code": "34",
+      "name": "kilopascal per millimetre",
+      "symbol": "kPa/mm"
+    },
+    {
+      "code": "33",
+      "name": "kilopascal square metre per gram",
+      "symbol": "kPa·m²/g"
+    },
+    {
+      "code": "B51",
+      "name": "kilopond",
+      "symbol": "kp"
+    },
+    {
+      "code": "M90",
+      "name": "kilopound per hour",
+      "symbol": "klb/h"
+    },
+    {
+      "code": "M75",
+      "name": "kilopound-force",
+      "symbol": "kip"
+    },
+    {
+      "code": "KR",
+      "name": "kiloroentgen",
+      "symbol": "kR"
+    },
+    {
+      "code": "B52",
+      "name": "kilosecond",
+      "symbol": "ks"
+    },
+    {
+      "code": "KJ",
+      "name": "kilosegment",
+      "symbol": ""
+    },
+    {
+      "code": "B53",
+      "name": "kilosiemens",
+      "symbol": "kS"
+    },
+    {
+      "code": "B54",
+      "name": "kilosiemens per metre",
+      "symbol": "kS/m"
+    },
+    {
+      "code": "P13",
+      "name": "kilotesla",
+      "symbol": "kT"
+    },
+    {
+      "code": "KTN",
+      "name": "kilotonne",
+      "symbol": "kt"
+    },
+    {
+      "code": "KVR",
+      "name": "kilovar",
+      "symbol": "kvar"
+    },
+    {
+      "code": "KVT",
+      "name": "kilovolt",
+      "symbol": "kV"
+    },
+    {
+      "code": "KVA",
+      "name": "kilovolt - ampere",
+      "symbol": "kV·A"
+    },
+    {
+      "code": "K5",
+      "name": "kilovolt ampere (reactive)",
+      "symbol": "kvar"
+    },
+    {
+      "code": "C79",
+      "name": "kilovolt ampere hour",
+      "symbol": ""
+    },
+    {
+      "code": "K2",
+      "name": "kilovolt ampere reactive demand",
+      "symbol": ""
+    },
+    {
+      "code": "K3",
+      "name": "kilovolt ampere reactive hour",
+      "symbol": ""
+    },
+    {
+      "code": "B55",
+      "name": "kilovolt per metre",
+      "symbol": "kV/m"
+    },
+    {
+      "code": "KWT",
+      "name": "kilowatt",
+      "symbol": "kW"
+    },
+    {
+      "code": "K1",
+      "name": "kilowatt demand",
+      "symbol": ""
+    },
+    {
+      "code": "KWH",
+      "name": "kilowatt hour",
+      "symbol": "kW·h"
+    },
+    {
+      "code": "E46",
+      "name": "kilowatt hour per cubic metre",
+      "symbol": ""
+    },
+    {
+      "code": "D03",
+      "name": "kilowatt hour per hour",
+      "symbol": ""
+    },
+    {
+      "code": "E47",
+      "name": "kilowatt hour per kelvin",
+      "symbol": ""
+    },
+    {
+      "code": "KWN",
+      "name": "Kilowatt hour per normalized cubic metre",
+      "symbol": ""
+    },
+    {
+      "code": "KWS",
+      "name": "Kilowatt hour per standard cubic metre",
+      "symbol": ""
+    },
+    {
+      "code": "N82",
+      "name": "kilowatt per metre degree Celsius",
+      "symbol": "kW/(m·°C)"
+    },
+    {
+      "code": "N81",
+      "name": "kilowatt per metre kelvin",
+      "symbol": "kW/(m·K)"
+    },
+    {
+      "code": "N78",
+      "name": "kilowatt per square metre kelvin",
+      "symbol": "kW/(m²·K)"
+    },
+    {
+      "code": "KWY",
+      "name": "kilowatt year",
+      "symbol": ""
+    },
+    {
+      "code": "P11",
+      "name": "kiloweber",
+      "symbol": "kWb"
+    },
+    {
+      "code": "B56",
+      "name": "kiloweber per metre",
+      "symbol": "kWb/m"
+    },
+    {
+      "code": "N20",
+      "name": "kip per square inch",
+      "symbol": "ksi"
+    },
+    {
+      "code": "KT",
+      "name": "kit",
+      "symbol": ""
+    },
+    {
+      "code": "KNT",
+      "name": "knot",
+      "symbol": "kn"
+    },
+    {
+      "code": "LH",
+      "name": "labour hour",
+      "symbol": ""
+    },
+    {
+      "code": "KLK",
+      "name": "lactic dry material percentage",
+      "symbol": ""
+    },
+    {
+      "code": "LAC",
+      "name": "lactose excess percentage",
+      "symbol": ""
+    },
+    {
+      "code": "P30",
+      "name": "lambert",
+      "symbol": "Lb"
+    },
+    {
+      "code": "P40",
+      "name": "langley",
+      "symbol": "Ly"
+    },
+    {
+      "code": "LR",
+      "name": "layer",
+      "symbol": ""
+    },
+    {
+      "code": "LEF",
+      "name": "leaf",
+      "symbol": ""
+    },
+    {
+      "code": "LN",
+      "name": "length",
+      "symbol": ""
+    },
+    {
+      "code": "B57",
+      "name": "light year",
+      "symbol": "ly"
+    },
+    {
+      "code": "LF",
+      "name": "linear foot",
+      "symbol": ""
+    },
+    {
+      "code": "LM",
+      "name": "linear metre",
+      "symbol": ""
+    },
+    {
+      "code": "LY",
+      "name": "linear yard",
+      "symbol": ""
+    },
+    {
+      "code": "LK",
+      "name": "link",
+      "symbol": ""
+    },
+    {
+      "code": "PTL",
+      "name": "liquid pint (US)",
+      "symbol": "liq pt (US)"
+    },
+    {
+      "code": "LP",
+      "name": "liquid pound",
+      "symbol": ""
+    },
+    {
+      "code": "QTL",
+      "name": "liquid quart (US)",
+      "symbol": "liq qt (US)"
+    },
+    {
+      "code": "LTR",
+      "name": "litre",
+      "symbol": "l"
+    },
+    {
+      "code": "LPA",
+      "name": "litre of pure alcohol",
+      "symbol": ""
+    },
+    {
+      "code": "G95",
+      "name": "litre per bar",
+      "symbol": "l/bar"
+    },
+    {
+      "code": "LD",
+      "name": "litre per day",
+      "symbol": "l/d"
+    },
+    {
+      "code": "G82",
+      "name": "litre per day bar",
+      "symbol": "l/(d·bar)"
+    },
+    {
+      "code": "G65",
+      "name": "litre per day kelvin",
+      "symbol": "l/(d·K)"
+    },
+    {
+      "code": "E32",
+      "name": "litre per hour",
+      "symbol": ""
+    },
+    {
+      "code": "G83",
+      "name": "litre per hour bar",
+      "symbol": "l/(h·bar)"
+    },
+    {
+      "code": "G66",
+      "name": "litre per hour kelvin",
+      "symbol": "l/(h·K)"
+    },
+    {
+      "code": "G28",
+      "name": "litre per kelvin",
+      "symbol": "l/K"
+    },
+    {
+      "code": "H83",
+      "name": "litre per kilogram",
+      "symbol": "l/kg"
+    },
+    {
+      "code": "K62",
+      "name": "litre per litre",
+      "symbol": "l/l"
+    },
+    {
+      "code": "L2",
+      "name": "litre per minute",
+      "symbol": "l/min"
+    },
+    {
+      "code": "G84",
+      "name": "litre per minute bar",
+      "symbol": "l/(min·bar)"
+    },
+    {
+      "code": "G67",
+      "name": "litre per minute kelvin",
+      "symbol": "l/(min·K)"
+    },
+    {
+      "code": "B58",
+      "name": "litre per mole",
+      "symbol": "l/mol"
+    },
+    {
+      "code": "G51",
+      "name": "litre per second",
+      "symbol": "l/s"
+    },
+    {
+      "code": "G85",
+      "name": "litre per second bar",
+      "symbol": "l/(s·bar)"
+    },
+    {
+      "code": "G68",
+      "name": "litre per second kelvin",
+      "symbol": "l/(s·K)"
+    },
+    {
+      "code": "NL",
+      "name": "load",
+      "symbol": ""
+    },
+    {
+      "code": "LO",
+      "name": "lot [unit of procurement]",
+      "symbol": ""
+    },
+    {
+      "code": "D04",
+      "name": "lot [unit of weight]",
+      "symbol": ""
+    },
+    {
+      "code": "LUM",
+      "name": "lumen",
+      "symbol": "lm"
+    },
+    {
+      "code": "B59",
+      "name": "lumen hour",
+      "symbol": "lm·h"
+    },
+    {
+      "code": "P25",
+      "name": "lumen per square foot",
+      "symbol": "lm/ft²"
+    },
+    {
+      "code": "B60",
+      "name": "lumen per square metre",
+      "symbol": "lm/m²"
+    },
+    {
+      "code": "B61",
+      "name": "lumen per watt",
+      "symbol": "lm/W"
+    },
+    {
+      "code": "B62",
+      "name": "lumen second",
+      "symbol": "lm·s"
+    },
+    {
+      "code": "LS",
+      "name": "lump sum",
+      "symbol": ""
+    },
+    {
+      "code": "LUX",
+      "name": "lux",
+      "symbol": "lx"
+    },
+    {
+      "code": "B63",
+      "name": "lux hour",
+      "symbol": "lx·h"
+    },
+    {
+      "code": "B64",
+      "name": "lux second",
+      "symbol": "lx·s"
+    },
+    {
+      "code": "3C",
+      "name": "manmonth",
+      "symbol": ""
+    },
+    {
+      "code": "Q3",
+      "name": "meal",
+      "symbol": ""
+    },
+    {
+      "code": "D11",
+      "name": "mebibit",
+      "symbol": ""
+    },
+    {
+      "code": "E77",
+      "name": "mebibit per cubic metre",
+      "symbol": ""
+    },
+    {
+      "code": "E75",
+      "name": "mebibit per metre",
+      "symbol": ""
+    },
+    {
+      "code": "E76",
+      "name": "mebibit per square metre",
+      "symbol": ""
+    },
+    {
+      "code": "E63",
+      "name": "mebibyte",
+      "symbol": ""
+    },
+    {
+      "code": "MNJ",
+      "name": "Mega Joule per Normalised cubic Metre",
+      "symbol": "MJ/m³"
+    },
+    {
+      "code": "H38",
+      "name": "megaampere",
+      "symbol": "MA"
+    },
+    {
+      "code": "B66",
+      "name": "megaampere per square metre",
+      "symbol": "MA/m²"
+    },
+    {
+      "code": "J54",
+      "name": "megabaud",
+      "symbol": ""
+    },
+    {
+      "code": "4N",
+      "name": "megabecquerel",
+      "symbol": "MBq"
+    },
+    {
+      "code": "B67",
+      "name": "megabecquerel per kilogram",
+      "symbol": "MBq/kg"
+    },
+    {
+      "code": "D36",
+      "name": "megabit",
+      "symbol": ""
+    },
+    {
+      "code": "E20",
+      "name": "megabit per second",
+      "symbol": ""
+    },
+    {
+      "code": "4L",
+      "name": "megabyte",
+      "symbol": ""
+    },
+    {
+      "code": "P95",
+      "name": "megabyte per second",
+      "symbol": ""
+    },
+    {
+      "code": "D77",
+      "name": "megacoulomb",
+      "symbol": "MC"
+    },
+    {
+      "code": "B69",
+      "name": "megacoulomb per cubic metre",
+      "symbol": "MC/m³"
+    },
+    {
+      "code": "B70",
+      "name": "megacoulomb per square metre",
+      "symbol": "MC/m²"
+    },
+    {
+      "code": "B71",
+      "name": "megaelectronvolt",
+      "symbol": "MeV"
+    },
+    {
+      "code": "2U",
+      "name": "megagram",
+      "symbol": "Mg"
+    },
+    {
+      "code": "B72",
+      "name": "megagram per cubic metre",
+      "symbol": "Mg/m³"
+    },
+    {
+      "code": "MHZ",
+      "name": "megahertz",
+      "symbol": "MHz"
+    },
+    {
+      "code": "H39",
+      "name": "megahertz kilometre",
+      "symbol": "MHz·km"
+    },
+    {
+      "code": "M27",
+      "name": "megahertz metre",
+      "symbol": "MHz·m"
+    },
+    {
+      "code": "3B",
+      "name": "megajoule",
+      "symbol": "MJ"
+    },
+    {
+      "code": "JM",
+      "name": "megajoule per cubic metre",
+      "symbol": "MJ/m³"
+    },
+    {
+      "code": "JK",
+      "name": "megajoule per kilogram",
+      "symbol": "MJ/kg"
+    },
+    {
+      "code": "D78",
+      "name": "megajoule per second",
+      "symbol": ""
+    },
+    {
+      "code": "MAL",
+      "name": "megalitre",
+      "symbol": "Ml"
+    },
+    {
+      "code": "MAM",
+      "name": "megametre",
+      "symbol": "Mm"
+    },
+    {
+      "code": "B73",
+      "name": "meganewton",
+      "symbol": "MN"
+    },
+    {
+      "code": "B74",
+      "name": "meganewton metre",
+      "symbol": "MN·m"
+    },
+    {
+      "code": "B75",
+      "name": "megaohm",
+      "symbol": "MΩ"
+    },
+    {
+      "code": "H88",
+      "name": "megaohm kilometre",
+      "symbol": "MΩ·km"
+    },
+    {
+      "code": "B76",
+      "name": "megaohm metre",
+      "symbol": "MΩ·m"
+    },
+    {
+      "code": "H36",
+      "name": "megaohm per kilometre",
+      "symbol": "MΩ/km"
+    },
+    {
+      "code": "H37",
+      "name": "megaohm per metre",
+      "symbol": "MΩ/m"
+    },
+    {
+      "code": "MPA",
+      "name": "megapascal",
+      "symbol": "MPa"
+    },
+    {
+      "code": "F98",
+      "name": "megapascal cubic metre per second",
+      "symbol": "MPa·m³/s"
+    },
+    {
+      "code": "F97",
+      "name": "megapascal litre per second",
+      "symbol": "MPa·l/s"
+    },
+    {
+      "code": "F05",
+      "name": "megapascal per bar",
+      "symbol": "MPa/bar"
+    },
+    {
+      "code": "F85",
+      "name": "megapascal per kelvin",
+      "symbol": "MPa/K"
+    },
+    {
+      "code": "E38",
+      "name": "megapixel",
+      "symbol": ""
+    },
+    {
+      "code": "B77",
+      "name": "megasiemens per metre",
+      "symbol": "MS/m"
+    },
+    {
+      "code": "MAR",
+      "name": "megavar",
+      "symbol": "kvar"
+    },
+    {
+      "code": "B78",
+      "name": "megavolt",
+      "symbol": "MV"
+    },
+    {
+      "code": "MVA",
+      "name": "megavolt - ampere",
+      "symbol": "MV·A"
+    },
+    {
+      "code": "MAH",
+      "name": "megavolt ampere reactive hour",
+      "symbol": ""
+    },
+    {
+      "code": "B79",
+      "name": "megavolt per metre",
+      "symbol": "MV/m"
+    },
+    {
+      "code": "MAW",
+      "name": "megawatt",
+      "symbol": "MW"
+    },
+    {
+      "code": "MWH",
+      "name": "megawatt hour (1000 kW.h)",
+      "symbol": "MW·h"
+    },
+    {
+      "code": "E07",
+      "name": "megawatt hour per hour",
+      "symbol": ""
+    },
+    {
+      "code": "E08",
+      "name": "megawatt per hertz",
+      "symbol": ""
+    },
+    {
+      "code": "Q35",
+      "name": "megawatts per minute",
+      "symbol": "MW/min"
+    },
+    {
+      "code": "57",
+      "name": "mesh",
+      "symbol": ""
+    },
+    {
+      "code": "NF",
+      "name": "message",
+      "symbol": ""
+    },
+    {
+      "code": "MTR",
+      "name": "metre",
+      "symbol": "m"
+    },
+    {
+      "code": "MRD",
+      "name": "Metre Day",
+      "symbol": ""
+    },
+    {
+      "code": "D18",
+      "name": "metre kelvin",
+      "symbol": "m·K"
+    },
+    {
+      "code": "MRM",
+      "name": "Metre Month",
+      "symbol": ""
+    },
+    {
+      "code": "G05",
+      "name": "metre per bar",
+      "symbol": "m/bar"
+    },
+    {
+      "code": "N83",
+      "name": "metre per degree Celcius metre",
+      "symbol": "m/(°C·m)"
+    },
+    {
+      "code": "M60",
+      "name": "metre per hour",
+      "symbol": "m/h"
+    },
+    {
+      "code": "F52",
+      "name": "metre per kelvin",
+      "symbol": "m/K"
+    },
+    {
+      "code": "2X",
+      "name": "metre per minute",
+      "symbol": "m/min"
+    },
+    {
+      "code": "M53",
+      "name": "metre per pascal",
+      "symbol": "m/Pa"
+    },
+    {
+      "code": "M55",
+      "name": "metre per radiant",
+      "symbol": "m/rad"
+    },
+    {
+      "code": "MTS",
+      "name": "metre per second",
+      "symbol": "m/s"
+    },
+    {
+      "code": "L13",
+      "name": "metre per second bar",
+      "symbol": "(m/s)/bar"
+    },
+    {
+      "code": "L12",
+      "name": "metre per second kelvin",
+      "symbol": "(m/s)/K"
+    },
+    {
+      "code": "M59",
+      "name": "metre per second pascal",
+      "symbol": "(m/s)/Pa"
+    },
+    {
+      "code": "MSK",
+      "name": "metre per second squared",
+      "symbol": "m/s²"
+    },
+    {
+      "code": "H58",
+      "name": "metre per volt second",
+      "symbol": "m/(V·s)"
+    },
+    {
+      "code": "B83",
+      "name": "metre to the fourth power",
+      "symbol": "m⁴"
+    },
+    {
+      "code": "MRW",
+      "name": "Metre Week",
+      "symbol": ""
+    },
+    {
+      "code": "CTM",
+      "name": "metric carat",
+      "symbol": ""
+    },
+    {
+      "code": "HJ",
+      "name": "metric horse power",
+      "symbol": "metric hp"
+    },
+    {
+      "code": "TIC",
+      "name": "metric ton, including container",
+      "symbol": ""
+    },
+    {
+      "code": "TIP",
+      "name": "metric ton, including inner packaging",
+      "symbol": ""
+    },
+    {
+      "code": "LUB",
+      "name": "metric ton, lubricating oil",
+      "symbol": ""
+    },
+    {
+      "code": "NQ",
+      "name": "mho",
+      "symbol": ""
+    },
+    {
+      "code": "M7",
+      "name": "micro-inch",
+      "symbol": "µin"
+    },
+    {
+      "code": "B84",
+      "name": "microampere",
+      "symbol": "µA"
+    },
+    {
+      "code": "B85",
+      "name": "microbar",
+      "symbol": "µbar"
+    },
+    {
+      "code": "H08",
+      "name": "microbecquerel",
+      "symbol": "µBq"
+    },
+    {
+      "code": "B86",
+      "name": "microcoulomb",
+      "symbol": "µC"
+    },
+    {
+      "code": "B87",
+      "name": "microcoulomb per cubic metre",
+      "symbol": "µC/m³"
+    },
+    {
+      "code": "B88",
+      "name": "microcoulomb per square metre",
+      "symbol": "µC/m²"
+    },
+    {
+      "code": "M5",
+      "name": "microcurie",
+      "symbol": "µCi"
+    },
+    {
+      "code": "4O",
+      "name": "microfarad",
+      "symbol": "µF"
+    },
+    {
+      "code": "H28",
+      "name": "microfarad per kilometre",
+      "symbol": "µF/km"
+    },
+    {
+      "code": "B89",
+      "name": "microfarad per metre",
+      "symbol": "µF/m"
+    },
+    {
+      "code": "MC",
+      "name": "microgram",
+      "symbol": "µg"
+    },
+    {
+      "code": "GQ",
+      "name": "microgram per cubic metre",
+      "symbol": "µg/m³"
+    },
+    {
+      "code": "J35",
+      "name": "microgram per cubic metre bar",
+      "symbol": "(µg/m³)/bar"
+    },
+    {
+      "code": "J34",
+      "name": "microgram per cubic metre kelvin",
+      "symbol": "(µg/m³)/K"
+    },
+    {
+      "code": "Q29",
+      "name": "microgram per hectogram",
+      "symbol": "µg/hg"
+    },
+    {
+      "code": "J33",
+      "name": "microgram per kilogram",
+      "symbol": "µg/kg"
+    },
+    {
+      "code": "H29",
+      "name": "microgram per litre",
+      "symbol": "µg/l"
+    },
+    {
+      "code": "P63",
+      "name": "microgray per hour",
+      "symbol": "µGy/h"
+    },
+    {
+      "code": "P59",
+      "name": "microgray per minute",
+      "symbol": "µGy/min"
+    },
+    {
+      "code": "P55",
+      "name": "microgray per second",
+      "symbol": "µGy/s"
+    },
+    {
+      "code": "B90",
+      "name": "microhenry",
+      "symbol": "µH"
+    },
+    {
+      "code": "G98",
+      "name": "microhenry per kiloohm",
+      "symbol": "µH/kΩ"
+    },
+    {
+      "code": "B91",
+      "name": "microhenry per metre",
+      "symbol": "µH/m"
+    },
+    {
+      "code": "G99",
+      "name": "microhenry per ohm",
+      "symbol": "µH/Ω"
+    },
+    {
+      "code": "4G",
+      "name": "microlitre",
+      "symbol": "µl"
+    },
+    {
+      "code": "J36",
+      "name": "microlitre per litre",
+      "symbol": "µl/l"
+    },
+    {
+      "code": "4H",
+      "name": "micrometre (micron)",
+      "symbol": "µm"
+    },
+    {
+      "code": "F50",
+      "name": "micrometre per kelvin",
+      "symbol": "µm/K"
+    },
+    {
+      "code": "NR",
+      "name": "micromho",
+      "symbol": ""
+    },
+    {
+      "code": "FH",
+      "name": "micromole",
+      "symbol": "µmol"
+    },
+    {
+      "code": "B92",
+      "name": "micronewton",
+      "symbol": "µN"
+    },
+    {
+      "code": "B93",
+      "name": "micronewton metre",
+      "symbol": "µN·m"
+    },
+    {
+      "code": "B94",
+      "name": "microohm",
+      "symbol": "µΩ"
+    },
+    {
+      "code": "B95",
+      "name": "microohm metre",
+      "symbol": "µΩ·m"
+    },
+    {
+      "code": "B96",
+      "name": "micropascal",
+      "symbol": "µPa"
+    },
+    {
+      "code": "J32",
+      "name": "micropoise",
+      "symbol": "µP"
+    },
+    {
+      "code": "B97",
+      "name": "microradian",
+      "symbol": "µrad"
+    },
+    {
+      "code": "B98",
+      "name": "microsecond",
+      "symbol": "µs"
+    },
+    {
+      "code": "B99",
+      "name": "microsiemens",
+      "symbol": "µS"
+    },
+    {
+      "code": "G42",
+      "name": "microsiemens per centimetre",
+      "symbol": "µS/cm"
+    },
+    {
+      "code": "G43",
+      "name": "microsiemens per metre",
+      "symbol": "µS/m"
+    },
+    {
+      "code": "P72",
+      "name": "microsievert per hour",
+      "symbol": "µSv/h"
+    },
+    {
+      "code": "P76",
+      "name": "microsievert per minute",
+      "symbol": "µSv/min"
+    },
+    {
+      "code": "P67",
+      "name": "microsievert per second",
+      "symbol": "µSv/s"
+    },
+    {
+      "code": "D81",
+      "name": "microtesla",
+      "symbol": "µT"
+    },
+    {
+      "code": "D82",
+      "name": "microvolt",
+      "symbol": "µV"
+    },
+    {
+      "code": "C3",
+      "name": "microvolt per metre",
+      "symbol": "µV/m"
+    },
+    {
+      "code": "D80",
+      "name": "microwatt",
+      "symbol": "µW"
+    },
+    {
+      "code": "D85",
+      "name": "microwatt per square metre",
+      "symbol": "µW/m²"
+    },
+    {
+      "code": "M43",
+      "name": "mil",
+      "symbol": "mil"
+    },
+    {
+      "code": "M52",
+      "name": "mile (based on U.S. survey foot)",
+      "symbol": "mi (US survey)"
+    },
+    {
+      "code": "SMI",
+      "name": "mile (statute mile)",
+      "symbol": "mile"
+    },
+    {
+      "code": "M42",
+      "name": "mile (statute mile) per second squared",
+      "symbol": "mi/s²"
+    },
+    {
+      "code": "HM",
+      "name": "mile per hour (statute mile)",
+      "symbol": "mile/h"
+    },
+    {
+      "code": "M57",
+      "name": "mile per minute",
+      "symbol": "mi/min"
+    },
+    {
+      "code": "M58",
+      "name": "mile per second",
+      "symbol": "mi/s"
+    },
+    {
+      "code": "E12",
+      "name": "mille",
+      "symbol": ""
+    },
+    {
+      "code": "77",
+      "name": "milli-inch",
+      "symbol": "mil"
+    },
+    {
+      "code": "4K",
+      "name": "milliampere",
+      "symbol": "mA"
+    },
+    {
+      "code": "E09",
+      "name": "milliampere hour",
+      "symbol": "mA·h"
+    },
+    {
+      "code": "F59",
+      "name": "milliampere per bar",
+      "symbol": "mA/bar"
+    },
+    {
+      "code": "F08",
+      "name": "milliampere per inch",
+      "symbol": "mA/in"
+    },
+    {
+      "code": "G59",
+      "name": "milliampere per litre minute",
+      "symbol": "mA/(l·min)"
+    },
+    {
+      "code": "F76",
+      "name": "milliampere per millimetre",
+      "symbol": "mA/mm"
+    },
+    {
+      "code": "F57",
+      "name": "milliampere per pound-force per square inch",
+      "symbol": "mA/(lbf/in²)"
+    },
+    {
+      "code": "MLD",
+      "name": "milliard",
+      "symbol": ""
+    },
+    {
+      "code": "MBR",
+      "name": "millibar",
+      "symbol": "mbar"
+    },
+    {
+      "code": "F96",
+      "name": "millibar cubic metre per second",
+      "symbol": "mbar·m³/s"
+    },
+    {
+      "code": "F95",
+      "name": "millibar litre per second",
+      "symbol": "mbar·l/s"
+    },
+    {
+      "code": "F04",
+      "name": "millibar per bar",
+      "symbol": "mbar/bar"
+    },
+    {
+      "code": "F84",
+      "name": "millibar per kelvin",
+      "symbol": "mbar/K"
+    },
+    {
+      "code": "P34",
+      "name": "millicandela",
+      "symbol": "mcd"
+    },
+    {
+      "code": "D86",
+      "name": "millicoulomb",
+      "symbol": "mC"
+    },
+    {
+      "code": "D88",
+      "name": "millicoulomb per cubic metre",
+      "symbol": "mC/m³"
+    },
+    {
+      "code": "C8",
+      "name": "millicoulomb per kilogram",
+      "symbol": "mC/kg"
+    },
+    {
+      "code": "D89",
+      "name": "millicoulomb per square metre",
+      "symbol": "mC/m²"
+    },
+    {
+      "code": "MCU",
+      "name": "millicurie",
+      "symbol": "mCi"
+    },
+    {
+      "code": "KO",
+      "name": "milliequivalence caustic potash per gram of product",
+      "symbol": ""
+    },
+    {
+      "code": "C10",
+      "name": "millifarad",
+      "symbol": "mF"
+    },
+    {
+      "code": "C11",
+      "name": "milligal",
+      "symbol": "mGal"
+    },
+    {
+      "code": "MGM",
+      "name": "milligram",
+      "symbol": "mg"
+    },
+    {
+      "code": "F75",
+      "name": "milligram per bar",
+      "symbol": "mg/bar"
+    },
+    {
+      "code": "GP",
+      "name": "milligram per cubic metre",
+      "symbol": "mg/m³"
+    },
+    {
+      "code": "L18",
+      "name": "milligram per cubic metre bar",
+      "symbol": "(mg/m³)/bar"
+    },
+    {
+      "code": "L17",
+      "name": "milligram per cubic metre kelvin",
+      "symbol": "(mg/m³)/K"
+    },
+    {
+      "code": "F32",
+      "name": "milligram per day",
+      "symbol": "mg/d"
+    },
+    {
+      "code": "F70",
+      "name": "milligram per day bar",
+      "symbol": "mg/(d·bar)"
+    },
+    {
+      "code": "F43",
+      "name": "milligram per day kelvin",
+      "symbol": "mg/(d·K)"
+    },
+    {
+      "code": "H64",
+      "name": "milligram per gram",
+      "symbol": "mg/g"
+    },
+    {
+      "code": "4M",
+      "name": "milligram per hour",
+      "symbol": "mg/h"
+    },
+    {
+      "code": "F71",
+      "name": "milligram per hour bar",
+      "symbol": "mg/(h·bar)"
+    },
+    {
+      "code": "F44",
+      "name": "milligram per hour kelvin",
+      "symbol": "mg/(h·K)"
+    },
+    {
+      "code": "F16",
+      "name": "milligram per kelvin",
+      "symbol": "mg/K"
+    },
+    {
+      "code": "NA",
+      "name": "milligram per kilogram",
+      "symbol": "mg/kg"
+    },
+    {
+      "code": "M1",
+      "name": "milligram per litre",
+      "symbol": "mg/l"
+    },
+    {
+      "code": "C12",
+      "name": "milligram per metre",
+      "symbol": "mg/m"
+    },
+    {
+      "code": "F33",
+      "name": "milligram per minute",
+      "symbol": "mg/min"
+    },
+    {
+      "code": "F72",
+      "name": "milligram per minute bar",
+      "symbol": "mg/(min·bar)"
+    },
+    {
+      "code": "F45",
+      "name": "milligram per minute kelvin",
+      "symbol": "mg/(min·K)"
+    },
+    {
+      "code": "F34",
+      "name": "milligram per second",
+      "symbol": "mg/s"
+    },
+    {
+      "code": "F73",
+      "name": "milligram per second bar",
+      "symbol": "mg/(s·bar)"
+    },
+    {
+      "code": "F46",
+      "name": "milligram per second kelvin",
+      "symbol": "mg/(s·K)"
+    },
+    {
+      "code": "H63",
+      "name": "milligram per square centimetre",
+      "symbol": "mg/cm²"
+    },
+    {
+      "code": "GO",
+      "name": "milligram per square metre",
+      "symbol": "mg/m²"
+    },
+    {
+      "code": "C13",
+      "name": "milligray",
+      "symbol": "mGy"
+    },
+    {
+      "code": "P62",
+      "name": "milligray per hour",
+      "symbol": "mGy/h"
+    },
+    {
+      "code": "P58",
+      "name": "milligray per minute",
+      "symbol": "mGy/min"
+    },
+    {
+      "code": "P54",
+      "name": "milligray per second",
+      "symbol": "mGy/s"
+    },
+    {
+      "code": "C14",
+      "name": "millihenry",
+      "symbol": "mH"
+    },
+    {
+      "code": "H05",
+      "name": "millihenry per kiloohm",
+      "symbol": "mH/kΩ"
+    },
+    {
+      "code": "H06",
+      "name": "millihenry per ohm",
+      "symbol": "mH/Ω"
+    },
+    {
+      "code": "MTZ",
+      "name": "millihertz",
+      "symbol": "mHz"
+    },
+    {
+      "code": "C15",
+      "name": "millijoule",
+      "symbol": "mJ"
+    },
+    {
+      "code": "MLT",
+      "name": "millilitre",
+      "symbol": "ml"
+    },
+    {
+      "code": "G97",
+      "name": "millilitre per bar",
+      "symbol": "ml/bar"
+    },
+    {
+      "code": "H65",
+      "name": "millilitre per cubic metre",
+      "symbol": "ml/m³"
+    },
+    {
+      "code": "G54",
+      "name": "millilitre per day",
+      "symbol": "ml/d"
+    },
+    {
+      "code": "G90",
+      "name": "millilitre per day bar",
+      "symbol": "ml/(d·bar)"
+    },
+    {
+      "code": "G73",
+      "name": "millilitre per day kelvin",
+      "symbol": "ml/(d·K)"
+    },
+    {
+      "code": "G55",
+      "name": "millilitre per hour",
+      "symbol": "ml/h"
+    },
+    {
+      "code": "G91",
+      "name": "millilitre per hour bar",
+      "symbol": "ml/(h·bar)"
+    },
+    {
+      "code": "G74",
+      "name": "millilitre per hour kelvin",
+      "symbol": "ml/(h·K)"
+    },
+    {
+      "code": "G30",
+      "name": "millilitre per kelvin",
+      "symbol": "ml/K"
+    },
+    {
+      "code": "KX",
+      "name": "millilitre per kilogram",
+      "symbol": "ml/kg"
+    },
+    {
+      "code": "L19",
+      "name": "millilitre per litre",
+      "symbol": "ml/l"
+    },
+    {
+      "code": "41",
+      "name": "millilitre per minute",
+      "symbol": "ml/min"
+    },
+    {
+      "code": "G92",
+      "name": "millilitre per minute bar",
+      "symbol": "ml/(min·bar)"
+    },
+    {
+      "code": "G75",
+      "name": "millilitre per minute kelvin",
+      "symbol": "ml/(min·K)"
+    },
+    {
+      "code": "40",
+      "name": "millilitre per second",
+      "symbol": "ml/s"
+    },
+    {
+      "code": "G93",
+      "name": "millilitre per second bar",
+      "symbol": "ml/(s·bar)"
+    },
+    {
+      "code": "G76",
+      "name": "millilitre per second kelvin",
+      "symbol": "ml/(s·K)"
+    },
+    {
+      "code": "M22",
+      "name": "millilitre per square centimetre minute",
+      "symbol": "(ml/min)/cm²"
+    },
+    {
+      "code": "35",
+      "name": "millilitre per square centimetre second",
+      "symbol": "ml/(cm²·s)"
+    },
+    {
+      "code": "MMT",
+      "name": "millimetre",
+      "symbol": "mm"
+    },
+    {
+      "code": "G06",
+      "name": "millimetre per bar",
+      "symbol": "mm/bar"
+    },
+    {
+      "code": "E97",
+      "name": "millimetre per degree Celcius metre",
+      "symbol": "mm/(°C·m)"
+    },
+    {
+      "code": "H67",
+      "name": "millimetre per hour",
+      "symbol": "mm/h"
+    },
+    {
+      "code": "F53",
+      "name": "millimetre per kelvin",
+      "symbol": "mm/K"
+    },
+    {
+      "code": "H81",
+      "name": "millimetre per minute",
+      "symbol": "mm/min"
+    },
+    {
+      "code": "C16",
+      "name": "millimetre per second",
+      "symbol": "mm/s"
+    },
+    {
+      "code": "M41",
+      "name": "millimetre per second squared",
+      "symbol": "mm/s²"
+    },
+    {
+      "code": "H66",
+      "name": "millimetre per year",
+      "symbol": "mm/y"
+    },
+    {
+      "code": "C17",
+      "name": "millimetre squared per second",
+      "symbol": "mm²/s"
+    },
+    {
+      "code": "G77",
+      "name": "millimetre to the fourth power",
+      "symbol": "mm⁴"
+    },
+    {
+      "code": "C18",
+      "name": "millimole",
+      "symbol": "mmol"
+    },
+    {
+      "code": "H68",
+      "name": "millimole per gram",
+      "symbol": "mmol/g"
+    },
+    {
+      "code": "D87",
+      "name": "millimole per kilogram",
+      "symbol": "mmol/kg"
+    },
+    {
+      "code": "M33",
+      "name": "millimole per litre",
+      "symbol": "mmol/l"
+    },
+    {
+      "code": "C20",
+      "name": "millinewton",
+      "symbol": "mN"
+    },
+    {
+      "code": "D83",
+      "name": "millinewton metre",
+      "symbol": "mN·m"
+    },
+    {
+      "code": "C22",
+      "name": "millinewton per metre",
+      "symbol": "mN/m"
+    },
+    {
+      "code": "E45",
+      "name": "milliohm",
+      "symbol": "mΩ"
+    },
+    {
+      "code": "C23",
+      "name": "milliohm metre",
+      "symbol": "mΩ·m"
+    },
+    {
+      "code": "F54",
+      "name": "milliohm per metre",
+      "symbol": "mΩ/m"
+    },
+    {
+      "code": "MIO",
+      "name": "million",
+      "symbol": ""
+    },
+    {
+      "code": "M9",
+      "name": "million Btu per 1000 cubic foot",
+      "symbol": ""
+    },
+    {
+      "code": "E16",
+      "name": "million Btu(IT) per hour",
+      "symbol": ""
+    },
+    {
+      "code": "HMQ",
+      "name": "million cubic metre",
+      "symbol": ""
+    },
+    {
+      "code": "MIU",
+      "name": "million international unit",
+      "symbol": ""
+    },
+    {
+      "code": "74",
+      "name": "millipascal",
+      "symbol": "mPa"
+    },
+    {
+      "code": "P80",
+      "name": "millipascal per metre",
+      "symbol": "mPa/m"
+    },
+    {
+      "code": "C24",
+      "name": "millipascal second",
+      "symbol": "mPa·s"
+    },
+    {
+      "code": "L16",
+      "name": "millipascal second per bar",
+      "symbol": "mPa·s/bar"
+    },
+    {
+      "code": "L15",
+      "name": "millipascal second per kelvin",
+      "symbol": "mPa·s/K"
+    },
+    {
+      "code": "C25",
+      "name": "milliradian",
+      "symbol": "mrad"
+    },
+    {
+      "code": "2Y",
+      "name": "milliroentgen",
+      "symbol": "mR"
+    },
+    {
+      "code": "L31",
+      "name": "milliroentgen aequivalent men",
+      "symbol": "mrem"
+    },
+    {
+      "code": "C26",
+      "name": "millisecond",
+      "symbol": "ms"
+    },
+    {
+      "code": "C27",
+      "name": "millisiemens",
+      "symbol": "mS"
+    },
+    {
+      "code": "H61",
+      "name": "millisiemens per centimetre",
+      "symbol": "mS/cm"
+    },
+    {
+      "code": "C28",
+      "name": "millisievert",
+      "symbol": "mSv"
+    },
+    {
+      "code": "P71",
+      "name": "millisievert per hour",
+      "symbol": "mSv/h"
+    },
+    {
+      "code": "P75",
+      "name": "millisievert per minute",
+      "symbol": "mSv/min"
+    },
+    {
+      "code": "P66",
+      "name": "millisievert per second",
+      "symbol": "mSv/s"
+    },
+    {
+      "code": "C29",
+      "name": "millitesla",
+      "symbol": "mT"
+    },
+    {
+      "code": "2Z",
+      "name": "millivolt",
+      "symbol": "mV"
+    },
+    {
+      "code": "M35",
+      "name": "millivolt - ampere",
+      "symbol": "mV·A"
+    },
+    {
+      "code": "D49",
+      "name": "millivolt per kelvin",
+      "symbol": "mV/K"
+    },
+    {
+      "code": "C30",
+      "name": "millivolt per metre",
+      "symbol": "mV/m"
+    },
+    {
+      "code": "H62",
+      "name": "millivolt per minute",
+      "symbol": "mV/min"
+    },
+    {
+      "code": "C31",
+      "name": "milliwatt",
+      "symbol": "mW"
+    },
+    {
+      "code": "C32",
+      "name": "milliwatt per square metre",
+      "symbol": "mW/m²"
+    },
+    {
+      "code": "C33",
+      "name": "milliweber",
+      "symbol": "mWb"
+    },
+    {
+      "code": "D61",
+      "name": "minute [unit of angle]",
+      "symbol": "'"
+    },
+    {
+      "code": "MIN",
+      "name": "minute [unit of time]",
+      "symbol": "min"
+    },
+    {
+      "code": "5E",
+      "name": "MMSCF/day",
+      "symbol": ""
+    },
+    {
+      "code": "H77",
+      "name": "module width",
+      "symbol": ""
+    },
+    {
+      "code": "P52",
+      "name": "mol per cubic metre pascal",
+      "symbol": "(mol/m³)/Pa"
+    },
+    {
+      "code": "P51",
+      "name": "mol per kilogram pascal",
+      "symbol": "(mol/kg)/Pa"
+    },
+    {
+      "code": "C34",
+      "name": "mole",
+      "symbol": "mol"
+    },
+    {
+      "code": "C35",
+      "name": "mole per cubic decimetre",
+      "symbol": "mol/dm³"
+    },
+    {
+      "code": "C36",
+      "name": "mole per cubic metre",
+      "symbol": "mol/m³"
+    },
+    {
+      "code": "L29",
+      "name": "mole per cubic metre bar",
+      "symbol": "(mol/m³)/bar"
+    },
+    {
+      "code": "L28",
+      "name": "mole per cubic metre kelvin",
+      "symbol": "(mol/m³)/K"
+    },
+    {
+      "code": "P99",
+      "name": "mole per cubiv metre to the power sum of stoichiometric numbers",
+      "symbol": ""
+    },
+    {
+      "code": "L23",
+      "name": "mole per hour",
+      "symbol": "mol/h"
+    },
+    {
+      "code": "C19",
+      "name": "mole per kilogram",
+      "symbol": "mol/kg"
+    },
+    {
+      "code": "L25",
+      "name": "mole per kilogram bar",
+      "symbol": "(mol/kg)/bar"
+    },
+    {
+      "code": "L24",
+      "name": "mole per kilogram kelvin",
+      "symbol": "(mol/kg)/K"
+    },
+    {
+      "code": "C38",
+      "name": "mole per litre",
+      "symbol": "mol/l"
+    },
+    {
+      "code": "L27",
+      "name": "mole per litre bar",
+      "symbol": "(mol/l)/bar"
+    },
+    {
+      "code": "L26",
+      "name": "mole per litre kelvin",
+      "symbol": "(mol/l)/K"
+    },
+    {
+      "code": "L30",
+      "name": "mole per minute",
+      "symbol": "mol/min"
+    },
+    {
+      "code": "E95",
+      "name": "mole per second",
+      "symbol": "mol/s"
+    },
+    {
+      "code": "M4",
+      "name": "monetary value",
+      "symbol": ""
+    },
+    {
+      "code": "MON",
+      "name": "month",
+      "symbol": "mo"
+    },
+    {
+      "code": "ZZ",
+      "name": "mutually defined",
+      "symbol": ""
+    },
+    {
+      "code": "C39",
+      "name": "nanoampere",
+      "symbol": "nA"
+    },
+    {
+      "code": "C40",
+      "name": "nanocoulomb",
+      "symbol": "nC"
+    },
+    {
+      "code": "C41",
+      "name": "nanofarad",
+      "symbol": "nF"
+    },
+    {
+      "code": "C42",
+      "name": "nanofarad per metre",
+      "symbol": "nF/m"
+    },
+    {
+      "code": "L32",
+      "name": "nanogram per kilogram",
+      "symbol": "ng/kg"
+    },
+    {
+      "code": "P64",
+      "name": "nanogray per hour",
+      "symbol": "nGy/h"
+    },
+    {
+      "code": "P60",
+      "name": "nanogray per minute",
+      "symbol": "nGy/min"
+    },
+    {
+      "code": "P56",
+      "name": "nanogray per second",
+      "symbol": "nGy/s"
+    },
+    {
+      "code": "C43",
+      "name": "nanohenry",
+      "symbol": "nH"
+    },
+    {
+      "code": "C44",
+      "name": "nanohenry per metre",
+      "symbol": "nH/m"
+    },
+    {
+      "code": "Q34",
+      "name": "nanolitre",
+      "symbol": "nl"
+    },
+    {
+      "code": "C45",
+      "name": "nanometre",
+      "symbol": "nm"
+    },
+    {
+      "code": "Z9",
+      "name": "nanomole",
+      "symbol": "nmol"
+    },
+    {
+      "code": "P22",
+      "name": "nanoohm",
+      "symbol": "nΩ"
+    },
+    {
+      "code": "C46",
+      "name": "nanoohm metre",
+      "symbol": "nΩ·m"
+    },
+    {
+      "code": "C47",
+      "name": "nanosecond",
+      "symbol": "ns"
+    },
+    {
+      "code": "G44",
+      "name": "nanosiemens per centimetre",
+      "symbol": "nS/cm"
+    },
+    {
+      "code": "G45",
+      "name": "nanosiemens per metre",
+      "symbol": "nS/m"
+    },
+    {
+      "code": "P73",
+      "name": "nanosievert per hour",
+      "symbol": "nSv/h"
+    },
+    {
+      "code": "P77",
+      "name": "nanosievert per minute",
+      "symbol": "nSv/min"
+    },
+    {
+      "code": "P68",
+      "name": "nanosievert per second",
+      "symbol": "nSv/s"
+    },
+    {
+      "code": "C48",
+      "name": "nanotesla",
+      "symbol": "nT"
+    },
+    {
+      "code": "C49",
+      "name": "nanowatt",
+      "symbol": "nW"
+    },
+    {
+      "code": "Q16",
+      "name": "natural unit of information",
+      "symbol": ""
+    },
+    {
+      "code": "Q19",
+      "name": "natural unit of information per second",
+      "symbol": ""
+    },
+    {
+      "code": "NMI",
+      "name": "nautical mile",
+      "symbol": "n mile"
+    },
+    {
+      "code": "C50",
+      "name": "neper",
+      "symbol": "Np"
+    },
+    {
+      "code": "C51",
+      "name": "neper per second",
+      "symbol": "Np/s"
+    },
+    {
+      "code": "NTU",
+      "name": "Nephelometric turbidity unit",
+      "symbol": ""
+    },
+    {
+      "code": "58",
+      "name": "net kilogram",
+      "symbol": ""
+    },
+    {
+      "code": "NT",
+      "name": "net ton",
+      "symbol": ""
+    },
+    {
+      "code": "NEW",
+      "name": "newton",
+      "symbol": "N"
+    },
+    {
+      "code": "F88",
+      "name": "newton centimetre",
+      "symbol": "N·cm"
+    },
+    {
+      "code": "NU",
+      "name": "newton metre",
+      "symbol": "N·m"
+    },
+    {
+      "code": "F90",
+      "name": "newton metre per ampere",
+      "symbol": "N·m/A"
+    },
+    {
+      "code": "F89",
+      "name": "newton metre per degree",
+      "symbol": "Nm/°"
+    },
+    {
+      "code": "G19",
+      "name": "newton metre per kilogram",
+      "symbol": "N·m/kg"
+    },
+    {
+      "code": "Q27",
+      "name": "newton metre per metre",
+      "symbol": ""
+    },
+    {
+      "code": "M93",
+      "name": "newton metre per radian",
+      "symbol": "N·m/rad"
+    },
+    {
+      "code": "M34",
+      "name": "newton metre per square metre",
+      "symbol": "N·m/m²"
+    },
+    {
+      "code": "C53",
+      "name": "newton metre second",
+      "symbol": "N·m·s"
+    },
+    {
+      "code": "C54",
+      "name": "newton metre squared per kilogram squared",
+      "symbol": "N·m²/kg²"
+    },
+    {
+      "code": "H41",
+      "name": "newton metre watt to the power minus 0,5",
+      "symbol": "N·m·W⁻⁰‧⁵"
+    },
+    {
+      "code": "H40",
+      "name": "newton per ampere",
+      "symbol": "N/A"
+    },
+    {
+      "code": "M23",
+      "name": "newton per centimetre",
+      "symbol": "N/cm"
+    },
+    {
+      "code": "4P",
+      "name": "newton per metre",
+      "symbol": "N/m"
+    },
+    {
+      "code": "F47",
+      "name": "newton per millimetre",
+      "symbol": "N/mm"
+    },
+    {
+      "code": "E01",
+      "name": "newton per square centimetre",
+      "symbol": "N/cm²"
+    },
+    {
+      "code": "C55",
+      "name": "newton per square metre",
+      "symbol": "N/m²"
+    },
+    {
+      "code": "C56",
+      "name": "newton per square millimetre",
+      "symbol": "N/mm²"
+    },
+    {
+      "code": "C57",
+      "name": "newton second",
+      "symbol": "N·s"
+    },
+    {
+      "code": "C58",
+      "name": "newton second per metre",
+      "symbol": "N·s/m"
+    },
+    {
+      "code": "N36",
+      "name": "newton second per square metre",
+      "symbol": "(N/m²)·s"
+    },
+    {
+      "code": "P49",
+      "name": "newton square metre per ampere",
+      "symbol": "N·m²/A"
+    },
+    {
+      "code": "NIL",
+      "name": "nil",
+      "symbol": ""
+    },
+    {
+      "code": "NM3",
+      "name": "Normalised cubic metre",
+      "symbol": ""
+    },
+    {
+      "code": "Q39",
+      "name": "Normalized cubic metre per day",
+      "symbol": ""
+    },
+    {
+      "code": "Q40",
+      "name": "Normalized cubic metre per hour",
+      "symbol": ""
+    },
+    {
+      "code": "NAR",
+      "name": "number of articles",
+      "symbol": ""
+    },
+    {
+      "code": "NCL",
+      "name": "number of cells",
+      "symbol": ""
+    },
+    {
+      "code": "NIU",
+      "name": "number of international units",
+      "symbol": ""
+    },
+    {
+      "code": "JWL",
+      "name": "number of jewels",
+      "symbol": ""
+    },
+    {
+      "code": "NMP",
+      "name": "number of packs",
+      "symbol": ""
+    },
+    {
+      "code": "NPT",
+      "name": "number of parts",
+      "symbol": ""
+    },
+    {
+      "code": "D68",
+      "name": "number of words",
+      "symbol": ""
+    },
+    {
+      "code": "C59",
+      "name": "octave",
+      "symbol": ""
+    },
+    {
+      "code": "Q12",
+      "name": "octet",
+      "symbol": ""
+    },
+    {
+      "code": "Q13",
+      "name": "octet per second",
+      "symbol": ""
+    },
+    {
+      "code": "ODG",
+      "name": "ODS Grams",
+      "symbol": ""
+    },
+    {
+      "code": "ODK",
+      "name": "ODS Kilograms",
+      "symbol": ""
+    },
+    {
+      "code": "ODM",
+      "name": "ODS Milligrams",
+      "symbol": ""
+    },
+    {
+      "code": "OHM",
+      "name": "ohm",
+      "symbol": "Ω"
+    },
+    {
+      "code": "C60",
+      "name": "ohm centimetre",
+      "symbol": "Ω·cm"
+    },
+    {
+      "code": "P23",
+      "name": "ohm circular-mil per foot",
+      "symbol": "Ω·cmil/ft"
+    },
+    {
+      "code": "M24",
+      "name": "ohm kilometre",
+      "symbol": "Ω·km"
+    },
+    {
+      "code": "C61",
+      "name": "ohm metre",
+      "symbol": "Ω·m"
+    },
+    {
+      "code": "F56",
+      "name": "ohm per kilometre",
+      "symbol": "Ω/km"
+    },
+    {
+      "code": "H26",
+      "name": "ohm per metre",
+      "symbol": "Ω/m"
+    },
+    {
+      "code": "F55",
+      "name": "ohm per mile (statute mile)",
+      "symbol": "Ω/mi"
+    },
+    {
+      "code": "C62",
+      "name": "one",
+      "symbol": "1"
+    },
+    {
+      "code": "Q26",
+      "name": "one per one",
+      "symbol": ""
+    },
+    {
+      "code": "OPM",
+      "name": "oscillations per minute",
+      "symbol": "o/min"
+    },
+    {
+      "code": "ONZ",
+      "name": "ounce (avoirdupois)",
+      "symbol": "oz"
+    },
+    {
+      "code": "L39",
+      "name": "ounce (avoirdupois) per cubic inch",
+      "symbol": "oz/in³"
+    },
+    {
+      "code": "G32",
+      "name": "ounce (avoirdupois) per cubic yard",
+      "symbol": "oz/yd³"
+    },
+    {
+      "code": "L33",
+      "name": "ounce (avoirdupois) per day",
+      "symbol": "oz/d"
+    },
+    {
+      "code": "L37",
+      "name": "ounce (avoirdupois) per gallon (UK)",
+      "symbol": "oz/gal (UK)"
+    },
+    {
+      "code": "L38",
+      "name": "ounce (avoirdupois) per gallon (US)",
+      "symbol": "oz/gal (US)"
+    },
+    {
+      "code": "L34",
+      "name": "ounce (avoirdupois) per hour",
+      "symbol": "oz/h"
+    },
+    {
+      "code": "L35",
+      "name": "ounce (avoirdupois) per minute",
+      "symbol": "oz/min"
+    },
+    {
+      "code": "L36",
+      "name": "ounce (avoirdupois) per second",
+      "symbol": "oz/s"
+    },
+    {
+      "code": "N22",
+      "name": "ounce (avoirdupois) per square inch",
+      "symbol": "oz/in²"
+    },
+    {
+      "code": "L40",
+      "name": "ounce (avoirdupois)-force",
+      "symbol": "ozf"
+    },
+    {
+      "code": "L41",
+      "name": "ounce (avoirdupois)-force inch",
+      "symbol": "ozf·in"
+    },
+    {
+      "code": "J95",
+      "name": "ounce (UK fluid) per day",
+      "symbol": "fl oz (UK)/d"
+    },
+    {
+      "code": "J96",
+      "name": "ounce (UK fluid) per hour",
+      "symbol": "fl oz (UK)/h"
+    },
+    {
+      "code": "J97",
+      "name": "ounce (UK fluid) per minute",
+      "symbol": "fl oz (UK)/min"
+    },
+    {
+      "code": "J98",
+      "name": "ounce (UK fluid) per second",
+      "symbol": "fl oz (UK)/s"
+    },
+    {
+      "code": "J99",
+      "name": "ounce (US fluid) per day",
+      "symbol": "fl oz (US)/d"
+    },
+    {
+      "code": "K10",
+      "name": "ounce (US fluid) per hour",
+      "symbol": "fl oz (US)/h"
+    },
+    {
+      "code": "K11",
+      "name": "ounce (US fluid) per minute",
+      "symbol": "fl oz (US)/min"
+    },
+    {
+      "code": "K12",
+      "name": "ounce (US fluid) per second",
+      "symbol": "fl oz (US)/s"
+    },
+    {
+      "code": "4R",
+      "name": "ounce foot",
+      "symbol": "oz·ft"
+    },
+    {
+      "code": "4Q",
+      "name": "ounce inch",
+      "symbol": "oz·in"
+    },
+    {
+      "code": "37",
+      "name": "ounce per square foot",
+      "symbol": "oz/ft²"
+    },
+    {
+      "code": "38",
+      "name": "ounce per square foot per 0,01inch",
+      "symbol": ""
+    },
+    {
+      "code": "ON",
+      "name": "ounce per square yard",
+      "symbol": "oz/yd²"
+    },
+    {
+      "code": "11",
+      "name": "outfit",
+      "symbol": ""
+    },
+    {
+      "code": "OT",
+      "name": "overtime hour",
+      "symbol": ""
+    },
+    {
+      "code": "ODE",
+      "name": "ozone depletion equivalent",
+      "symbol": ""
+    },
+    {
+      "code": "PD",
+      "name": "pad",
+      "symbol": ""
+    },
+    {
+      "code": "ZP",
+      "name": "page",
+      "symbol": ""
+    },
+    {
+      "code": "QA",
+      "name": "page - facsimile",
+      "symbol": ""
+    },
+    {
+      "code": "QB",
+      "name": "page - hardcopy",
+      "symbol": ""
+    },
+    {
+      "code": "PQ",
+      "name": "page per inch",
+      "symbol": ""
+    },
+    {
+      "code": "PR",
+      "name": "pair",
+      "symbol": ""
+    },
+    {
+      "code": "OA",
+      "name": "panel",
+      "symbol": ""
+    },
+    {
+      "code": "C63",
+      "name": "parsec",
+      "symbol": "pc"
+    },
+    {
+      "code": "61",
+      "name": "part per billion (US)",
+      "symbol": ""
+    },
+    {
+      "code": "E40",
+      "name": "part per hundred thousand",
+      "symbol": ""
+    },
+    {
+      "code": "59",
+      "name": "part per million",
+      "symbol": ""
+    },
+    {
+      "code": "NX",
+      "name": "part per thousand",
+      "symbol": ""
+    },
+    {
+      "code": "PAL",
+      "name": "pascal",
+      "symbol": "Pa"
+    },
+    {
+      "code": "G01",
+      "name": "pascal cubic metre per second",
+      "symbol": "Pa·m³/s"
+    },
+    {
+      "code": "F99",
+      "name": "pascal litre per second",
+      "symbol": "Pa·l/s"
+    },
+    {
+      "code": "F07",
+      "name": "pascal per bar",
+      "symbol": "Pa/bar"
+    },
+    {
+      "code": "C64",
+      "name": "pascal per kelvin",
+      "symbol": "Pa/K"
+    },
+    {
+      "code": "H42",
+      "name": "pascal per metre",
+      "symbol": "Pa/m"
+    },
+    {
+      "code": "C65",
+      "name": "pascal second",
+      "symbol": "Pa·s"
+    },
+    {
+      "code": "H07",
+      "name": "pascal second per bar",
+      "symbol": "Pa·s/bar"
+    },
+    {
+      "code": "C66",
+      "name": "pascal second per cubic metre",
+      "symbol": "Pa·s/m³"
+    },
+    {
+      "code": "F77",
+      "name": "pascal second per kelvin",
+      "symbol": "Pa.s/K"
+    },
+    {
+      "code": "M32",
+      "name": "pascal second per litre",
+      "symbol": "Pa·s/l"
+    },
+    {
+      "code": "C67",
+      "name": "pascal second per metre",
+      "symbol": "Pa· s/m"
+    },
+    {
+      "code": "P79",
+      "name": "pascal square metre per kilogram",
+      "symbol": "Pa/(kg/m²)"
+    },
+    {
+      "code": "P42",
+      "name": "pascal squared second",
+      "symbol": "Pa²·s"
+    },
+    {
+      "code": "P98",
+      "name": "pascal to the power sum of stoichiometric numbers",
+      "symbol": ""
+    },
+    {
+      "code": "E82",
+      "name": "pebibit per cubic metre",
+      "symbol": ""
+    },
+    {
+      "code": "E80",
+      "name": "pebibit per metre",
+      "symbol": ""
+    },
+    {
+      "code": "E81",
+      "name": "pebibit per square metre",
+      "symbol": ""
+    },
+    {
+      "code": "E60",
+      "name": "pebibyte",
+      "symbol": ""
+    },
+    {
+      "code": "G23",
+      "name": "peck",
+      "symbol": "pk (US)"
+    },
+    {
+      "code": "L43",
+      "name": "peck (UK)",
+      "symbol": "pk (UK)"
+    },
+    {
+      "code": "L44",
+      "name": "peck (UK) per day",
+      "symbol": "pk (UK)/d"
+    },
+    {
+      "code": "L45",
+      "name": "peck (UK) per hour",
+      "symbol": "pk (UK)/h"
+    },
+    {
+      "code": "L46",
+      "name": "peck (UK) per minute",
+      "symbol": "pk (UK)/min"
+    },
+    {
+      "code": "L47",
+      "name": "peck (UK) per second",
+      "symbol": "pk (UK)/s"
+    },
+    {
+      "code": "L48",
+      "name": "peck (US dry) per day",
+      "symbol": "pk (US dry)/d"
+    },
+    {
+      "code": "L49",
+      "name": "peck (US dry) per hour",
+      "symbol": "pk (US dry)/h"
+    },
+    {
+      "code": "L50",
+      "name": "peck (US dry) per minute",
+      "symbol": "pk (US dry)/min"
+    },
+    {
+      "code": "L51",
+      "name": "peck (US dry) per second",
+      "symbol": "pk (US dry)/s"
+    },
+    {
+      "code": "N1",
+      "name": "pen calorie",
+      "symbol": ""
+    },
+    {
+      "code": "D23",
+      "name": "pen gram (protein)",
+      "symbol": ""
+    },
+    {
+      "code": "DWT",
+      "name": "pennyweight",
+      "symbol": ""
+    },
+    {
+      "code": "J12",
+      "name": "per mille per psi",
+      "symbol": ""
+    },
+    {
+      "code": "P1",
+      "name": "percent",
+      "symbol": "%"
+    },
+    {
+      "code": "H96",
+      "name": "percent per bar",
+      "symbol": ""
+    },
+    {
+      "code": "H73",
+      "name": "percent per decakelvin",
+      "symbol": ""
+    },
+    {
+      "code": "H90",
+      "name": "percent per degree",
+      "symbol": ""
+    },
+    {
+      "code": "M25",
+      "name": "percent per degree Celsius",
+      "symbol": ""
+    },
+    {
+      "code": "H72",
+      "name": "percent per hectobar",
+      "symbol": ""
+    },
+    {
+      "code": "H93",
+      "name": "percent per hundred",
+      "symbol": ""
+    },
+    {
+      "code": "H98",
+      "name": "percent per inch",
+      "symbol": ""
+    },
+    {
+      "code": "H25",
+      "name": "percent per kelvin",
+      "symbol": ""
+    },
+    {
+      "code": "H99",
+      "name": "percent per metre",
+      "symbol": ""
+    },
+    {
+      "code": "J10",
+      "name": "percent per millimetre",
+      "symbol": ""
+    },
+    {
+      "code": "H71",
+      "name": "percent per month",
+      "symbol": ""
+    },
+    {
+      "code": "H89",
+      "name": "percent per ohm",
+      "symbol": ""
+    },
+    {
+      "code": "H92",
+      "name": "percent per one hundred thousand",
+      "symbol": ""
+    },
+    {
+      "code": "H91",
+      "name": "percent per ten thousand",
+      "symbol": ""
+    },
+    {
+      "code": "H94",
+      "name": "percent per thousand",
+      "symbol": ""
+    },
+    {
+      "code": "H95",
+      "name": "percent per volt",
+      "symbol": ""
+    },
+    {
+      "code": "VP",
+      "name": "percent volume",
+      "symbol": ""
+    },
+    {
+      "code": "60",
+      "name": "percent weight",
+      "symbol": ""
+    },
+    {
+      "code": "P91",
+      "name": "perm (0 ºC)",
+      "symbol": ""
+    },
+    {
+      "code": "P92",
+      "name": "perm (23 ºC)",
+      "symbol": ""
+    },
+    {
+      "code": "IE",
+      "name": "person",
+      "symbol": ""
+    },
+    {
+      "code": "E78",
+      "name": "petabit",
+      "symbol": ""
+    },
+    {
+      "code": "E79",
+      "name": "petabit per second",
+      "symbol": ""
+    },
+    {
+      "code": "E36",
+      "name": "petabyte",
+      "symbol": ""
+    },
+    {
+      "code": "C68",
+      "name": "petajoule",
+      "symbol": "PJ"
+    },
+    {
+      "code": "N12",
+      "name": "Pferdestaerke",
+      "symbol": "PS"
+    },
+    {
+      "code": "M86",
+      "name": "pfund",
+      "symbol": "pfd"
+    },
+    {
+      "code": "Q30",
+      "name": "pH (potential of Hydrogen)",
+      "symbol": "pH"
+    },
+    {
+      "code": "C69",
+      "name": "phon",
+      "symbol": ""
+    },
+    {
+      "code": "P26",
+      "name": "phot",
+      "symbol": "ph"
+    },
+    {
+      "code": "R1",
+      "name": "pica",
+      "symbol": ""
+    },
+    {
+      "code": "C70",
+      "name": "picoampere",
+      "symbol": "pA"
+    },
+    {
+      "code": "C71",
+      "name": "picocoulomb",
+      "symbol": "pC"
+    },
+    {
+      "code": "4T",
+      "name": "picofarad",
+      "symbol": "pF"
+    },
+    {
+      "code": "C72",
+      "name": "picofarad per metre",
+      "symbol": "pF/m"
+    },
+    {
+      "code": "C73",
+      "name": "picohenry",
+      "symbol": "pH"
+    },
+    {
+      "code": "Q33",
+      "name": "picolitre",
+      "symbol": "pl"
+    },
+    {
+      "code": "C52",
+      "name": "picometre",
+      "symbol": "pm"
+    },
+    {
+      "code": "H69",
+      "name": "picopascal per kilometre",
+      "symbol": "pPa/km"
+    },
+    {
+      "code": "H70",
+      "name": "picosecond",
+      "symbol": "ps"
+    },
+    {
+      "code": "N92",
+      "name": "picosiemens",
+      "symbol": "pS"
+    },
+    {
+      "code": "L42",
+      "name": "picosiemens per metre",
+      "symbol": "pS/m"
+    },
+    {
+      "code": "N99",
+      "name": "picovolt",
+      "symbol": "pV"
+    },
+    {
+      "code": "C75",
+      "name": "picowatt",
+      "symbol": "pW"
+    },
+    {
+      "code": "C76",
+      "name": "picowatt per square metre",
+      "symbol": "pW/m²"
+    },
+    {
+      "code": "H87",
+      "name": "piece",
+      "symbol": ""
+    },
+    {
+      "code": "HAD",
+      "name": "Piece Day",
+      "symbol": ""
+    },
+    {
+      "code": "HMO",
+      "name": "Piece Month",
+      "symbol": ""
+    },
+    {
+      "code": "HWE",
+      "name": "Piece Week",
+      "symbol": ""
+    },
+    {
+      "code": "E19",
+      "name": "ping",
+      "symbol": ""
+    },
+    {
+      "code": "PTI",
+      "name": "pint (UK)",
+      "symbol": "pt (UK)"
+    },
+    {
+      "code": "L53",
+      "name": "pint (UK) per day",
+      "symbol": "pt (UK)/d"
+    },
+    {
+      "code": "L54",
+      "name": "pint (UK) per hour",
+      "symbol": "pt (UK)/h"
+    },
+    {
+      "code": "L55",
+      "name": "pint (UK) per minute",
+      "symbol": "pt (UK)/min"
+    },
+    {
+      "code": "L56",
+      "name": "pint (UK) per second",
+      "symbol": "pt (UK)/s"
+    },
+    {
+      "code": "L61",
+      "name": "pint (US dry)",
+      "symbol": "pt (US dry)"
+    },
+    {
+      "code": "L57",
+      "name": "pint (US liquid) per day",
+      "symbol": "pt (US liq.)/d"
+    },
+    {
+      "code": "L58",
+      "name": "pint (US liquid) per hour",
+      "symbol": "pt (US liq.)/h"
+    },
+    {
+      "code": "L59",
+      "name": "pint (US liquid) per minute",
+      "symbol": "pt (US liq.)/min"
+    },
+    {
+      "code": "L60",
+      "name": "pint (US liquid) per second",
+      "symbol": "pt (US liq.)/s"
+    },
+    {
+      "code": "PT",
+      "name": "pint (US)",
+      "symbol": "pt (US)"
+    },
+    {
+      "code": "JNT",
+      "name": "pipeline joint",
+      "symbol": ""
+    },
+    {
+      "code": "PI",
+      "name": "pitch",
+      "symbol": ""
+    },
+    {
+      "code": "E37",
+      "name": "pixel",
+      "symbol": ""
+    },
+    {
+      "code": "89",
+      "name": "poise",
+      "symbol": "P"
+    },
+    {
+      "code": "F06",
+      "name": "poise per bar",
+      "symbol": "P/bar"
+    },
+    {
+      "code": "F86",
+      "name": "poise per kelvin",
+      "symbol": "P/K"
+    },
+    {
+      "code": "N35",
+      "name": "poise per pascal",
+      "symbol": "P/Pa"
+    },
+    {
+      "code": "M78",
+      "name": "pond",
+      "symbol": "p"
+    },
+    {
+      "code": "PTN",
+      "name": "portion",
+      "symbol": ""
+    },
+    {
+      "code": "LBR",
+      "name": "pound",
+      "symbol": "lb"
+    },
+    {
+      "code": "K69",
+      "name": "pound (avoirdupois) per cubic foot degree Fahrenheit",
+      "symbol": "(lb/ft³)/°F"
+    },
+    {
+      "code": "K70",
+      "name": "pound (avoirdupois) per cubic foot psi",
+      "symbol": "(lb/ft³)/psi"
+    },
+    {
+      "code": "K75",
+      "name": "pound (avoirdupois) per cubic inch degree Fahrenheit",
+      "symbol": "(lb/in³)/°F"
+    },
+    {
+      "code": "K76",
+      "name": "pound (avoirdupois) per cubic inch psi",
+      "symbol": "(lb/in³)/psi"
+    },
+    {
+      "code": "K66",
+      "name": "pound (avoirdupois) per day",
+      "symbol": "lb/d"
+    },
+    {
+      "code": "K64",
+      "name": "pound (avoirdupois) per degree Fahrenheit",
+      "symbol": "lb/°F"
+    },
+    {
+      "code": "K71",
+      "name": "pound (avoirdupois) per gallon (UK)",
+      "symbol": "lb/gal (UK)"
+    },
+    {
+      "code": "K73",
+      "name": "pound (avoirdupois) per hour degree Fahrenheit",
+      "symbol": "(lb/h)/°F"
+    },
+    {
+      "code": "K74",
+      "name": "pound (avoirdupois) per hour psi",
+      "symbol": "(lb/h)/psi"
+    },
+    {
+      "code": "K78",
+      "name": "pound (avoirdupois) per minute",
+      "symbol": "lb/min"
+    },
+    {
+      "code": "K79",
+      "name": "pound (avoirdupois) per minute degree Fahrenheit",
+      "symbol": "lb/(min·°F)"
+    },
+    {
+      "code": "K80",
+      "name": "pound (avoirdupois) per minute psi",
+      "symbol": "(lb/min)/psi"
+    },
+    {
+      "code": "K77",
+      "name": "pound (avoirdupois) per psi",
+      "symbol": "lb/psi"
+    },
+    {
+      "code": "K81",
+      "name": "pound (avoirdupois) per second",
+      "symbol": "lb/s"
+    },
+    {
+      "code": "K82",
+      "name": "pound (avoirdupois) per second degree Fahrenheit",
+      "symbol": "(lb/s)/°F"
+    },
+    {
+      "code": "K83",
+      "name": "pound (avoirdupois) per second psi",
+      "symbol": "(lb/s)/psi"
+    },
+    {
+      "code": "K65",
+      "name": "pound (avoirdupois) square foot",
+      "symbol": "lb·ft²"
+    },
+    {
+      "code": "N10",
+      "name": "pound foot per second",
+      "symbol": "lb·(ft/s)"
+    },
+    {
+      "code": "N11",
+      "name": "pound inch per second",
+      "symbol": "lb·(in/s)"
+    },
+    {
+      "code": "F20",
+      "name": "pound inch squared",
+      "symbol": "lb·in²"
+    },
+    {
+      "code": "P44",
+      "name": "pound mole",
+      "symbol": "lbmol"
+    },
+    {
+      "code": "P46",
+      "name": "pound mole per minute",
+      "symbol": "lbmol/h"
+    },
+    {
+      "code": "P48",
+      "name": "pound mole per pound",
+      "symbol": "lbmol/lb"
+    },
+    {
+      "code": "P45",
+      "name": "pound mole per second",
+      "symbol": "lbmol/s"
+    },
+    {
+      "code": "87",
+      "name": "pound per cubic foot",
+      "symbol": "lb/ft³"
+    },
+    {
+      "code": "LA",
+      "name": "pound per cubic inch",
+      "symbol": "lb/in³"
+    },
+    {
+      "code": "K84",
+      "name": "pound per cubic yard",
+      "symbol": "lb/yd³"
+    },
+    {
+      "code": "P2",
+      "name": "pound per foot",
+      "symbol": "lb/ft"
+    },
+    {
+      "code": "N44",
+      "name": "pound per foot day",
+      "symbol": "lb/(ft·d)"
+    },
+    {
+      "code": "K67",
+      "name": "pound per foot hour",
+      "symbol": "lb/(ft·h)"
+    },
+    {
+      "code": "N43",
+      "name": "pound per foot minute",
+      "symbol": "lb/(ft·min)"
+    },
+    {
+      "code": "K68",
+      "name": "pound per foot second",
+      "symbol": "lb/(ft·s)"
+    },
+    {
+      "code": "GE",
+      "name": "pound per gallon (US)",
+      "symbol": "lb/gal (US)"
+    },
+    {
+      "code": "4U",
+      "name": "pound per hour",
+      "symbol": "lb/h"
+    },
+    {
+      "code": "PO",
+      "name": "pound per inch of length",
+      "symbol": "lb/in"
+    },
+    {
+      "code": "M91",
+      "name": "pound per pound",
+      "symbol": "lb/lb"
+    },
+    {
+      "code": "RP",
+      "name": "pound per ream",
+      "symbol": ""
+    },
+    {
+      "code": "FP",
+      "name": "pound per square foot",
+      "symbol": "lb/ft²"
+    },
+    {
+      "code": "80",
+      "name": "pound per square inch absolute",
+      "symbol": "lb/in²"
+    },
+    {
+      "code": "N25",
+      "name": "pound per square yard",
+      "symbol": "lb/yd²"
+    },
+    {
+      "code": "M84",
+      "name": "pound per yard",
+      "symbol": "lb/yd"
+    },
+    {
+      "code": "C78",
+      "name": "pound-force",
+      "symbol": "lbf"
+    },
+    {
+      "code": "M92",
+      "name": "pound-force foot",
+      "symbol": "lbf·ft"
+    },
+    {
+      "code": "F22",
+      "name": "pound-force foot per ampere",
+      "symbol": "lbf·ft/A"
+    },
+    {
+      "code": "P89",
+      "name": "pound-force foot per inch",
+      "symbol": ""
+    },
+    {
+      "code": "G20",
+      "name": "pound-force foot per pound",
+      "symbol": "lbf·ft/lb"
+    },
+    {
+      "code": "F21",
+      "name": "pound-force inch",
+      "symbol": "lbf·in"
+    },
+    {
+      "code": "P90",
+      "name": "pound-force inch per inch",
+      "symbol": ""
+    },
+    {
+      "code": "F17",
+      "name": "pound-force per foot",
+      "symbol": "lbf/ft"
+    },
+    {
+      "code": "F48",
+      "name": "pound-force per inch",
+      "symbol": "lbf/in"
+    },
+    {
+      "code": "K85",
+      "name": "pound-force per square foot",
+      "symbol": "lbf/ft²"
+    },
+    {
+      "code": "PS",
+      "name": "pound-force per square inch",
+      "symbol": "lbf/in²"
+    },
+    {
+      "code": "K86",
+      "name": "pound-force per square inch degree Fahrenheit",
+      "symbol": "psi/°F"
+    },
+    {
+      "code": "N33",
+      "name": "pound-force per yard",
+      "symbol": "lbf/yd"
+    },
+    {
+      "code": "K91",
+      "name": "pound-force second per square foot",
+      "symbol": "lbf·s/ft²"
+    },
+    {
+      "code": "K92",
+      "name": "pound-force second per square inch",
+      "symbol": "lbf·s/in²"
+    },
+    {
+      "code": "M76",
+      "name": "poundal",
+      "symbol": "pdl"
+    },
+    {
+      "code": "M95",
+      "name": "poundal foot",
+      "symbol": "pdl·ft"
+    },
+    {
+      "code": "M96",
+      "name": "poundal inch",
+      "symbol": "pdl·in"
+    },
+    {
+      "code": "N32",
+      "name": "poundal per inch",
+      "symbol": "pdl/in"
+    },
+    {
+      "code": "N21",
+      "name": "poundal per square foot",
+      "symbol": "pdl/ft²"
+    },
+    {
+      "code": "N26",
+      "name": "poundal per square inch",
+      "symbol": "pdl/in²"
+    },
+    {
+      "code": "N34",
+      "name": "poundal second per square foot",
+      "symbol": "(pdl/ft²)·s"
+    },
+    {
+      "code": "N42",
+      "name": "poundal second per square inch",
+      "symbol": "(pdl/in²)·s"
+    },
+    {
+      "code": "N3",
+      "name": "print point",
+      "symbol": ""
+    },
+    {
+      "code": "PGL",
+      "name": "proof gallon",
+      "symbol": ""
+    },
+    {
+      "code": "PFL",
+      "name": "proof litre",
+      "symbol": ""
+    },
+    {
+      "code": "K87",
+      "name": "psi cubic inch per second",
+      "symbol": "psi·in³/s"
+    },
+    {
+      "code": "K89",
+      "name": "psi cubic metre per second",
+      "symbol": "psi·m³/s"
+    },
+    {
+      "code": "K90",
+      "name": "psi cubic yard per second",
+      "symbol": "psi·yd³/s"
+    },
+    {
+      "code": "K88",
+      "name": "psi litre per second",
+      "symbol": "psi·l/s"
+    },
+    {
+      "code": "P86",
+      "name": "psi per inch",
+      "symbol": "psi/in"
+    },
+    {
+      "code": "L52",
+      "name": "psi per psi",
+      "symbol": "psi/psi"
+    },
+    {
+      "code": "N70",
+      "name": "quad (1015 BtuIT)",
+      "symbol": "quad"
+    },
+    {
+      "code": "K94",
+      "name": "quart (UK liquid) per day",
+      "symbol": "qt (UK liq.)/d"
+    },
+    {
+      "code": "K95",
+      "name": "quart (UK liquid) per hour",
+      "symbol": "qt (UK liq.)/h"
+    },
+    {
+      "code": "K96",
+      "name": "quart (UK liquid) per minute",
+      "symbol": "qt (UK liq.)/min"
+    },
+    {
+      "code": "K97",
+      "name": "quart (UK liquid) per second",
+      "symbol": "qt (UK liq.)/s"
+    },
+    {
+      "code": "QTI",
+      "name": "quart (UK)",
+      "symbol": "qt (UK)"
+    },
+    {
+      "code": "L62",
+      "name": "quart (US dry)",
+      "symbol": "qt (US dry)"
+    },
+    {
+      "code": "K98",
+      "name": "quart (US liquid) per day",
+      "symbol": "qt (US liq.)/d"
+    },
+    {
+      "code": "K99",
+      "name": "quart (US liquid) per hour",
+      "symbol": "qt (US liq.)/h"
+    },
+    {
+      "code": "L10",
+      "name": "quart (US liquid) per minute",
+      "symbol": "qt (US liq.)/min"
+    },
+    {
+      "code": "L11",
+      "name": "quart (US liquid) per second",
+      "symbol": "qt (US liq.)/s"
+    },
+    {
+      "code": "QT",
+      "name": "quart (US)",
+      "symbol": "qt (US)"
+    },
+    {
+      "code": "QAN",
+      "name": "quarter (of a year)",
+      "symbol": ""
+    },
+    {
+      "code": "QTR",
+      "name": "quarter (UK)",
+      "symbol": ""
+    },
+    {
+      "code": "QR",
+      "name": "quire",
+      "symbol": ""
+    },
+    {
+      "code": "H80",
+      "name": "rack unit",
+      "symbol": ""
+    },
+    {
+      "code": "C80",
+      "name": "rad",
+      "symbol": "rad"
+    },
+    {
+      "code": "C81",
+      "name": "radian",
+      "symbol": "rad"
+    },
+    {
+      "code": "C84",
+      "name": "radian per metre",
+      "symbol": "rad/m"
+    },
+    {
+      "code": "2A",
+      "name": "radian per second",
+      "symbol": "rad/s"
+    },
+    {
+      "code": "2B",
+      "name": "radian per second squared",
+      "symbol": "rad/s²"
+    },
+    {
+      "code": "C83",
+      "name": "radian square metre per kilogram",
+      "symbol": "rad·m²/kg"
+    },
+    {
+      "code": "C82",
+      "name": "radian square metre per mole",
+      "symbol": "rad·m²/mol"
+    },
+    {
+      "code": "A9",
+      "name": "rate",
+      "symbol": ""
+    },
+    {
+      "code": "13",
+      "name": "ration",
+      "symbol": ""
+    },
+    {
+      "code": "RM",
+      "name": "ream",
+      "symbol": ""
+    },
+    {
+      "code": "C85",
+      "name": "reciprocal angstrom",
+      "symbol": "Å⁻¹"
+    },
+    {
+      "code": "F58",
+      "name": "reciprocal bar",
+      "symbol": "1/bar"
+    },
+    {
+      "code": "E90",
+      "name": "reciprocal centimetre",
+      "symbol": ""
+    },
+    {
+      "code": "H50",
+      "name": "reciprocal cubic centimetre",
+      "symbol": "cm⁻³"
+    },
+    {
+      "code": "K20",
+      "name": "reciprocal cubic foot",
+      "symbol": "1/ft³"
+    },
+    {
+      "code": "K49",
+      "name": "reciprocal cubic inch",
+      "symbol": "1/in³"
+    },
+    {
+      "code": "C86",
+      "name": "reciprocal cubic metre",
+      "symbol": "m⁻³"
+    },
+    {
+      "code": "C87",
+      "name": "reciprocal cubic metre per second",
+      "symbol": "m⁻³/s"
+    },
+    {
+      "code": "L20",
+      "name": "reciprocal cubic millimetre",
+      "symbol": "1/mm³"
+    },
+    {
+      "code": "M10",
+      "name": "reciprocal cubic yard",
+      "symbol": "1/yd³"
+    },
+    {
+      "code": "E91",
+      "name": "reciprocal day",
+      "symbol": ""
+    },
+    {
+      "code": "J26",
+      "name": "reciprocal degree Fahrenheit",
+      "symbol": "1/°F"
+    },
+    {
+      "code": "C88",
+      "name": "reciprocal electron volt per cubic metre",
+      "symbol": "eV⁻¹/m³"
+    },
+    {
+      "code": "C89",
+      "name": "reciprocal henry",
+      "symbol": "H⁻¹"
+    },
+    {
+      "code": "H10",
+      "name": "reciprocal hour",
+      "symbol": "1/h"
+    },
+    {
+      "code": "Q24",
+      "name": "reciprocal inch",
+      "symbol": ""
+    },
+    {
+      "code": "N91",
+      "name": "reciprocal joule",
+      "symbol": "1/J"
+    },
+    {
+      "code": "C90",
+      "name": "reciprocal joule per cubic metre",
+      "symbol": "J⁻¹/m³"
+    },
+    {
+      "code": "C91",
+      "name": "reciprocal kelvin or kelvin to the power minus one",
+      "symbol": "K⁻¹"
+    },
+    {
+      "code": "M21",
+      "name": "reciprocal kilovolt - ampere reciprocal hour",
+      "symbol": "1/kVAh"
+    },
+    {
+      "code": "K63",
+      "name": "reciprocal litre",
+      "symbol": "1/l"
+    },
+    {
+      "code": "M20",
+      "name": "reciprocal megakelvin or megakelvin to the power minus one",
+      "symbol": "1/MK"
+    },
+    {
+      "code": "C92",
+      "name": "reciprocal metre",
+      "symbol": "m⁻¹"
+    },
+    {
+      "code": "B81",
+      "name": "reciprocal metre squared reciprocal second",
+      "symbol": "m⁻²/s"
+    },
+    {
+      "code": "C94",
+      "name": "reciprocal minute",
+      "symbol": "min⁻¹"
+    },
+    {
+      "code": "C95",
+      "name": "reciprocal mole",
+      "symbol": "mol⁻¹"
+    },
+    {
+      "code": "H11",
+      "name": "reciprocal month",
+      "symbol": "1/mo"
+    },
+    {
+      "code": "C96",
+      "name": "reciprocal pascal or pascal to the power minus one",
+      "symbol": "Pa⁻¹"
+    },
+    {
+      "code": "K93",
+      "name": "reciprocal psi",
+      "symbol": "1/psi"
+    },
+    {
+      "code": "P97",
+      "name": "reciprocal radian",
+      "symbol": ""
+    },
+    {
+      "code": "C97",
+      "name": "reciprocal second",
+      "symbol": "s⁻¹"
+    },
+    {
+      "code": "C98",
+      "name": "reciprocal second per cubic metre",
+      "symbol": "s⁻¹/m³"
+    },
+    {
+      "code": "C99",
+      "name": "reciprocal second per metre squared",
+      "symbol": "s⁻¹/m²"
+    },
+    {
+      "code": "D1",
+      "name": "reciprocal second per steradian",
+      "symbol": "s⁻¹/sr"
+    },
+    {
+      "code": "D2",
+      "name": "reciprocal second per steradian metre squared",
+      "symbol": "s⁻¹/(sr·m²)"
+    },
+    {
+      "code": "P78",
+      "name": "reciprocal square inch",
+      "symbol": "1/in²"
+    },
+    {
+      "code": "C93",
+      "name": "reciprocal square metre",
+      "symbol": "m⁻²"
+    },
+    {
+      "code": "P96",
+      "name": "reciprocal volt",
+      "symbol": ""
+    },
+    {
+      "code": "M30",
+      "name": "reciprocal volt - ampere reciprocal second",
+      "symbol": "1/(V·A·s)"
+    },
+    {
+      "code": "H85",
+      "name": "reciprocal week",
+      "symbol": "1/wk"
+    },
+    {
+      "code": "H09",
+      "name": "reciprocal year",
+      "symbol": "1/y"
+    },
+    {
+      "code": "D91",
+      "name": "rem",
+      "symbol": "rem"
+    },
+    {
+      "code": "P69",
+      "name": "rem per second",
+      "symbol": "rem/s"
+    },
+    {
+      "code": "RT",
+      "name": "revenue ton mile",
+      "symbol": ""
+    },
+    {
+      "code": "M44",
+      "name": "revolution",
+      "symbol": "rev"
+    },
+    {
+      "code": "M46",
+      "name": "revolution per minute",
+      "symbol": "r/min"
+    },
+    {
+      "code": "RPM",
+      "name": "revolutions per minute",
+      "symbol": "r/min"
+    },
+    {
+      "code": "RPS",
+      "name": "revolutions per second",
+      "symbol": "r/s"
+    },
+    {
+      "code": "P88",
+      "name": "rhe",
+      "symbol": ""
+    },
+    {
+      "code": "F49",
+      "name": "rod [unit of distance]",
+      "symbol": "rd (US)"
+    },
+    {
+      "code": "2C",
+      "name": "roentgen",
+      "symbol": "R"
+    },
+    {
+      "code": "D6",
+      "name": "roentgen per second",
+      "symbol": "R/s"
+    },
+    {
+      "code": "ROM",
+      "name": "room",
+      "symbol": ""
+    },
+    {
+      "code": "D65",
+      "name": "round",
+      "symbol": ""
+    },
+    {
+      "code": "E52",
+      "name": "run foot",
+      "symbol": ""
+    },
+    {
+      "code": "RH",
+      "name": "running or operating hour",
+      "symbol": ""
+    },
+    {
+      "code": "SCO",
+      "name": "score",
+      "symbol": ""
+    },
+    {
+      "code": "SCR",
+      "name": "scruple",
+      "symbol": ""
+    },
+    {
+      "code": "D62",
+      "name": "second [unit of angle]",
+      "symbol": "\""
+    },
+    {
+      "code": "SEC",
+      "name": "second [unit of time]",
+      "symbol": "s"
+    },
+    {
+      "code": "D93",
+      "name": "second per cubic metre",
+      "symbol": "s/m³"
+    },
+    {
+      "code": "D94",
+      "name": "second per cubic metre radian",
+      "symbol": "s/(rad·m³)"
+    },
+    {
+      "code": "Q20",
+      "name": "second per kilogramm",
+      "symbol": ""
+    },
+    {
+      "code": "Q22",
+      "name": "second per radian cubic metre",
+      "symbol": ""
+    },
+    {
+      "code": "SG",
+      "name": "segment",
+      "symbol": ""
+    },
+    {
+      "code": "E48",
+      "name": "service unit",
+      "symbol": ""
+    },
+    {
+      "code": "SET",
+      "name": "set",
+      "symbol": ""
+    },
+    {
+      "code": "M56",
+      "name": "shake",
+      "symbol": "shake"
+    },
+    {
+      "code": "Q14",
+      "name": "shannon",
+      "symbol": ""
+    },
+    {
+      "code": "Q17",
+      "name": "shannon per second",
+      "symbol": ""
+    },
+    {
+      "code": "E21",
+      "name": "shares",
+      "symbol": ""
+    },
+    {
+      "code": "SX",
+      "name": "shipment",
+      "symbol": ""
+    },
+    {
+      "code": "14",
+      "name": "shot",
+      "symbol": ""
+    },
+    {
+      "code": "L96",
+      "name": "sidereal year",
+      "symbol": "y (sidereal)"
+    },
+    {
+      "code": "SIE",
+      "name": "siemens",
+      "symbol": "S"
+    },
+    {
+      "code": "H43",
+      "name": "siemens per centimetre",
+      "symbol": "S/cm"
+    },
+    {
+      "code": "D10",
+      "name": "siemens per metre",
+      "symbol": "S/m"
+    },
+    {
+      "code": "D12",
+      "name": "siemens square metre per mole",
+      "symbol": "S·m²/mol"
+    },
+    {
+      "code": "D13",
+      "name": "sievert",
+      "symbol": "Sv"
+    },
+    {
+      "code": "P70",
+      "name": "sievert per hour",
+      "symbol": "Sv/h"
+    },
+    {
+      "code": "P74",
+      "name": "sievert per minute",
+      "symbol": "Sv/min"
+    },
+    {
+      "code": "P65",
+      "name": "sievert per second",
+      "symbol": "Sv/s"
+    },
+    {
+      "code": "56",
+      "name": "sitas",
+      "symbol": ""
+    },
+    {
+      "code": "SW",
+      "name": "skein",
+      "symbol": ""
+    },
+    {
+      "code": "F13",
+      "name": "slug",
+      "symbol": "slug"
+    },
+    {
+      "code": "L65",
+      "name": "slug per cubic foot",
+      "symbol": "slug/ft³"
+    },
+    {
+      "code": "L63",
+      "name": "slug per day",
+      "symbol": "slug/d"
+    },
+    {
+      "code": "L64",
+      "name": "slug per foot second",
+      "symbol": "slug/(ft·s)"
+    },
+    {
+      "code": "L66",
+      "name": "slug per hour",
+      "symbol": "slug/h"
+    },
+    {
+      "code": "L67",
+      "name": "slug per minute",
+      "symbol": "slug/min"
+    },
+    {
+      "code": "L68",
+      "name": "slug per second",
+      "symbol": "slug/s"
+    },
+    {
+      "code": "D15",
+      "name": "sone",
+      "symbol": ""
+    },
+    {
+      "code": "SQ",
+      "name": "square",
+      "symbol": ""
+    },
+    {
+      "code": "CMK",
+      "name": "square centimetre",
+      "symbol": "cm²"
+    },
+    {
+      "code": "D16",
+      "name": "square centimetre per erg",
+      "symbol": "cm²/erg"
+    },
+    {
+      "code": "H15",
+      "name": "square centimetre per gram",
+      "symbol": "cm²/g"
+    },
+    {
+      "code": "M81",
+      "name": "square centimetre per second",
+      "symbol": "cm²/s"
+    },
+    {
+      "code": "D17",
+      "name": "square centimetre per steradian erg",
+      "symbol": "cm²/(sr·erg)"
+    },
+    {
+      "code": "H16",
+      "name": "square decametre",
+      "symbol": "dam²"
+    },
+    {
+      "code": "DMK",
+      "name": "square decimetre",
+      "symbol": "dm²"
+    },
+    {
+      "code": "FTK",
+      "name": "square foot",
+      "symbol": "ft²"
+    },
+    {
+      "code": "M79",
+      "name": "square foot per hour",
+      "symbol": "ft²/h"
+    },
+    {
+      "code": "S3",
+      "name": "square foot per second",
+      "symbol": "ft²/s"
+    },
+    {
+      "code": "H18",
+      "name": "square hectometre",
+      "symbol": "hm²"
+    },
+    {
+      "code": "INK",
+      "name": "square inch",
+      "symbol": "in²"
+    },
+    {
+      "code": "G08",
+      "name": "square inch per second",
+      "symbol": "in²/s"
+    },
+    {
+      "code": "KMK",
+      "name": "square kilometre",
+      "symbol": "km²"
+    },
+    {
+      "code": "MTK",
+      "name": "square metre",
+      "symbol": "m²"
+    },
+    {
+      "code": "MKD",
+      "name": "Square Metre Day",
+      "symbol": ""
+    },
+    {
+      "code": "L14",
+      "name": "square metre hour degree Celsius per kilocalorie (international table)",
+      "symbol": "m²·h·°C/kcal"
+    },
+    {
+      "code": "D19",
+      "name": "square metre kelvin per watt",
+      "symbol": "m²·K/W"
+    },
+    {
+      "code": "MKM",
+      "name": "Square Metre Month",
+      "symbol": ""
+    },
+    {
+      "code": "Q36",
+      "name": "square metre per cubic metre",
+      "symbol": ""
+    },
+    {
+      "code": "D20",
+      "name": "square metre per joule",
+      "symbol": "m²/J"
+    },
+    {
+      "code": "D21",
+      "name": "square metre per kilogram",
+      "symbol": "m²/kg"
+    },
+    {
+      "code": "E31",
+      "name": "square metre per litre",
+      "symbol": ""
+    },
+    {
+      "code": "D22",
+      "name": "square metre per mole",
+      "symbol": "m²/mol"
+    },
+    {
+      "code": "H59",
+      "name": "square metre per newton",
+      "symbol": "m²/N"
+    },
+    {
+      "code": "S4",
+      "name": "square metre per second",
+      "symbol": "m²/s"
+    },
+    {
+      "code": "G41",
+      "name": "square metre per second bar",
+      "symbol": "m²/(s·bar)"
+    },
+    {
+      "code": "G09",
+      "name": "square metre per second kelvin",
+      "symbol": "m²/(s·K)"
+    },
+    {
+      "code": "M82",
+      "name": "square metre per second pascal",
+      "symbol": "(m²/s)/Pa"
+    },
+    {
+      "code": "D24",
+      "name": "square metre per steradian",
+      "symbol": "m²/sr"
+    },
+    {
+      "code": "D25",
+      "name": "square metre per steradian joule",
+      "symbol": "m²/(sr·J)"
+    },
+    {
+      "code": "D26",
+      "name": "square metre per volt second",
+      "symbol": "m²/(V·s)"
+    },
+    {
+      "code": "MKW",
+      "name": "Square Metre Week",
+      "symbol": ""
+    },
+    {
+      "code": "H30",
+      "name": "square micrometre (square micron)",
+      "symbol": "µm²"
+    },
+    {
+      "code": "M48",
+      "name": "square mile (based on U.S. survey foot)",
+      "symbol": "mi² (US survey)"
+    },
+    {
+      "code": "MIK",
+      "name": "square mile (statute mile)",
+      "symbol": "mi²"
+    },
+    {
+      "code": "MMK",
+      "name": "square millimetre",
+      "symbol": "mm²"
+    },
+    {
+      "code": "YDK",
+      "name": "square yard",
+      "symbol": "yd²"
+    },
+    {
+      "code": "SQR",
+      "name": "square, roofing",
+      "symbol": ""
+    },
+    {
+      "code": "WSD",
+      "name": "standard",
+      "symbol": ""
+    },
+    {
+      "code": "K40",
+      "name": "standard acceleration of free fall",
+      "symbol": "gn"
+    },
+    {
+      "code": "ATM",
+      "name": "standard atmosphere",
+      "symbol": "atm"
+    },
+    {
+      "code": "P83",
+      "name": "standard atmosphere per metre",
+      "symbol": "Atm/m"
+    },
+    {
+      "code": "5I",
+      "name": "standard cubic foot",
+      "symbol": "std"
+    },
+    {
+      "code": "SM3",
+      "name": "Standard cubic metre",
+      "symbol": ""
+    },
+    {
+      "code": "Q37",
+      "name": "Standard cubic metre per day",
+      "symbol": ""
+    },
+    {
+      "code": "Q38",
+      "name": "Standard cubic metre per hour",
+      "symbol": ""
+    },
+    {
+      "code": "DMO",
+      "name": "standard kilolitre",
+      "symbol": ""
+    },
+    {
+      "code": "STL",
+      "name": "standard litre",
+      "symbol": ""
+    },
+    {
+      "code": "D27",
+      "name": "steradian",
+      "symbol": "sr"
+    },
+    {
+      "code": "G26",
+      "name": "stere",
+      "symbol": "st"
+    },
+    {
+      "code": "STC",
+      "name": "stick",
+      "symbol": ""
+    },
+    {
+      "code": "STK",
+      "name": "stick, cigarette",
+      "symbol": ""
+    },
+    {
+      "code": "15",
+      "name": "stick, military",
+      "symbol": ""
+    },
+    {
+      "code": "P31",
+      "name": "stilb",
+      "symbol": "sb"
+    },
+    {
+      "code": "91",
+      "name": "stokes",
+      "symbol": "St"
+    },
+    {
+      "code": "G46",
+      "name": "stokes per bar",
+      "symbol": "St/bar"
+    },
+    {
+      "code": "G10",
+      "name": "stokes per kelvin",
+      "symbol": "St/K"
+    },
+    {
+      "code": "M80",
+      "name": "stokes per pascal",
+      "symbol": "St/Pa"
+    },
+    {
+      "code": "STI",
+      "name": "stone (UK)",
+      "symbol": "st"
+    },
+    {
+      "code": "E30",
+      "name": "strand",
+      "symbol": ""
+    },
+    {
+      "code": "STW",
+      "name": "straw",
+      "symbol": ""
+    },
+    {
+      "code": "SR",
+      "name": "strip",
+      "symbol": ""
+    },
+    {
+      "code": "SYR",
+      "name": "syringe",
+      "symbol": ""
+    },
+    {
+      "code": "G24",
+      "name": "tablespoon (US)",
+      "symbol": "tablespoon (US)"
+    },
+    {
+      "code": "U2",
+      "name": "tablet",
+      "symbol": ""
+    },
+    {
+      "code": "G25",
+      "name": "teaspoon (US)",
+      "symbol": "teaspoon (US)"
+    },
+    {
+      "code": "E86",
+      "name": "tebibit per cubic metre",
+      "symbol": ""
+    },
+    {
+      "code": "E85",
+      "name": "tebibit per metre",
+      "symbol": ""
+    },
+    {
+      "code": "E87",
+      "name": "tebibit per square metre",
+      "symbol": ""
+    },
+    {
+      "code": "E61",
+      "name": "tebibyte",
+      "symbol": ""
+    },
+    {
+      "code": "ATT",
+      "name": "technical atmosphere",
+      "symbol": "at"
+    },
+    {
+      "code": "P84",
+      "name": "technical atmosphere per metre",
+      "symbol": "at/m"
+    },
+    {
+      "code": "TPI",
+      "name": "teeth per inch",
+      "symbol": ""
+    },
+    {
+      "code": "T0",
+      "name": "telecommunication line in service",
+      "symbol": ""
+    },
+    {
+      "code": "UB",
+      "name": "telecommunication line in service average",
+      "symbol": ""
+    },
+    {
+      "code": "UC",
+      "name": "telecommunication port",
+      "symbol": ""
+    },
+    {
+      "code": "DAD",
+      "name": "ten day",
+      "symbol": ""
+    },
+    {
+      "code": "TP",
+      "name": "ten pack",
+      "symbol": ""
+    },
+    {
+      "code": "TPR",
+      "name": "ten pair",
+      "symbol": ""
+    },
+    {
+      "code": "TST",
+      "name": "ten set",
+      "symbol": ""
+    },
+    {
+      "code": "TTS",
+      "name": "ten thousand sticks",
+      "symbol": ""
+    },
+    {
+      "code": "E83",
+      "name": "terabit",
+      "symbol": ""
+    },
+    {
+      "code": "E84",
+      "name": "terabit per second",
+      "symbol": ""
+    },
+    {
+      "code": "E35",
+      "name": "terabyte",
+      "symbol": ""
+    },
+    {
+      "code": "D29",
+      "name": "terahertz",
+      "symbol": "THz"
+    },
+    {
+      "code": "D30",
+      "name": "terajoule",
+      "symbol": "TJ"
+    },
+    {
+      "code": "H44",
+      "name": "teraohm",
+      "symbol": "TΩ"
+    },
+    {
+      "code": "D31",
+      "name": "terawatt",
+      "symbol": "TW"
+    },
+    {
+      "code": "D32",
+      "name": "terawatt hour",
+      "symbol": "TW·h"
+    },
+    {
+      "code": "D33",
+      "name": "tesla",
+      "symbol": "T"
+    },
+    {
+      "code": "E53",
+      "name": "test",
+      "symbol": ""
+    },
+    {
+      "code": "E22",
+      "name": "TEU",
+      "symbol": ""
+    },
+    {
+      "code": "D34",
+      "name": "tex",
+      "symbol": ""
+    },
+    {
+      "code": "24",
+      "name": "theoretical pound",
+      "symbol": ""
+    },
+    {
+      "code": "27",
+      "name": "theoretical ton",
+      "symbol": ""
+    },
+    {
+      "code": "N71",
+      "name": "therm (EC)",
+      "symbol": "thm (EC)"
+    },
+    {
+      "code": "N72",
+      "name": "therm (U.S.)",
+      "symbol": "thm (US)"
+    },
+    {
+      "code": "MIL",
+      "name": "thousand",
+      "symbol": ""
+    },
+    {
+      "code": "MBF",
+      "name": "thousand board foot",
+      "symbol": ""
+    },
+    {
+      "code": "FC",
+      "name": "thousand cubic foot",
+      "symbol": ""
+    },
+    {
+      "code": "R9",
+      "name": "thousand cubic metre",
+      "symbol": ""
+    },
+    {
+      "code": "TQD",
+      "name": "thousand cubic metre per day",
+      "symbol": ""
+    },
+    {
+      "code": "T3",
+      "name": "thousand piece",
+      "symbol": ""
+    },
+    {
+      "code": "TI",
+      "name": "thousand square inch",
+      "symbol": ""
+    },
+    {
+      "code": "MBE",
+      "name": "thousand standard brick equivalent",
+      "symbol": ""
+    },
+    {
+      "code": "L92",
+      "name": "ton (UK long) per cubic yard",
+      "symbol": "ton.l/yd³ (UK)"
+    },
+    {
+      "code": "L84",
+      "name": "ton (UK shipping)",
+      "symbol": "British shipping ton"
+    },
+    {
+      "code": "LTN",
+      "name": "ton (UK) or long ton (US)",
+      "symbol": "ton (UK)"
+    },
+    {
+      "code": "L86",
+      "name": "ton (US shipping)",
+      "symbol": "(US) shipping ton"
+    },
+    {
+      "code": "L93",
+      "name": "ton (US short) per cubic yard",
+      "symbol": "ton.s/yd³ (US)"
+    },
+    {
+      "code": "STN",
+      "name": "ton (US) or short ton (UK/US)",
+      "symbol": "ton (US)"
+    },
+    {
+      "code": "4W",
+      "name": "ton (US) per hour",
+      "symbol": "ton (US) /h"
+    },
+    {
+      "code": "L85",
+      "name": "ton long per day",
+      "symbol": "ton (UK)/d"
+    },
+    {
+      "code": "L88",
+      "name": "ton short per day",
+      "symbol": "ton (US)/d"
+    },
+    {
+      "code": "L87",
+      "name": "ton short per degree Fahrenheit",
+      "symbol": "ton (US)/°F"
+    },
+    {
+      "code": "L89",
+      "name": "ton short per hour degree Fahrenheit",
+      "symbol": "ton (US)/(h·°F)"
+    },
+    {
+      "code": "L90",
+      "name": "ton short per hour psi",
+      "symbol": "(ton (US)/h)/psi"
+    },
+    {
+      "code": "L91",
+      "name": "ton short per psi",
+      "symbol": "ton (US)/psi"
+    },
+    {
+      "code": "M85",
+      "name": "ton, assay",
+      "symbol": ""
+    },
+    {
+      "code": "M70",
+      "name": "ton, register",
+      "symbol": "RT"
+    },
+    {
+      "code": "L94",
+      "name": "ton-force (US short)",
+      "symbol": "ton.sh-force"
+    },
+    {
+      "code": "TNE",
+      "name": "tonne (metric ton)",
+      "symbol": "t"
+    },
+    {
+      "code": "TKM",
+      "name": "tonne kilometre",
+      "symbol": ""
+    },
+    {
+      "code": "L70",
+      "name": "tonne per bar",
+      "symbol": "t/bar"
+    },
+    {
+      "code": "D41",
+      "name": "tonne per cubic metre",
+      "symbol": "t/m³"
+    },
+    {
+      "code": "L77",
+      "name": "tonne per cubic metre bar",
+      "symbol": "(t/m³)/bar"
+    },
+    {
+      "code": "L76",
+      "name": "tonne per cubic metre kelvin",
+      "symbol": "(t/m³)/K"
+    },
+    {
+      "code": "L71",
+      "name": "tonne per day",
+      "symbol": "t/d"
+    },
+    {
+      "code": "L73",
+      "name": "tonne per day bar",
+      "symbol": "(t/d)/bar"
+    },
+    {
+      "code": "L72",
+      "name": "tonne per day kelvin",
+      "symbol": "(t/d)/K"
+    },
+    {
+      "code": "E18",
+      "name": "tonne per hour",
+      "symbol": "t/h"
+    },
+    {
+      "code": "L75",
+      "name": "tonne per hour bar",
+      "symbol": "(t/h)/bar"
+    },
+    {
+      "code": "L74",
+      "name": "tonne per hour kelvin",
+      "symbol": "(t/h)/K"
+    },
+    {
+      "code": "L69",
+      "name": "tonne per kelvin",
+      "symbol": "t/K"
+    },
+    {
+      "code": "L78",
+      "name": "tonne per minute",
+      "symbol": "t/min"
+    },
+    {
+      "code": "L80",
+      "name": "tonne per minute bar",
+      "symbol": "(t/min)/bar"
+    },
+    {
+      "code": "L79",
+      "name": "tonne per minute kelvin",
+      "symbol": "(t/min)/K"
+    },
+    {
+      "code": "M88",
+      "name": "tonne per month",
+      "symbol": "t/mo"
+    },
+    {
+      "code": "L81",
+      "name": "tonne per second",
+      "symbol": "t/s"
+    },
+    {
+      "code": "L83",
+      "name": "tonne per second bar",
+      "symbol": "(t/s)/bar"
+    },
+    {
+      "code": "L82",
+      "name": "tonne per second kelvin",
+      "symbol": "(t/s)/K"
+    },
+    {
+      "code": "M89",
+      "name": "tonne per year",
+      "symbol": "t/y"
+    },
+    {
+      "code": "UA",
+      "name": "torr",
+      "symbol": "Torr"
+    },
+    {
+      "code": "P85",
+      "name": "torr per metre",
+      "symbol": "Torr/m"
+    },
+    {
+      "code": "TAN",
+      "name": "total acid number",
+      "symbol": ""
+    },
+    {
+      "code": "U1",
+      "name": "treatment",
+      "symbol": ""
+    },
+    {
+      "code": "TRL",
+      "name": "trillion (EUR)",
+      "symbol": ""
+    },
+    {
+      "code": "E54",
+      "name": "trip",
+      "symbol": ""
+    },
+    {
+      "code": "D42",
+      "name": "tropical year",
+      "symbol": "y (tropical)"
+    },
+    {
+      "code": "APZ",
+      "name": "troy ounce or apothecary ounce",
+      "symbol": "tr oz"
+    },
+    {
+      "code": "LBT",
+      "name": "troy pound (US)",
+      "symbol": ""
+    },
+    {
+      "code": "20",
+      "name": "twenty foot container",
+      "symbol": ""
+    },
+    {
+      "code": "E23",
+      "name": "tyre",
+      "symbol": ""
+    },
+    {
+      "code": "D43",
+      "name": "unified atomic mass unit",
+      "symbol": "u"
+    },
+    {
+      "code": "P53",
+      "name": "unit pole",
+      "symbol": "unit pole"
+    },
+    {
+      "code": "G2",
+      "name": "US gallon per minute",
+      "symbol": "gal (US) /min"
+    },
+    {
+      "code": "E55",
+      "name": "use",
+      "symbol": ""
+    },
+    {
+      "code": "D44",
+      "name": "var",
+      "symbol": "var"
+    },
+    {
+      "code": "VLT",
+      "name": "volt",
+      "symbol": "V"
+    },
+    {
+      "code": "D46",
+      "name": "volt - ampere",
+      "symbol": "V·A"
+    },
+    {
+      "code": "VA",
+      "name": "volt - ampere per kilogram",
+      "symbol": ""
+    },
+    {
+      "code": "2G",
+      "name": "volt AC",
+      "symbol": ""
+    },
+    {
+      "code": "2H",
+      "name": "volt DC",
+      "symbol": ""
+    },
+    {
+      "code": "G60",
+      "name": "volt per bar",
+      "symbol": "V/bar"
+    },
+    {
+      "code": "D47",
+      "name": "volt per centimetre",
+      "symbol": "V/cm"
+    },
+    {
+      "code": "H23",
+      "name": "volt per inch",
+      "symbol": "V/in"
+    },
+    {
+      "code": "D48",
+      "name": "volt per kelvin",
+      "symbol": "V/K"
+    },
+    {
+      "code": "F87",
+      "name": "volt per litre minute",
+      "symbol": "V/(l·min)"
+    },
+    {
+      "code": "D50",
+      "name": "volt per metre",
+      "symbol": "V/m"
+    },
+    {
+      "code": "H24",
+      "name": "volt per microsecond",
+      "symbol": "V/µs"
+    },
+    {
+      "code": "D51",
+      "name": "volt per millimetre",
+      "symbol": "V/mm"
+    },
+    {
+      "code": "N98",
+      "name": "volt per pascal",
+      "symbol": "V/Pa"
+    },
+    {
+      "code": "H46",
+      "name": "volt per second",
+      "symbol": "V/s"
+    },
+    {
+      "code": "H45",
+      "name": "volt second per metre",
+      "symbol": "V·s/m"
+    },
+    {
+      "code": "H22",
+      "name": "volt square inch per pound-force",
+      "symbol": "V/(lbf/in²)"
+    },
+    {
+      "code": "D45",
+      "name": "volt squared per kelvin squared",
+      "symbol": "V²/K²"
+    },
+    {
+      "code": "F80",
+      "name": "water horse power",
+      "symbol": ""
+    },
+    {
+      "code": "WTT",
+      "name": "watt",
+      "symbol": "W"
+    },
+    {
+      "code": "WHR",
+      "name": "watt hour",
+      "symbol": "W·h"
+    },
+    {
+      "code": "H47",
+      "name": "watt per cubic metre",
+      "symbol": "W/m³"
+    },
+    {
+      "code": "D52",
+      "name": "watt per kelvin",
+      "symbol": "W/K"
+    },
+    {
+      "code": "WA",
+      "name": "watt per kilogram",
+      "symbol": ""
+    },
+    {
+      "code": "H74",
+      "name": "watt per metre",
+      "symbol": "W/m"
+    },
+    {
+      "code": "N80",
+      "name": "watt per metre degree Celsius",
+      "symbol": "W/(m·°C)"
+    },
+    {
+      "code": "D53",
+      "name": "watt per metre kelvin",
+      "symbol": "W/(m·K)"
+    },
+    {
+      "code": "N48",
+      "name": "watt per square centimetre",
+      "symbol": "W/cm²"
+    },
+    {
+      "code": "N49",
+      "name": "watt per square inch",
+      "symbol": "W/in²"
+    },
+    {
+      "code": "D54",
+      "name": "watt per square metre",
+      "symbol": "W/m²"
+    },
+    {
+      "code": "D55",
+      "name": "watt per square metre kelvin",
+      "symbol": "W/(m²·K)"
+    },
+    {
+      "code": "D56",
+      "name": "watt per square metre kelvin to the fourth power",
+      "symbol": "W/(m²·K⁴)"
+    },
+    {
+      "code": "D57",
+      "name": "watt per steradian",
+      "symbol": "W/sr"
+    },
+    {
+      "code": "D58",
+      "name": "watt per steradian square metre",
+      "symbol": "W/(sr·m²)"
+    },
+    {
+      "code": "J55",
+      "name": "watt second",
+      "symbol": "W·s"
+    },
+    {
+      "code": "Q21",
+      "name": "watt square metre",
+      "symbol": ""
+    },
+    {
+      "code": "WEB",
+      "name": "weber",
+      "symbol": "Wb"
+    },
+    {
+      "code": "P50",
+      "name": "weber metre",
+      "symbol": "Wb·m"
+    },
+    {
+      "code": "D59",
+      "name": "weber per metre",
+      "symbol": "Wb/m"
+    },
+    {
+      "code": "D60",
+      "name": "weber per millimetre",
+      "symbol": "Wb/mm"
+    },
+    {
+      "code": "Q23",
+      "name": "weber to the power minus one",
+      "symbol": ""
+    },
+    {
+      "code": "WEE",
+      "name": "week",
+      "symbol": "wk"
+    },
+    {
+      "code": "E56",
+      "name": "well",
+      "symbol": ""
+    },
+    {
+      "code": "W2",
+      "name": "wet kilo",
+      "symbol": ""
+    },
+    {
+      "code": "WB",
+      "name": "wet pound",
+      "symbol": ""
+    },
+    {
+      "code": "WE",
+      "name": "wet ton",
+      "symbol": ""
+    },
+    {
+      "code": "WG",
+      "name": "wine gallon",
+      "symbol": ""
+    },
+    {
+      "code": "E49",
+      "name": "working day",
+      "symbol": ""
+    },
+    {
+      "code": "WM",
+      "name": "working month",
+      "symbol": ""
+    },
+    {
+      "code": "YRD",
+      "name": "yard",
+      "symbol": "yd"
+    },
+    {
+      "code": "L98",
+      "name": "yard per degree Fahrenheit",
+      "symbol": "yd/°F"
+    },
+    {
+      "code": "M66",
+      "name": "yard per hour",
+      "symbol": "yd/h"
+    },
+    {
+      "code": "M65",
+      "name": "yard per minute",
+      "symbol": "yd/min"
+    },
+    {
+      "code": "L99",
+      "name": "yard per psi",
+      "symbol": "yd/psi"
+    },
+    {
+      "code": "M64",
+      "name": "yard per second",
+      "symbol": "yd/s"
+    },
+    {
+      "code": "M40",
+      "name": "yard per second squared",
+      "symbol": "yd/s²"
+    },
+    {
+      "code": "ANN",
+      "name": "year",
+      "symbol": "y"
+    },
+    {
+      "code": "E57",
+      "name": "zone",
+      "symbol": ""
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://test.uncefact.org/vocabulary/unit-of-measure/index.csv",
+      "standard": "UNECE Recommendation 20 Revision 17 (2021), Annex I"
+    },
+    {
+      "url": "https://docs.peppol.eu/poacc/billing/3.0/codelist/UNECERec20/",
+      "standard": "UNECE Recommendation 20, Revision 11e as published by OpenPeppol; business measures supplement Annex I; Recommendation 21 package codes excluded"
+    }
+  ]
+}

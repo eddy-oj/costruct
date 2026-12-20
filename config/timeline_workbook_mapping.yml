@@ -1,0 +1,52 @@
+version: 1
+
+# Spreadsheet headings map to the stable column names understood by Costruct.
+column_mapping:
+  ID: Outline
+  Activity: Activity
+  Target Start: Start
+  Target End: Finish
+  Status: Status
+  Service areas: Lane
+  Workstream: Lane
+  Predecessors: Dependencies
+  Critical Milestone: Milestone
+  Priority: Priority
+  Duration (days): Duration
+
+assignment_columns:
+  Accountable: accountable
+  Responsible: responsible
+assignment_split_pattern: "[,/;]+"
+ignored_assignment_values:
+  - TBC
+  - TBD
+  - N/A
+
+# Values observed in the supplied workbook are Complete and In Progress.
+# The additional aliases make the mapping reusable for similar workbooks.
+status_mapping:
+  "": not_started
+  Not Started: not_started
+  Todo: not_started
+  In Progress: in_progress
+  Active: in_progress
+  Blocked: blocked
+  On Hold: blocked
+  Complete: complete
+  Completed: complete
+  Done: complete
+
+status_progress_defaults:
+  not_started: 0
+  in_progress: 50
+  blocked: 0
+  complete: 100
+
+default_lane: Imported work
+timeline_name_template: "{sheet_name}"
+date_formats:
+  - "%Y-%m-%d"
+  - "%d-%b-%y"
+  - "%d-%b-%Y"
+  - "%d/%m/%Y"

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL"
+ xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI"
+ xmlns:dc="http://www.omg.org/spec/DD/20100524/DC"
+ xmlns:di="http://www.omg.org/spec/DD/20100524/DI"
+ id="Definitions_PizzaRefund"
+ targetNamespace="urn:costruct:e2e:pizza-refund">
+ <bpmn:collaboration id="Collaboration_PizzaRefund" name="Pizza shop refund collaboration">
+  <bpmn:participant id="Participant_PizzaShop" name="Pizza Shop" processRef="Process_PizzaShop"/>
+  <bpmn:participant id="Participant_Customer" name="Customer"/>
+ </bpmn:collaboration>
+ <bpmn:process id="Process_PizzaShop" name="Pizza Shop Refund" isExecutable="false">
+  <bpmn:laneSet id="LaneSet_PizzaShop">
+   <bpmn:lane id="Lane_CustomerService" name="Customer Service">
+    <bpmn:flowNodeRef>Start_Refund</bpmn:flowNodeRef>
+    <bpmn:flowNodeRef>Task_Receive</bpmn:flowNodeRef>
+    <bpmn:flowNodeRef>Task_Verify</bpmn:flowNodeRef>
+   </bpmn:lane>
+   <bpmn:lane id="Lane_Finance" name="Finance">
+    <bpmn:flowNodeRef>Task_Process</bpmn:flowNodeRef>
+    <bpmn:flowNodeRef>End_Refund</bpmn:flowNodeRef>
+   </bpmn:lane>
+  </bpmn:laneSet>
+  <bpmn:startEvent id="Start_Refund" name="Refund requested"/>
+  <bpmn:receiveTask id="Task_Receive" name="Receive refund request"/>
+  <bpmn:userTask id="Task_Verify" name="Verify refund eligibility"/>
+  <bpmn:serviceTask id="Task_Process" name="Process customer refund"/>
+  <bpmn:endEvent id="End_Refund" name="Refund completed"/>
+  <bpmn:sequenceFlow id="Flow_Receive" sourceRef="Start_Refund" targetRef="Task_Receive"/>
+  <bpmn:sequenceFlow id="Flow_Verify" sourceRef="Task_Receive" targetRef="Task_Verify"/>
+  <bpmn:sequenceFlow id="Flow_Process" sourceRef="Task_Verify" targetRef="Task_Process"/>
+  <bpmn:sequenceFlow id="Flow_Complete" sourceRef="Task_Process" targetRef="End_Refund"/>
+ </bpmn:process>
+ <bpmndi:BPMNDiagram id="Diagram_PizzaRefund">
+  <bpmndi:BPMNPlane id="Plane_PizzaRefund" bpmnElement="Collaboration_PizzaRefund">
+   <bpmndi:BPMNShape id="Shape_PizzaShop" bpmnElement="Participant_PizzaShop" isHorizontal="true">
+    <dc:Bounds x="100" y="80" width="900" height="300"/>
+   </bpmndi:BPMNShape>
+   <bpmndi:BPMNShape id="Shape_Customer" bpmnElement="Participant_Customer" isHorizontal="true">
+    <dc:Bounds x="100" y="420" width="900" height="140"/>
+   </bpmndi:BPMNShape>
+   <bpmndi:BPMNShape id="Shape_CustomerService" bpmnElement="Lane_CustomerService" isHorizontal="true">
+    <dc:Bounds x="100" y="176" width="900" height="100"/>
+   </bpmndi:BPMNShape>
+   <bpmndi:BPMNShape id="Shape_Finance" bpmnElement="Lane_Finance" isHorizontal="true">
+    <dc:Bounds x="100" y="276" width="900" height="88"/>
+   </bpmndi:BPMNShape>
+   <bpmndi:BPMNShape id="Shape_Start" bpmnElement="Start_Refund">
+    <dc:Bounds x="170" y="208" width="36" height="36"/>
+   </bpmndi:BPMNShape>
+   <bpmndi:BPMNShape id="Shape_Receive" bpmnElement="Task_Receive">
+    <dc:Bounds x="270" y="186" width="120" height="80"/>
+   </bpmndi:BPMNShape>
+   <bpmndi:BPMNShape id="Shape_Verify" bpmnElement="Task_Verify">
+    <dc:Bounds x="460" y="186" width="120" height="80"/>
+   </bpmndi:BPMNShape>
+   <bpmndi:BPMNShape id="Shape_Process" bpmnElement="Task_Process">
+    <dc:Bounds x="650" y="282" width="120" height="70"/>
+   </bpmndi:BPMNShape>
+   <bpmndi:BPMNShape id="Shape_End" bpmnElement="End_Refund">
+    <dc:Bounds x="870" y="299" width="36" height="36"/>
+   </bpmndi:BPMNShape>
+   <bpmndi:BPMNEdge id="Edge_Receive" bpmnElement="Flow_Receive">
+    <di:waypoint x="206" y="226"/>
+    <di:waypoint x="270" y="226"/>
+   </bpmndi:BPMNEdge>
+   <bpmndi:BPMNEdge id="Edge_Verify" bpmnElement="Flow_Verify">
+    <di:waypoint x="390" y="226"/>
+    <di:waypoint x="460" y="226"/>
+   </bpmndi:BPMNEdge>
+   <bpmndi:BPMNEdge id="Edge_Process" bpmnElement="Flow_Process">
+    <di:waypoint x="580" y="226"/>
+    <di:waypoint x="615" y="226"/>
+    <di:waypoint x="615" y="317"/>
+    <di:waypoint x="650" y="317"/>
+   </bpmndi:BPMNEdge>
+   <bpmndi:BPMNEdge id="Edge_Complete" bpmnElement="Flow_Complete">
+    <di:waypoint x="770" y="317"/>
+    <di:waypoint x="870" y="317"/>
+   </bpmndi:BPMNEdge>
+  </bpmndi:BPMNPlane>
+ </bpmndi:BPMNDiagram>
+</bpmn:definitions>

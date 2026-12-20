@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#05080f" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=4" />
+    <style id="critical-app-shell">
+      html,body,#root{width:100%;height:100%;margin:0;overflow:hidden;background:#05080f;color:#e6edf7;font-family:Archivo,ui-sans-serif,system-ui,sans-serif}
+      *{box-sizing:border-box}.workspace{width:100%;height:100%;display:grid;grid-template-rows:62px 1fr;overflow:hidden;background:#05080f}.workspace-header{z-index:30;display:flex;align-items:center;gap:12px;padding:0 16px;border-bottom:1px solid #29384d;background:#08111e}.workspace-header button,.workspace-header summary{min-height:34px;color:#b8c7d9;background:transparent;border:1px solid #29384d;border-radius:8px}.workspace-content,.canvas-stage,.canvas-surface{position:absolute;inset:0;overflow:hidden;background:#05080f}.workspace-content{position:relative}.canvas-tool-rail{position:absolute;z-index:14;top:16px;left:50%;display:flex;gap:4px;padding:7px;border:1px solid #3b516d;border-radius:13px;background:#0a1220;transform:translateX(-50%)}.canvas-tool-rail button{width:39px;height:39px;color:#b8c7d9;background:transparent;border:0;border-radius:9px}.zoom-bar{position:absolute;z-index:14;left:18px;bottom:18px;display:flex;align-items:center;gap:4px;padding:6px;border:1px solid #3b516d;border-radius:11px;background:#0a1220}.zoom-bar button{color:#b8c7d9;background:transparent;border:0}.timeline-object-table{position:absolute;z-index:7;top:0;left:0;overflow:hidden;background:#09111f;transform-origin:0 0}
+    </style>
+    <title>Costruct</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module">
+      if (/^\/projects\/[^/]+\/boards\/[^/]+/.test(location.pathname)) {
+        void import('/src/Workspace.tsx')
+        void import('/src/canvas/CanvasSurface.tsx')
+      }
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

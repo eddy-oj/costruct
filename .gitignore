@@ -1,0 +1,39 @@
+.env
+.env.production
+.env.production.pre-*
+.venv/
+backups/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+*.egg-info/
+*.tsbuildinfo
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.sqlite-shm
+*.sqlite-wal
+frontend/node_modules/
+frontend/dist/
+frontend/dist-prerender/
+frontend/coverage/
+frontend/test-results/
+frontend/playwright-report/
+frontend/.e2e/
+frontend/vite.config.js
+frontend/vite.config.d.ts
+# Disposable real-AI browser output may contain raw screenshots, reports or
+# child-process diagnostics. Only the explicitly sanitized acceptance summary
+# is suitable for copying into release evidence; no run directory is source.
+artifacts/real-ai/
+frontend/test-results-real-ai/
+frontend/playwright-report-real-ai/
+backend/htmlcov/
+output/
+.tmp/
+.DS_Store

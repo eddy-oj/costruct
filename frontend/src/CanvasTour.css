@@ -1,0 +1,52 @@
+.canvas-tour,.canvas-tour-offer { position:fixed; z-index:145; inset:0; overflow:hidden; color:#f1ece0; }
+.canvas-tour { pointer-events:auto; }
+.canvas-tour__backdrop { position:absolute; inset:0; background:rgba(2,4,8,.72); backdrop-filter:blur(2px); }
+.canvas-tour.has-spotlight .canvas-tour__backdrop { background:transparent; backdrop-filter:none; }
+.canvas-tour__spotlight { position:absolute; z-index:1; border:2px solid #67e8f9; border-radius:14px; background:rgba(255,255,255,.025); box-shadow:0 0 0 9999px rgba(2,4,8,.22),0 0 0 4px rgba(38,71,255,.2),0 0 30px rgba(55,214,255,.38); pointer-events:none; transition:left .18s ease,top .18s ease,width .18s ease,height .18s ease; }
+.canvas-tour__card { position:absolute; z-index:3; width:min(380px,calc(100vw - 32px)); padding:19px; border:1px solid rgba(103,232,249,.38); border-top:3px solid #4cd7f5; border-radius:12px; color:#edf4fb; background:linear-gradient(155deg,#121c2c,#0a111d); box-shadow:0 24px 80px rgba(0,0,0,.7),0 0 28px rgba(38,71,255,.16); }
+.canvas-tour__card>header { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.canvas-tour__card>header>span { color:#75dff8; font-size:9px; font-weight:850; letter-spacing:.13em; text-transform:uppercase; }
+.canvas-tour__card>header>button { width:34px; height:34px; display:grid; place-items:center; margin:-9px -8px 0 0; padding:0; border:1px solid transparent; border-radius:8px; color:#8496aa; background:transparent; font-size:22px; line-height:1; cursor:pointer; }
+.canvas-tour__card>header>button:hover,.canvas-tour__card>header>button:focus-visible { border-color:#3a5069; color:#eef7ff; background:#172538; outline:0; }
+.canvas-tour__progress { height:2px; margin:8px 0 17px; overflow:hidden; border-radius:99px; background:#25364b; }
+.canvas-tour__progress i { height:100%; display:block; border-radius:inherit; background:linear-gradient(90deg,#2647ff,#67e8f9); transition:width .2s ease; }
+.canvas-tour__card h2 { margin:0; color:#f5f8fb; font-family:'Bodoni Moda',Georgia,serif; font-size:25px; font-weight:550; line-height:1.08; letter-spacing:-.025em; }
+.canvas-tour__card>p { min-height:64px; margin:10px 0 20px; color:#9eafc1; font-size:12px; line-height:1.6; }
+.canvas-tour__card>footer { display:flex; align-items:center; justify-content:space-between; gap:12px; padding-top:14px; border-top:1px solid #26394e; }
+.canvas-tour__card>footer>div { display:flex; align-items:center; gap:6px; }
+.canvas-tour__card>footer button { min-height:38px; padding:0 12px; border:1px solid transparent; border-radius:7px; color:#aab9c9; background:transparent; font-size:10px; font-weight:780; cursor:pointer; }
+.canvas-tour__card>footer button:hover,.canvas-tour__card>footer button:focus-visible { border-color:#405670; color:#f2f8fd; background:#142235; outline:0; }
+.canvas-tour__card>footer .canvas-tour__skip { padding-inline:5px; color:#72869b; }
+.canvas-tour__card>footer .canvas-tour__next { min-width:82px; border-color:#526bff; color:#fff; background:linear-gradient(135deg,#2647ff,#405dff); }
+.canvas-tour__card>footer .canvas-tour__next:hover,.canvas-tour__card>footer .canvas-tour__next:focus-visible { border-color:#75dff8; background:linear-gradient(135deg,#3150ff,#5870ff); }
+.canvas-tour__next span { margin-left:5px; font-size:13px; }
+.canvas-tour-offer { display:grid; place-items:center; padding:22px; background:rgba(2,4,8,.76); backdrop-filter:blur(7px); }
+.canvas-tour-offer__dialog { position:relative; width:min(430px,100%); overflow:hidden; padding:31px; border:1px solid rgba(103,232,249,.3); border-radius:14px; color:#edf4fb; background:linear-gradient(155deg,#121c2c,#090f1a); box-shadow:0 30px 90px rgba(0,0,0,.72); }
+.canvas-tour-offer__rule { position:absolute; inset:0 0 auto; height:3px; background:linear-gradient(90deg,#2647ff,#6b7dff,#37d6ff); }
+.canvas-tour-offer__eyebrow { color:#75dff8; font-size:9px; font-weight:850; letter-spacing:.16em; text-transform:uppercase; }
+.canvas-tour-offer h2 { margin:11px 0 0; font-family:'Bodoni Moda',Georgia,serif; font-size:32px; font-weight:550; line-height:1.05; letter-spacing:-.03em; }
+.canvas-tour-offer p { margin:14px 0 24px; color:#9eafc1; font-size:12px; line-height:1.62; }
+.canvas-tour-offer__actions { display:grid; gap:7px; }
+.canvas-tour-offer__actions button { min-height:44px; border:1px solid transparent; border-radius:8px; color:#8496aa; background:transparent; font-size:11px; font-weight:780; cursor:pointer; }
+.canvas-tour-offer__actions button:hover,.canvas-tour-offer__actions button:focus-visible { color:#eff8ff; background:#142235; outline:0; }
+.canvas-tour-offer__actions .canvas-tour-offer__primary { display:flex; align-items:center; justify-content:center; gap:10px; border-color:#526bff; color:#fff; background:linear-gradient(135deg,#2647ff,#405dff); font-size:12px; }
+.canvas-tour-offer__actions .canvas-tour-offer__primary:hover,.canvas-tour-offer__actions .canvas-tour-offer__primary:focus-visible { border-color:#75dff8; background:linear-gradient(135deg,#3150ff,#5870ff); }
+@media(max-width:640px){
+  .canvas-tour__card { width:calc(100vw - 24px); padding:17px; border-radius:12px; }
+  .canvas-tour__card h2 { font-size:23px; }
+  .canvas-tour__card>p { min-height:0; margin-bottom:17px; font-size:12px; }
+  .canvas-tour__card>footer button { min-height:44px; }
+  .canvas-tour__card>footer .canvas-tour__skip { padding-inline:2px; }
+  .canvas-tour-offer { align-items:end; padding:12px 12px max(12px,env(safe-area-inset-bottom)); }
+  .canvas-tour-offer__dialog { width:100%; padding:27px 22px 18px; border-radius:16px 16px 10px 10px; }
+  .canvas-tour-offer h2 { font-size:30px; }
+  .canvas-tour-offer__actions button { min-height:48px; }
+}
+@media(prefers-reduced-motion:no-preference){
+  .canvas-tour__card { animation:canvas-tour-card-in .18s cubic-bezier(.22,1,.36,1) }
+  .canvas-tour-offer { animation:canvas-tour-fade .18s ease-out }
+  .canvas-tour-offer__dialog { animation:canvas-tour-offer-in .24s cubic-bezier(.22,1,.36,1) }
+}
+@keyframes canvas-tour-fade { from{opacity:0} }
+@keyframes canvas-tour-card-in { from{opacity:0;transform:translateY(7px)} }
+@keyframes canvas-tour-offer-in { from{opacity:0;transform:translateY(18px) scale(.985)} }

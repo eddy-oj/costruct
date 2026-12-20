@@ -1,0 +1,10 @@
+.bpmn-container-indicator { position:absolute; z-index:16; max-width:220px; padding:5px 10px; border:1px solid #9b7c31; border-radius:8px; background:var(--panel-bg,#15202f); color:var(--text-primary,#eef3f8); box-shadow:0 2px 7px #0003; font:600 12px/1.4 system-ui,sans-serif; cursor:pointer; pointer-events:auto; }
+.bpmn-container-indicator--issues { border-color:#bf8d27; color:var(--text-primary,#eef3f8); }
+.bpmn-container-indicator:focus-visible { outline:3px solid var(--theme-primary,#38bdf8); outline-offset:2px; }
+.bpmn-container-issues { position:absolute; z-index:30; width:min(420px,calc(100% - 24px)); max-height:65%; overflow:auto; padding:14px; border:1px solid #9b7c31; border-radius:10px; background:var(--panel-bg,#15202f); color:var(--text-primary,#eef3f8); box-shadow:0 8px 28px #0005; pointer-events:auto; }
+.bpmn-container-issues header { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.bpmn-container-issues p { margin:8px 0; }
+.bpmn-container-issues ul { padding-left:20px; }
+.bpmn-container-issues li { margin:12px 0; }
+.bpmn-container-issues li > div { display:flex; gap:8px; }
+.canvas-stage--timeline-maximised .bpmn-container-indicator,.canvas-stage--timeline-maximised .bpmn-container-issues { display:none; }

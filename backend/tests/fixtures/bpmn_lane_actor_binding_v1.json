@@ -1,0 +1,59 @@
+{
+  "process": {
+    "key": "invoice-review",
+    "name": "Invoice review"
+  },
+  "lanes": [
+    {
+      "key": "reviewer",
+      "name": "Review invoices",
+      "actor_binding": {
+        "schema_version": 1,
+        "actor_kind": "human",
+        "mapping_state": "draft",
+        "source_reference": {
+          "kind": "manual",
+          "locator": "golden-fixture"
+        },
+        "role_release": {
+          "release_key": "platform-roles",
+          "version": 4,
+          "content_digest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "primary_business_role": {
+          "role_key": "invoice-reviewer",
+          "role_version": 2,
+          "name": "Invoice Reviewer"
+        },
+        "application_roles": [
+          {
+            "application_key": "finance",
+            "application_version_reference": "5",
+            "role_key": "ap-reviewer",
+            "name": "Accounts Payable Reviewer",
+            "usage_kind": "required",
+            "mapping_state": "draft",
+            "display_order": 0
+          },
+          {
+            "application_key": "documents",
+            "application_version_reference": "3",
+            "role_key": "document-viewer",
+            "name": "Document Viewer",
+            "usage_kind": "supporting",
+            "mapping_state": "draft",
+            "display_order": 1
+          }
+        ]
+      }
+    }
+  ],
+  "nodes": [
+    {
+      "key": "review",
+      "node_type": "bpmnTask",
+      "name": "Review",
+      "lane_key": "reviewer"
+    }
+  ]
+}

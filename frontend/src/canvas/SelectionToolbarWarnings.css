@@ -1,0 +1,5 @@
+.selection-toolbar__tool-icon { width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
+.selection-toolbar__bpmn-tools-panel { left:0; right:auto; width:190px; }
+
+.selection-toolbar__bpmn-tools > .selection-toolbar__icon-button { position:relative; }
+.selection-toolbar__warning-indicator { position:absolute; top:2px; right:2px; width:9px; height:9px; border:2px solid var(--panel-bg, #15202f); border-radius:50%; background:#fbbf24; pointer-events:none; }

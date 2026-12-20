@@ -1,0 +1,1313 @@
+Project commerce_platform {
+  database_type: 'PostgreSQL'
+  Note: 'A realistic 100-table, multi-schema DBML sample for a multi-tenant commerce platform.'
+}
+
+Enum user_status {
+  pending
+  active
+  suspended
+  deleted
+}
+
+Enum order_status {
+  draft
+  pending
+  paid
+  processing
+  shipped
+  completed
+  cancelled
+}
+
+Enum payment_status {
+  pending
+  authorized
+  captured
+  failed
+  refunded
+}
+
+Enum job_status {
+  queued
+  running
+  succeeded
+  failed
+}
+
+// -----------------------------------------------------------------------------
+// Reusable table fragments
+// -----------------------------------------------------------------------------
+
+TablePartial bigint_primary_key {
+  id bigint [pk, increment]
+}
+
+TablePartial tenant_scope {
+  organization_id bigint [not null]
+}
+
+TablePartial audit_timestamps {
+  created_at timestamp [not null]
+  updated_at timestamp [not null]
+}
+
+TablePartial postal_address {
+  line1 varchar(255) [not null]
+  line2 varchar(255)
+  city varchar(100) [not null]
+  region varchar(100)
+  postal_code varchar(30)
+  country_code char(2) [not null]
+}
+
+TablePartial currency_context {
+  currency_code char(3) [not null]
+}
+
+// -----------------------------------------------------------------------------
+// Identity and access (1-10)
+// -----------------------------------------------------------------------------
+
+Table identity.users {
+  ~bigint_primary_key
+  username varchar(80) [not null, unique]
+  password_hash varchar(255) [not null]
+  status user_status [not null, default: 'pending']
+  last_login_at timestamp
+  ~audit_timestamps
+}
+
+Table identity.user_profiles {
+  ~bigint_primary_key
+  user_id bigint [not null, unique]
+  display_name varchar(120)
+  given_name varchar(80)
+  family_name varchar(80)
+  avatar_file_id bigint
+  locale varchar(10) [default: 'en-GB']
+  timezone varchar(50) [default: 'Europe/London']
+}
+
+Table identity.user_emails {
+  ~bigint_primary_key
+  user_id bigint [not null]
+  email varchar(255) [not null]
+  is_primary boolean [not null, default: false]
+  verified_at timestamp
+  created_at timestamp [not null]
+
+  indexes {
+    (user_id, email) [unique]
+  }
+}
+
+Table identity.user_phones {
+  ~bigint_primary_key
+  user_id bigint [not null]
+  phone_e164 varchar(30) [not null]
+  label varchar(30)
+  verified_at timestamp
+  created_at timestamp [not null]
+}
+
+Table identity.user_addresses {
+  ~bigint_primary_key
+  user_id bigint [not null]
+  label varchar(50)
+  ~postal_address
+}
+
+Table identity.roles {
+  ~bigint_primary_key
+  organization_id bigint
+  name varchar(80) [not null]
+  description text
+  is_system boolean [not null, default: false]
+  created_at timestamp [not null]
+}
+
+Table identity.permissions {
+  ~bigint_primary_key
+  code varchar(120) [not null, unique]
+  resource varchar(80) [not null]
+  action varchar(50) [not null]
+  description text
+}
+
+Table identity.user_roles {
+  ~bigint_primary_key
+  user_id bigint [not null]
+  role_id bigint [not null]
+  assigned_by_user_id bigint
+  assigned_at timestamp [not null]
+
+  indexes {
+    (user_id, role_id) [unique]
+  }
+}
+
+Table identity.role_permissions {
+  ~bigint_primary_key
+  role_id bigint [not null]
+  permission_id bigint [not null]
+  granted_at timestamp [not null]
+
+  indexes {
+    (role_id, permission_id) [unique]
+  }
+}
+
+Table identity.auth_sessions {
+  id uuid [pk]
+  user_id bigint [not null]
+  refresh_token_hash varchar(255) [not null, unique]
+  ip_address inet
+  user_agent text
+  expires_at timestamp [not null]
+  revoked_at timestamp
+  created_at timestamp [not null]
+}
+
+// -----------------------------------------------------------------------------
+// Tenancy and integrations (11-20)
+// -----------------------------------------------------------------------------
+
+Table platform.organizations {
+  ~bigint_primary_key
+  owner_user_id bigint [not null]
+  name varchar(150) [not null]
+  slug varchar(120) [not null, unique]
+  billing_email varchar(255)
+  created_at timestamp [not null]
+}
+
+Table platform.organization_members {
+  ~bigint_primary_key
+  ~tenant_scope
+  user_id bigint [not null]
+  title varchar(100)
+  joined_at timestamp [not null]
+  disabled_at timestamp
+
+  indexes {
+    (organization_id, user_id) [unique]
+  }
+}
+
+Table platform.organization_teams {
+  ~bigint_primary_key
+  ~tenant_scope
+  name varchar(100) [not null]
+  description text
+  created_at timestamp [not null]
+}
+
+Table platform.team_members {
+  ~bigint_primary_key
+  team_id bigint [not null]
+  organization_member_id bigint [not null]
+  joined_at timestamp [not null]
+
+  indexes {
+    (team_id, organization_member_id) [unique]
+  }
+}
+
+Table platform.organization_settings {
+  ~bigint_primary_key
+  ~tenant_scope
+  key varchar(120) [not null]
+  value json [not null]
+  updated_by_user_id bigint
+  updated_at timestamp [not null]
+
+  indexes {
+    (organization_id, key) [unique]
+  }
+}
+
+Table platform.organization_domains {
+  ~bigint_primary_key
+  ~tenant_scope
+  domain varchar(255) [not null, unique]
+  verification_token varchar(120) [not null]
+  verified_at timestamp
+  created_at timestamp [not null]
+}
+
+Table platform.organization_invitations {
+  ~bigint_primary_key
+  ~tenant_scope
+  invited_by_user_id bigint [not null]
+  email varchar(255) [not null]
+  token_hash varchar(255) [not null, unique]
+  expires_at timestamp [not null]
+  accepted_at timestamp
+}
+
+Table platform.api_keys {
+  ~bigint_primary_key
+  ~tenant_scope
+  created_by_user_id bigint [not null]
+  name varchar(100) [not null]
+  key_prefix varchar(20) [not null]
+  secret_hash varchar(255) [not null]
+  last_used_at timestamp
+  revoked_at timestamp
+}
+
+Table platform.webhooks {
+  ~bigint_primary_key
+  ~tenant_scope
+  url varchar(500) [not null]
+  secret_hash varchar(255) [not null]
+  subscribed_events json [not null]
+  is_active boolean [not null, default: true]
+  created_at timestamp [not null]
+}
+
+Table platform.webhook_deliveries {
+  ~bigint_primary_key
+  webhook_id bigint [not null]
+  event_name varchar(120) [not null]
+  payload json [not null]
+  response_status int
+  attempt_count int [not null, default: 0]
+  next_attempt_at timestamp
+  delivered_at timestamp
+}
+
+// -----------------------------------------------------------------------------
+// Catalog (21-30)
+// -----------------------------------------------------------------------------
+
+Table catalog.brands {
+  ~bigint_primary_key
+  ~tenant_scope
+  name varchar(120) [not null]
+  slug varchar(120) [not null]
+  website_url varchar(500)
+  created_at timestamp [not null]
+}
+
+Table catalog.product_categories {
+  ~bigint_primary_key
+  ~tenant_scope
+  parent_id bigint
+  name varchar(120) [not null]
+  slug varchar(120) [not null]
+  position int [not null, default: 0]
+}
+
+Table catalog.category_closure {
+  ~bigint_primary_key
+  ancestor_id bigint [not null]
+  descendant_id bigint [not null]
+  depth int [not null]
+
+  indexes {
+    (ancestor_id, descendant_id) [unique]
+  }
+}
+
+Table catalog.products {
+  ~bigint_primary_key
+  ~tenant_scope
+  brand_id bigint
+  category_id bigint
+  name varchar(200) [not null]
+  slug varchar(180) [not null]
+  description text
+  is_active boolean [not null, default: true]
+  created_at timestamp [not null]
+}
+
+Table catalog.product_variants {
+  ~bigint_primary_key
+  product_id bigint [not null]
+  sku varchar(100) [not null, unique]
+  barcode varchar(100)
+  title varchar(180) [not null]
+  weight_grams int
+  is_active boolean [not null, default: true]
+  created_at timestamp [not null]
+}
+
+Table catalog.product_images {
+  ~bigint_primary_key
+  product_id bigint [not null]
+  variant_id bigint
+  file_id bigint [not null]
+  alt_text varchar(255)
+  position int [not null, default: 0]
+}
+
+Table catalog.product_attributes {
+  ~bigint_primary_key
+  ~tenant_scope
+  name varchar(100) [not null]
+  code varchar(80) [not null]
+  data_type varchar(30) [not null]
+  is_filterable boolean [not null, default: false]
+}
+
+Table catalog.attribute_values {
+  ~bigint_primary_key
+  attribute_id bigint [not null]
+  value varchar(255) [not null]
+  display_value varchar(255)
+  position int [not null, default: 0]
+}
+
+Table catalog.variant_attribute_values {
+  ~bigint_primary_key
+  variant_id bigint [not null]
+  attribute_value_id bigint [not null]
+
+  indexes {
+    (variant_id, attribute_value_id) [unique]
+  }
+}
+
+Table catalog.price_lists {
+  ~bigint_primary_key
+  ~tenant_scope
+  name varchar(120) [not null]
+  ~currency_context
+  starts_at timestamp
+  ends_at timestamp
+  is_default boolean [not null, default: false]
+}
+
+// -----------------------------------------------------------------------------
+// Pricing and merchandising (31-40)
+// -----------------------------------------------------------------------------
+
+Table pricing.prices {
+  ~bigint_primary_key
+  price_list_id bigint [not null]
+  variant_id bigint [not null]
+  amount decimal(12,2) [not null]
+  compare_at_amount decimal(12,2)
+  minimum_quantity int [not null, default: 1]
+}
+
+Table pricing.tax_categories {
+  ~bigint_primary_key
+  ~tenant_scope
+  name varchar(100) [not null]
+  code varchar(80) [not null]
+  description text
+}
+
+Table pricing.tax_rates {
+  ~bigint_primary_key
+  tax_category_id bigint [not null]
+  country_code char(2) [not null]
+  region_code varchar(20)
+  rate decimal(7,4) [not null]
+  starts_at timestamp
+  ends_at timestamp
+}
+
+Table pricing.discount_campaigns {
+  ~bigint_primary_key
+  ~tenant_scope
+  name varchar(150) [not null]
+  budget decimal(14,2)
+  starts_at timestamp
+  ends_at timestamp
+  is_active boolean [not null, default: true]
+}
+
+Table pricing.discount_codes {
+  ~bigint_primary_key
+  campaign_id bigint [not null]
+  code varchar(80) [not null, unique]
+  max_redemptions int
+  max_redemptions_per_customer int
+  expires_at timestamp
+}
+
+Table pricing.discount_rules {
+  ~bigint_primary_key
+  campaign_id bigint [not null]
+  rule_type varchar(50) [not null]
+  conditions json [not null]
+  value_type varchar(30) [not null]
+  value decimal(12,2) [not null]
+}
+
+Table pricing.discount_redemptions {
+  ~bigint_primary_key
+  discount_code_id bigint [not null]
+  customer_id bigint [not null]
+  order_id bigint
+  amount decimal(12,2) [not null]
+  redeemed_at timestamp [not null]
+}
+
+Table pricing.sales_channels {
+  ~bigint_primary_key
+  ~tenant_scope
+  name varchar(100) [not null]
+  channel_type varchar(50) [not null]
+  ~currency_context
+  is_active boolean [not null, default: true]
+}
+
+Table pricing.channel_products {
+  ~bigint_primary_key
+  sales_channel_id bigint [not null]
+  product_id bigint [not null]
+  published_at timestamp
+  unpublished_at timestamp
+
+  indexes {
+    (sales_channel_id, product_id) [unique]
+  }
+}
+
+Table pricing.product_reviews {
+  ~bigint_primary_key
+  product_id bigint [not null]
+  customer_id bigint [not null]
+  rating int [not null]
+  title varchar(180)
+  body text
+  is_verified_purchase boolean [not null, default: false]
+  published_at timestamp
+}
+
+// -----------------------------------------------------------------------------
+// Customers and checkout (41-50)
+// -----------------------------------------------------------------------------
+
+Table customer.customers {
+  ~bigint_primary_key
+  ~tenant_scope
+  user_id bigint
+  email varchar(255) [not null]
+  first_name varchar(100)
+  last_name varchar(100)
+  marketing_opt_in boolean [not null, default: false]
+  created_at timestamp [not null]
+}
+
+Table customer.customer_groups {
+  ~bigint_primary_key
+  ~tenant_scope
+  name varchar(120) [not null]
+  description text
+  created_at timestamp [not null]
+}
+
+Table customer.customer_group_members {
+  ~bigint_primary_key
+  customer_group_id bigint [not null]
+  customer_id bigint [not null]
+  added_at timestamp [not null]
+
+  indexes {
+    (customer_group_id, customer_id) [unique]
+  }
+}
+
+Table customer.customer_addresses {
+  ~bigint_primary_key
+  customer_id bigint [not null]
+  address_type varchar(20) [not null]
+  ~postal_address
+}
+
+Table customer.carts {
+  id uuid [pk]
+  ~tenant_scope
+  customer_id bigint
+  sales_channel_id bigint [not null]
+  ~currency_context
+  expires_at timestamp
+  ~audit_timestamps
+}
+
+Table customer.cart_items {
+  ~bigint_primary_key
+  cart_id uuid [not null]
+  variant_id bigint [not null]
+  quantity int [not null]
+  unit_price decimal(12,2) [not null]
+  metadata json
+  added_at timestamp [not null]
+}
+
+Table customer.cart_discounts {
+  ~bigint_primary_key
+  cart_id uuid [not null]
+  discount_code_id bigint [not null]
+  amount decimal(12,2) [not null]
+  applied_at timestamp [not null]
+}
+
+Table customer.wishlists {
+  ~bigint_primary_key
+  customer_id bigint [not null]
+  name varchar(100) [not null]
+  is_public boolean [not null, default: false]
+  share_token varchar(80) [unique]
+  created_at timestamp [not null]
+}
+
+Table customer.wishlist_items {
+  ~bigint_primary_key
+  wishlist_id bigint [not null]
+  variant_id bigint [not null]
+  note text
+  added_at timestamp [not null]
+}
+
+Table customer.checkout_sessions {
+  id uuid [pk]
+  cart_id uuid [not null, unique]
+  shipping_address_id bigint
+  billing_address_id bigint
+  shipping_method_id bigint
+  payment_method_id bigint
+  completed_at timestamp
+  created_at timestamp [not null]
+}
+
+// -----------------------------------------------------------------------------
+// Orders and returns (51-60)
+// -----------------------------------------------------------------------------
+
+Table sales.orders {
+  ~bigint_primary_key
+  ~tenant_scope
+  customer_id bigint
+  sales_channel_id bigint [not null]
+  order_number varchar(50) [not null, unique]
+  status order_status [not null, default: 'pending']
+  ~currency_context
+  subtotal decimal(12,2) [not null]
+  tax_total decimal(12,2) [not null]
+  grand_total decimal(12,2) [not null]
+  placed_at timestamp
+}
+
+Table sales.order_items {
+  ~bigint_primary_key
+  order_id bigint [not null]
+  variant_id bigint [not null]
+  sku varchar(100) [not null]
+  title varchar(255) [not null]
+  quantity int [not null]
+  unit_price decimal(12,2) [not null]
+  tax_amount decimal(12,2) [not null]
+}
+
+Table sales.order_addresses {
+  ~bigint_primary_key
+  order_id bigint [not null]
+  address_type varchar(20) [not null]
+  recipient_name varchar(200) [not null]
+  ~postal_address
+}
+
+Table sales.order_status_history {
+  ~bigint_primary_key
+  order_id bigint [not null]
+  from_status order_status
+  to_status order_status [not null]
+  changed_by_user_id bigint
+  reason text
+  changed_at timestamp [not null]
+}
+
+Table sales.order_notes {
+  ~bigint_primary_key
+  order_id bigint [not null]
+  author_user_id bigint
+  note text [not null]
+  is_customer_visible boolean [not null, default: false]
+  created_at timestamp [not null]
+}
+
+Table sales.order_adjustments {
+  ~bigint_primary_key
+  order_id bigint [not null]
+  order_item_id bigint
+  adjustment_type varchar(40) [not null]
+  description varchar(255)
+  amount decimal(12,2) [not null]
+}
+
+Table sales.order_discounts {
+  ~bigint_primary_key
+  order_id bigint [not null]
+  discount_code_id bigint
+  campaign_id bigint
+  description varchar(255)
+  amount decimal(12,2) [not null]
+}
+
+Table sales.returns {
+  ~bigint_primary_key
+  order_id bigint [not null]
+  return_number varchar(50) [not null, unique]
+  status varchar(40) [not null]
+  reason varchar(120)
+  requested_at timestamp [not null]
+  received_at timestamp
+}
+
+Table sales.return_items {
+  ~bigint_primary_key
+  return_id bigint [not null]
+  order_item_id bigint [not null]
+  quantity int [not null]
+  condition varchar(50)
+  resolution varchar(50)
+}
+
+Table sales.exchanges {
+  ~bigint_primary_key
+  return_id bigint [not null]
+  replacement_variant_id bigint [not null]
+  quantity int [not null]
+  price_difference decimal(12,2) [not null, default: 0]
+  created_at timestamp [not null]
+}
+
+// -----------------------------------------------------------------------------
+// Billing and subscriptions (61-70)
+// -----------------------------------------------------------------------------
+
+Table billing.invoices {
+  ~bigint_primary_key
+  ~tenant_scope
+  order_id bigint
+  customer_id bigint [not null]
+  invoice_number varchar(50) [not null, unique]
+  status varchar(40) [not null]
+  ~currency_context
+  total decimal(12,2) [not null]
+  due_at timestamp
+  issued_at timestamp [not null]
+}
+
+Table billing.invoice_items {
+  ~bigint_primary_key
+  invoice_id bigint [not null]
+  description varchar(255) [not null]
+  quantity decimal(12,3) [not null]
+  unit_price decimal(12,2) [not null]
+  tax_amount decimal(12,2) [not null]
+  total decimal(12,2) [not null]
+}
+
+Table billing.payments {
+  ~bigint_primary_key
+  ~tenant_scope
+  order_id bigint
+  invoice_id bigint
+  customer_id bigint [not null]
+  status payment_status [not null, default: 'pending']
+  provider varchar(50) [not null]
+  provider_reference varchar(180)
+  amount decimal(12,2) [not null]
+  ~currency_context
+  captured_at timestamp
+}
+
+Table billing.payment_attempts {
+  ~bigint_primary_key
+  payment_id bigint [not null]
+  attempt_number int [not null]
+  provider_request_id varchar(180)
+  status payment_status [not null]
+  error_code varchar(80)
+  error_message text
+  attempted_at timestamp [not null]
+}
+
+Table billing.payment_methods {
+  ~bigint_primary_key
+  customer_id bigint [not null]
+  provider varchar(50) [not null]
+  provider_token varchar(255) [not null]
+  method_type varchar(40) [not null]
+  display_label varchar(100)
+  expires_month int
+  expires_year int
+  is_default boolean [not null, default: false]
+}
+
+Table billing.refunds {
+  ~bigint_primary_key
+  payment_id bigint [not null]
+  return_id bigint
+  status payment_status [not null]
+  amount decimal(12,2) [not null]
+  reason varchar(255)
+  provider_reference varchar(180)
+  refunded_at timestamp
+}
+
+Table billing.refund_items {
+  ~bigint_primary_key
+  refund_id bigint [not null]
+  order_item_id bigint [not null]
+  quantity int [not null]
+  amount decimal(12,2) [not null]
+}
+
+Table billing.credit_notes {
+  ~bigint_primary_key
+  invoice_id bigint [not null]
+  credit_note_number varchar(50) [not null, unique]
+  reason varchar(255)
+  total decimal(12,2) [not null]
+  issued_at timestamp [not null]
+}
+
+Table billing.credit_note_items {
+  ~bigint_primary_key
+  credit_note_id bigint [not null]
+  invoice_item_id bigint
+  description varchar(255) [not null]
+  quantity decimal(12,3) [not null]
+  amount decimal(12,2) [not null]
+}
+
+Table billing.subscriptions {
+  ~bigint_primary_key
+  ~tenant_scope
+  customer_id bigint [not null]
+  status varchar(40) [not null]
+  billing_interval varchar(30) [not null]
+  current_period_start timestamp [not null]
+  current_period_end timestamp [not null]
+  cancelled_at timestamp
+}
+
+// -----------------------------------------------------------------------------
+// Inventory and purchasing (71-80)
+// -----------------------------------------------------------------------------
+
+Table inventory.subscription_items {
+  ~bigint_primary_key
+  subscription_id bigint [not null]
+  variant_id bigint [not null]
+  quantity int [not null]
+  unit_price decimal(12,2) [not null]
+  created_at timestamp [not null]
+}
+
+Table inventory.warehouses {
+  ~bigint_primary_key
+  ~tenant_scope
+  name varchar(120) [not null]
+  code varchar(40) [not null]
+  address_id bigint
+  is_active boolean [not null, default: true]
+}
+
+Table inventory.warehouse_zones {
+  ~bigint_primary_key
+  warehouse_id bigint [not null]
+  parent_id bigint
+  name varchar(100) [not null]
+  code varchar(50) [not null]
+  zone_type varchar(40) [not null]
+}
+
+Table inventory.inventory_items {
+  ~bigint_primary_key
+  variant_id bigint [not null, unique]
+  tracking_mode varchar(30) [not null]
+  reorder_point int [not null, default: 0]
+  reorder_quantity int [not null, default: 0]
+  created_at timestamp [not null]
+}
+
+Table inventory.inventory_levels {
+  ~bigint_primary_key
+  inventory_item_id bigint [not null]
+  warehouse_zone_id bigint [not null]
+  quantity_on_hand int [not null, default: 0]
+  quantity_reserved int [not null, default: 0]
+  updated_at timestamp [not null]
+
+  indexes {
+    (inventory_item_id, warehouse_zone_id) [unique]
+  }
+}
+
+Table inventory.inventory_reservations {
+  ~bigint_primary_key
+  inventory_level_id bigint [not null]
+  order_item_id bigint [not null]
+  quantity int [not null]
+  expires_at timestamp
+  released_at timestamp
+  created_at timestamp [not null]
+}
+
+Table inventory.stock_movements {
+  ~bigint_primary_key
+  inventory_level_id bigint [not null]
+  movement_type varchar(40) [not null]
+  quantity int [not null]
+  reference_type varchar(50)
+  reference_id bigint
+  note text
+  occurred_at timestamp [not null]
+}
+
+Table inventory.suppliers {
+  ~bigint_primary_key
+  ~tenant_scope
+  name varchar(160) [not null]
+  contact_email varchar(255)
+  contact_phone varchar(40)
+  lead_time_days int
+  is_active boolean [not null, default: true]
+}
+
+Table inventory.purchase_orders {
+  ~bigint_primary_key
+  ~tenant_scope
+  supplier_id bigint [not null]
+  warehouse_id bigint [not null]
+  po_number varchar(50) [not null, unique]
+  status varchar(40) [not null]
+  ~currency_context
+  expected_at timestamp
+  created_at timestamp [not null]
+}
+
+Table inventory.purchase_order_items {
+  ~bigint_primary_key
+  purchase_order_id bigint [not null]
+  variant_id bigint [not null]
+  quantity_ordered int [not null]
+  quantity_received int [not null, default: 0]
+  unit_cost decimal(12,2) [not null]
+}
+
+// -----------------------------------------------------------------------------
+// Shipping and fulfilment (81-90)
+// -----------------------------------------------------------------------------
+
+Table fulfillment.shipments {
+  ~bigint_primary_key
+  order_id bigint [not null]
+  warehouse_id bigint [not null]
+  shipping_method_id bigint [not null]
+  carrier_id bigint
+  status varchar(40) [not null]
+  tracking_number varchar(120)
+  shipped_at timestamp
+  delivered_at timestamp
+}
+
+Table fulfillment.shipment_items {
+  ~bigint_primary_key
+  shipment_id bigint [not null]
+  order_item_id bigint [not null]
+  quantity int [not null]
+}
+
+Table fulfillment.shipping_methods {
+  ~bigint_primary_key
+  ~tenant_scope
+  name varchar(120) [not null]
+  code varchar(60) [not null]
+  calculation_type varchar(40) [not null]
+  base_price decimal(12,2) [not null]
+  is_active boolean [not null, default: true]
+}
+
+Table fulfillment.shipping_zones {
+  ~bigint_primary_key
+  ~tenant_scope
+  name varchar(120) [not null]
+  countries json [not null]
+  regions json
+  postal_code_patterns json
+}
+
+Table fulfillment.shipping_zone_methods {
+  ~bigint_primary_key
+  shipping_zone_id bigint [not null]
+  shipping_method_id bigint [not null]
+  min_order_amount decimal(12,2)
+  max_order_amount decimal(12,2)
+  price_override decimal(12,2)
+
+  indexes {
+    (shipping_zone_id, shipping_method_id) [unique]
+  }
+}
+
+Table fulfillment.carriers {
+  ~bigint_primary_key
+  ~tenant_scope
+  name varchar(120) [not null]
+  code varchar(50) [not null]
+  tracking_url_template varchar(500)
+  api_configuration json
+  is_active boolean [not null, default: true]
+}
+
+Table fulfillment.tracking_events {
+  ~bigint_primary_key
+  shipment_id bigint [not null]
+  carrier_status varchar(100) [not null]
+  description text
+  location varchar(180)
+  event_at timestamp [not null]
+  received_at timestamp [not null]
+}
+
+Table fulfillment.fulfillment_tasks {
+  ~bigint_primary_key
+  shipment_id bigint [not null]
+  warehouse_zone_id bigint
+  assigned_to_user_id bigint
+  task_type varchar(40) [not null]
+  status varchar(40) [not null]
+  priority int [not null, default: 0]
+  completed_at timestamp
+}
+
+Table fulfillment.fulfillment_task_items {
+  ~bigint_primary_key
+  fulfillment_task_id bigint [not null]
+  shipment_item_id bigint [not null]
+  quantity int [not null]
+  completed_quantity int [not null, default: 0]
+}
+
+Table fulfillment.delivery_attempts {
+  ~bigint_primary_key
+  shipment_id bigint [not null]
+  attempt_number int [not null]
+  outcome varchar(60) [not null]
+  failure_reason varchar(255)
+  attempted_at timestamp [not null]
+  next_attempt_at timestamp
+}
+
+// -----------------------------------------------------------------------------
+// Support and platform operations (91-100)
+// -----------------------------------------------------------------------------
+
+Table operations.support_tickets {
+  ~bigint_primary_key
+  ~tenant_scope
+  customer_id bigint
+  order_id bigint
+  assigned_to_user_id bigint
+  subject varchar(255) [not null]
+  status varchar(40) [not null]
+  priority varchar(20) [not null]
+  created_at timestamp [not null]
+  closed_at timestamp
+}
+
+Table operations.ticket_messages {
+  ~bigint_primary_key
+  ticket_id bigint [not null]
+  author_user_id bigint
+  author_customer_id bigint
+  body text [not null]
+  is_internal boolean [not null, default: false]
+  created_at timestamp [not null]
+}
+
+Table operations.ticket_tags {
+  ~bigint_primary_key
+  ~tenant_scope
+  name varchar(80) [not null]
+  color varchar(20)
+  created_at timestamp [not null]
+}
+
+Table operations.ticket_tag_links {
+  ~bigint_primary_key
+  ticket_id bigint [not null]
+  tag_id bigint [not null]
+
+  indexes {
+    (ticket_id, tag_id) [unique]
+  }
+}
+
+Table operations.notification_templates {
+  ~bigint_primary_key
+  organization_id bigint
+  code varchar(100) [not null]
+  channel varchar(30) [not null]
+  locale varchar(10) [not null]
+  subject_template text
+  body_template text [not null]
+  is_active boolean [not null, default: true]
+}
+
+Table operations.notifications {
+  ~bigint_primary_key
+  template_id bigint
+  user_id bigint
+  customer_id bigint
+  channel varchar(30) [not null]
+  recipient varchar(255) [not null]
+  subject text
+  body text [not null]
+  status varchar(40) [not null]
+  sent_at timestamp
+  created_at timestamp [not null]
+}
+
+Table operations.audit_logs {
+  ~bigint_primary_key
+  organization_id bigint
+  actor_user_id bigint
+  action varchar(120) [not null]
+  entity_type varchar(80) [not null]
+  entity_id varchar(100)
+  before_data json
+  after_data json
+  ip_address inet
+  created_at timestamp [not null]
+}
+
+Table operations.files {
+  ~bigint_primary_key
+  organization_id bigint
+  uploaded_by_user_id bigint
+  storage_key varchar(500) [not null, unique]
+  original_name varchar(255) [not null]
+  mime_type varchar(120) [not null]
+  size_bytes bigint [not null]
+  checksum varchar(128)
+  created_at timestamp [not null]
+}
+
+Table operations.background_jobs {
+  ~bigint_primary_key
+  organization_id bigint
+  job_type varchar(100) [not null]
+  payload json [not null]
+  status job_status [not null, default: 'queued']
+  attempts int [not null, default: 0]
+  run_at timestamp [not null]
+  started_at timestamp
+  finished_at timestamp
+  last_error text
+}
+
+Table operations.feature_flags {
+  ~bigint_primary_key
+  organization_id bigint
+  key varchar(120) [not null]
+  description text
+  is_enabled boolean [not null, default: false]
+  rollout_percentage int [not null, default: 0]
+  rules json
+  updated_at timestamp [not null]
+
+  indexes {
+    (organization_id, key) [unique]
+  }
+}
+
+// -----------------------------------------------------------------------------
+// Relationships
+// -----------------------------------------------------------------------------
+
+Ref: identity.user_profiles.user_id - identity.users.id
+Ref: identity.user_profiles.avatar_file_id > operations.files.id
+Ref: identity.user_emails.user_id > identity.users.id
+Ref: identity.user_phones.user_id > identity.users.id
+Ref: identity.user_addresses.user_id > identity.users.id
+Ref: identity.roles.organization_id > platform.organizations.id
+Ref: identity.user_roles.user_id > identity.users.id
+Ref: identity.user_roles.role_id > identity.roles.id
+Ref: identity.user_roles.assigned_by_user_id > identity.users.id
+Ref: identity.role_permissions.role_id > identity.roles.id
+Ref: identity.role_permissions.permission_id > identity.permissions.id
+Ref: identity.auth_sessions.user_id > identity.users.id
+
+Ref: platform.organizations.owner_user_id > identity.users.id
+Ref: platform.organization_members.organization_id > platform.organizations.id
+Ref: platform.organization_members.user_id > identity.users.id
+Ref: platform.organization_teams.organization_id > platform.organizations.id
+Ref: platform.team_members.team_id > platform.organization_teams.id
+Ref: platform.team_members.organization_member_id > platform.organization_members.id
+Ref: platform.organization_settings.organization_id > platform.organizations.id
+Ref: platform.organization_settings.updated_by_user_id > identity.users.id
+Ref: platform.organization_domains.organization_id > platform.organizations.id
+Ref: platform.organization_invitations.organization_id > platform.organizations.id
+Ref: platform.organization_invitations.invited_by_user_id > identity.users.id
+Ref: platform.api_keys.organization_id > platform.organizations.id
+Ref: platform.api_keys.created_by_user_id > identity.users.id
+Ref: platform.webhooks.organization_id > platform.organizations.id
+Ref: platform.webhook_deliveries.webhook_id > platform.webhooks.id
+
+Ref: catalog.brands.organization_id > platform.organizations.id
+Ref: catalog.product_categories.organization_id > platform.organizations.id
+Ref: catalog.product_categories.parent_id > catalog.product_categories.id
+Ref: catalog.category_closure.ancestor_id > catalog.product_categories.id
+Ref: catalog.category_closure.descendant_id > catalog.product_categories.id
+Ref: catalog.products.organization_id > platform.organizations.id
+Ref: catalog.products.brand_id > catalog.brands.id
+Ref: catalog.products.category_id > catalog.product_categories.id
+Ref: catalog.product_variants.product_id > catalog.products.id
+Ref: catalog.product_images.product_id > catalog.products.id
+Ref: catalog.product_images.variant_id > catalog.product_variants.id
+Ref: catalog.product_images.file_id > operations.files.id
+Ref: catalog.product_attributes.organization_id > platform.organizations.id
+Ref: catalog.attribute_values.attribute_id > catalog.product_attributes.id
+Ref: catalog.variant_attribute_values.variant_id > catalog.product_variants.id
+Ref: catalog.variant_attribute_values.attribute_value_id > catalog.attribute_values.id
+Ref: catalog.price_lists.organization_id > platform.organizations.id
+
+Ref: pricing.prices.price_list_id > catalog.price_lists.id
+Ref: pricing.prices.variant_id > catalog.product_variants.id
+Ref: pricing.tax_categories.organization_id > platform.organizations.id
+Ref: pricing.tax_rates.tax_category_id > pricing.tax_categories.id
+Ref: pricing.discount_campaigns.organization_id > platform.organizations.id
+Ref: pricing.discount_codes.campaign_id > pricing.discount_campaigns.id
+Ref: pricing.discount_rules.campaign_id > pricing.discount_campaigns.id
+Ref: pricing.discount_redemptions.discount_code_id > pricing.discount_codes.id
+Ref: pricing.discount_redemptions.customer_id > customer.customers.id
+Ref: pricing.discount_redemptions.order_id > sales.orders.id
+Ref: pricing.sales_channels.organization_id > platform.organizations.id
+Ref: pricing.channel_products.sales_channel_id > pricing.sales_channels.id
+Ref: pricing.channel_products.product_id > catalog.products.id
+Ref: pricing.product_reviews.product_id > catalog.products.id
+Ref: pricing.product_reviews.customer_id > customer.customers.id
+
+Ref: customer.customers.organization_id > platform.organizations.id
+Ref: customer.customers.user_id > identity.users.id
+Ref: customer.customer_groups.organization_id > platform.organizations.id
+Ref: customer.customer_group_members.customer_group_id > customer.customer_groups.id
+Ref: customer.customer_group_members.customer_id > customer.customers.id
+Ref: customer.customer_addresses.customer_id > customer.customers.id
+Ref: customer.carts.organization_id > platform.organizations.id
+Ref: customer.carts.customer_id > customer.customers.id
+Ref: customer.carts.sales_channel_id > pricing.sales_channels.id
+Ref: customer.cart_items.cart_id > customer.carts.id
+Ref: customer.cart_items.variant_id > catalog.product_variants.id
+Ref: customer.cart_discounts.cart_id > customer.carts.id
+Ref: customer.cart_discounts.discount_code_id > pricing.discount_codes.id
+Ref: customer.wishlists.customer_id > customer.customers.id
+Ref: customer.wishlist_items.wishlist_id > customer.wishlists.id
+Ref: customer.wishlist_items.variant_id > catalog.product_variants.id
+Ref: customer.checkout_sessions.cart_id - customer.carts.id
+Ref: customer.checkout_sessions.shipping_address_id > customer.customer_addresses.id
+Ref: customer.checkout_sessions.billing_address_id > customer.customer_addresses.id
+Ref: customer.checkout_sessions.shipping_method_id > fulfillment.shipping_methods.id
+Ref: customer.checkout_sessions.payment_method_id > billing.payment_methods.id
+
+Ref: sales.orders.organization_id > platform.organizations.id
+Ref: sales.orders.customer_id > customer.customers.id
+Ref: sales.orders.sales_channel_id > pricing.sales_channels.id
+Ref: sales.order_items.order_id > sales.orders.id
+Ref: sales.order_items.variant_id > catalog.product_variants.id
+Ref: sales.order_addresses.order_id > sales.orders.id
+Ref: sales.order_status_history.order_id > sales.orders.id
+Ref: sales.order_status_history.changed_by_user_id > identity.users.id
+Ref: sales.order_notes.order_id > sales.orders.id
+Ref: sales.order_notes.author_user_id > identity.users.id
+Ref: sales.order_adjustments.order_id > sales.orders.id
+Ref: sales.order_adjustments.order_item_id > sales.order_items.id
+Ref: sales.order_discounts.order_id > sales.orders.id
+Ref: sales.order_discounts.discount_code_id > pricing.discount_codes.id
+Ref: sales.order_discounts.campaign_id > pricing.discount_campaigns.id
+Ref: sales.returns.order_id > sales.orders.id
+Ref: sales.return_items.return_id > sales.returns.id
+Ref: sales.return_items.order_item_id > sales.order_items.id
+Ref: sales.exchanges.return_id > sales.returns.id
+Ref: sales.exchanges.replacement_variant_id > catalog.product_variants.id
+
+Ref: billing.invoices.organization_id > platform.organizations.id
+Ref: billing.invoices.order_id > sales.orders.id
+Ref: billing.invoices.customer_id > customer.customers.id
+Ref: billing.invoice_items.invoice_id > billing.invoices.id
+Ref: billing.payments.organization_id > platform.organizations.id
+Ref: billing.payments.order_id > sales.orders.id
+Ref: billing.payments.invoice_id > billing.invoices.id
+Ref: billing.payments.customer_id > customer.customers.id
+Ref: billing.payment_attempts.payment_id > billing.payments.id
+Ref: billing.payment_methods.customer_id > customer.customers.id
+Ref: billing.refunds.payment_id > billing.payments.id
+Ref: billing.refunds.return_id > sales.returns.id
+Ref: billing.refund_items.refund_id > billing.refunds.id
+Ref: billing.refund_items.order_item_id > sales.order_items.id
+Ref: billing.credit_notes.invoice_id > billing.invoices.id
+Ref: billing.credit_note_items.credit_note_id > billing.credit_notes.id
+Ref: billing.credit_note_items.invoice_item_id > billing.invoice_items.id
+Ref: billing.subscriptions.organization_id > platform.organizations.id
+Ref: billing.subscriptions.customer_id > customer.customers.id
+
+Ref: inventory.subscription_items.subscription_id > billing.subscriptions.id
+Ref: inventory.subscription_items.variant_id > catalog.product_variants.id
+Ref: inventory.warehouses.organization_id > platform.organizations.id
+Ref: inventory.warehouses.address_id > identity.user_addresses.id
+Ref: inventory.warehouse_zones.warehouse_id > inventory.warehouses.id
+Ref: inventory.warehouse_zones.parent_id > inventory.warehouse_zones.id
+Ref: inventory.inventory_items.variant_id - catalog.product_variants.id
+Ref: inventory.inventory_levels.inventory_item_id > inventory.inventory_items.id
+Ref: inventory.inventory_levels.warehouse_zone_id > inventory.warehouse_zones.id
+Ref: inventory.inventory_reservations.inventory_level_id > inventory.inventory_levels.id
+Ref: inventory.inventory_reservations.order_item_id > sales.order_items.id
+Ref: inventory.stock_movements.inventory_level_id > inventory.inventory_levels.id
+Ref: inventory.suppliers.organization_id > platform.organizations.id
+Ref: inventory.purchase_orders.organization_id > platform.organizations.id
+Ref: inventory.purchase_orders.supplier_id > inventory.suppliers.id
+Ref: inventory.purchase_orders.warehouse_id > inventory.warehouses.id
+Ref: inventory.purchase_order_items.purchase_order_id > inventory.purchase_orders.id
+Ref: inventory.purchase_order_items.variant_id > catalog.product_variants.id
+
+Ref: fulfillment.shipments.order_id > sales.orders.id
+Ref: fulfillment.shipments.warehouse_id > inventory.warehouses.id
+Ref: fulfillment.shipments.shipping_method_id > fulfillment.shipping_methods.id
+Ref: fulfillment.shipments.carrier_id > fulfillment.carriers.id
+Ref: fulfillment.shipment_items.shipment_id > fulfillment.shipments.id
+Ref: fulfillment.shipment_items.order_item_id > sales.order_items.id
+Ref: fulfillment.shipping_methods.organization_id > platform.organizations.id
+Ref: fulfillment.shipping_zones.organization_id > platform.organizations.id
+Ref: fulfillment.shipping_zone_methods.shipping_zone_id > fulfillment.shipping_zones.id
+Ref: fulfillment.shipping_zone_methods.shipping_method_id > fulfillment.shipping_methods.id
+Ref: fulfillment.carriers.organization_id > platform.organizations.id
+Ref: fulfillment.tracking_events.shipment_id > fulfillment.shipments.id
+Ref: fulfillment.fulfillment_tasks.shipment_id > fulfillment.shipments.id
+Ref: fulfillment.fulfillment_tasks.warehouse_zone_id > inventory.warehouse_zones.id
+Ref: fulfillment.fulfillment_tasks.assigned_to_user_id > identity.users.id
+Ref: fulfillment.fulfillment_task_items.fulfillment_task_id > fulfillment.fulfillment_tasks.id
+Ref: fulfillment.fulfillment_task_items.shipment_item_id > fulfillment.shipment_items.id
+Ref: fulfillment.delivery_attempts.shipment_id > fulfillment.shipments.id
+
+Ref: operations.support_tickets.organization_id > platform.organizations.id
+Ref: operations.support_tickets.customer_id > customer.customers.id
+Ref: operations.support_tickets.order_id > sales.orders.id
+Ref: operations.support_tickets.assigned_to_user_id > identity.users.id
+Ref: operations.ticket_messages.ticket_id > operations.support_tickets.id
+Ref: operations.ticket_messages.author_user_id > identity.users.id
+Ref: operations.ticket_messages.author_customer_id > customer.customers.id
+Ref: operations.ticket_tags.organization_id > platform.organizations.id
+Ref: operations.ticket_tag_links.ticket_id > operations.support_tickets.id
+Ref: operations.ticket_tag_links.tag_id > operations.ticket_tags.id
+Ref: operations.notification_templates.organization_id > platform.organizations.id
+Ref: operations.notifications.template_id > operations.notification_templates.id
+Ref: operations.notifications.user_id > identity.users.id
+Ref: operations.notifications.customer_id > customer.customers.id
+Ref: operations.audit_logs.organization_id > platform.organizations.id
+Ref: operations.audit_logs.actor_user_id > identity.users.id
+Ref: operations.files.organization_id > platform.organizations.id
+Ref: operations.files.uploaded_by_user_id > identity.users.id
+Ref: operations.background_jobs.organization_id > platform.organizations.id
+Ref: operations.feature_flags.organization_id > platform.organizations.id

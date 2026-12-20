@@ -1,0 +1,13 @@
+.index-specs{padding:clamp(90px,14vh,150px) clamp(20px,5vw,72px) clamp(64px,9vh,100px);color:#15130e;background:#e9e3d6}
+.index-specs>*{max-width:1296px;margin-inline:auto}
+.index-specs>small,.index-specs li small{display:block;color:#6f6552;font-size:11px;font-weight:700;letter-spacing:.24em;text-transform:uppercase}
+.index-specs header{display:flex;flex-wrap:wrap;align-items:flex-end;gap:28px 72px;margin-top:20px}
+.index-specs h2{flex:1 1 520px;margin:0;font:700 clamp(44px,5.4vw,84px)/.94 'Bodoni Moda',Georgia,serif;letter-spacing:-.02em}
+.index-specs header p{flex:1 1 360px;margin:0;color:#4a4337;font-size:18px;line-height:1.6}
+.index-specs ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:1px;margin-top:52px;margin-bottom:0;padding:0;list-style:none;border:1px solid rgba(21,19,14,.16);background:rgba(21,19,14,.16)}
+.index-specs li{padding:26px 24px;background:#f5f1e7}
+.index-specs li small{color:#1f3fd9;font-weight:800;letter-spacing:.14em}
+.index-specs h3{margin:12px 0 8px;font:500 26px/1.05 'Bodoni Moda',Georgia,serif}
+.index-specs li p{margin:0;color:#4a4337;font-size:15px;line-height:1.55}
+.index-specs__promise{margin-top:40px;margin-bottom:0;font-size:17px;font-weight:700}
+.index-specs+.index-open{padding-top:clamp(72px,10vh,120px);border-top:1px solid rgba(21,19,14,.16)}

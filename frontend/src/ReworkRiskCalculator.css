@@ -1,0 +1,42 @@
+.rework-calc{display:grid;grid-template-columns:minmax(260px,.9fr) minmax(0,1.6fr);gap:32px;margin:40px 0 28px;padding:28px;border:1px solid rgba(21,19,14,.18);background:#f5f1e7;color:#15130e;font-family:Archivo,sans-serif}
+.rework-calc small,.rework-calc dt,.rework-calc figcaption{color:#5f594d;font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.rework-calc__inputs{display:grid;gap:18px;align-content:start}
+.rework-calc__inputs label{display:grid;gap:6px;font-size:12.5px;font-weight:600;line-height:1.35}
+.rework-calc__inputs label>span{display:flex;justify-content:space-between;gap:12px}
+.rework-calc__inputs em{color:#5f594d;font-style:normal;font-weight:400}
+.rework-calc__inputs b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.rework-calc__inputs input[type=range]{width:100%;margin:0;accent-color:#2647ff;cursor:pointer}
+.rework-calc__reset{justify-self:start;padding:8px 14px;border:1px solid rgba(21,19,14,.25);border-radius:999px;color:#15130e;background:transparent;font:600 12px Archivo,sans-serif;cursor:pointer}
+.rework-calc__reset:hover{border-color:#15130e}
+.rework-calc__results{display:grid;gap:16px;align-content:start;min-width:0}
+.rework-calc__tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:8px;margin:0}
+.rework-calc__tiles dd{font-size:clamp(22px,1.9vw,30px)!important}
+.rework-calc__tiles>div{padding:14px 16px;border:1px solid rgba(21,19,14,.14);background:#fbf8f1}
+.rework-calc__tiles dt{font-size:9.5px;letter-spacing:.14em}
+.rework-calc__tiles dd{margin:6px 0 0;font:500 30px/1.05 'Bodoni Moda',Georgia,serif;font-variant-numeric:tabular-nums}
+.rework-calc .is-nospec{color:#b8501a}.rework-calc .is-costruct{color:#2647ff}
+.rework-calc__chart{margin:0}
+.rework-calc__chart figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px}
+.rework-calc__legend{display:flex;gap:16px}.rework-calc__legend i{display:inline-block;width:18px;height:0;margin-right:4px;vertical-align:middle;border-top:3px solid currentColor}.rework-calc__legend i.is-costruct{border-top-style:dashed}
+.rework-calc__plot{position:relative}
+.rework-calc__plot svg{display:block;width:100%;height:auto;font-family:Archivo,sans-serif;touch-action:pan-y}
+.rework-calc__plot text{fill:#5f594d;font-size:11px}
+.rework-calc__plot .grid{stroke:rgba(21,19,14,.1)}
+.rework-calc__plot .line{fill:none;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+.rework-calc__plot .line.is-nospec{stroke:#b8501a}.rework-calc__plot .line.is-costruct{stroke:#2647ff;stroke-dasharray:7 5}
+.rework-calc__plot .end-label{fill:#15130e;font-size:12px;font-weight:700}
+.rework-calc__plot .crosshair{stroke:rgba(21,19,14,.35)}
+.rework-calc__plot .dot{stroke:#f5f1e7;stroke-width:2}.rework-calc__plot .dot.is-nospec{fill:#b8501a}.rework-calc__plot .dot.is-costruct{fill:#2647ff}
+.rework-calc__tip{position:absolute;top:6px;display:grid;gap:2px;padding:8px 10px;border:1px solid rgba(21,19,14,.2);background:#fffdf8;font-size:12px;line-height:1.4;white-space:nowrap;box-shadow:0 6px 16px rgba(0,0,0,.08);transform:translateX(-50%);pointer-events:none}
+.rework-calc__tip i{display:inline-block;width:8px;height:8px;margin-right:6px;border-radius:2px;background:currentColor}
+.rework-calc__table summary{cursor:pointer;color:#2647ff;font-size:12px;font-weight:600}
+.rework-calc__table table{margin-top:8px;border-collapse:collapse;font-size:12px;font-variant-numeric:tabular-nums}
+.rework-calc__table th,.rework-calc__table td{padding:4px 14px 4px 0;text-align:left;border-bottom:1px solid rgba(21,19,14,.1)}
+.rework-calc__method{margin:0;color:#5f594d;font-size:12px;line-height:1.55}
+.index-risk__sources{margin:22px 0 0;padding-left:18px;display:grid;gap:4px;color:#5f594d;font-size:11px;line-height:1.5}
+.index-risk__sources a{color:#2647ff}
+@media(max-width:900px){.rework-calc{grid-template-columns:1fr;padding:20px;gap:24px}}
+@media(max-width:480px){.rework-calc__tiles dd{font-size:24px}.rework-calc{padding:16px}}
+/* The chart scales with its width; keep axis/end labels ~10px on phones. */
+@media(max-width:600px){.rework-calc__plot text{font-size:20px}.rework-calc__plot .end-label{font-size:20px}}
+@media(max-width:600px){.rework-calc__plot .end-label{display:none}}

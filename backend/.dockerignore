@@ -1,0 +1,7 @@
+__pycache__
+*.pyc
+*.db
+*.sqlite
+.pytest_cache
+tests
+htmlcov

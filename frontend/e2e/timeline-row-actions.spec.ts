@@ -1,0 +1,72 @@
+import { expect, test } from '@playwright/test'
+
+test('row handle moves a branch to root, survives reload, and row deletion can be undone', async ({ page }, testInfo) => {
+  test.setTimeout(90_000)
+  const login = await page.request.post('/api/v1/auth/login', { data: { email: 'demo@example.com', password: 'demo-password' } })
+  expect(login.ok()).toBeTruthy()
+  const { access_token } = await login.json()
+  const headers = { Authorization: `Bearer ${access_token}` }
+  const post = async (path: string, data: unknown) => {
+    const result = await page.request.post(`/api/v1${path}`, { headers, data })
+    expect(result.ok(), await result.text()).toBeTruthy()
+    return result.json()
+  }
+  const project = await post('/projects', { name: 'Row action browser check' })
+  const board = await post('/boards', { project_id: project.id, name: 'Isolated row actions' })
+  const placement = await post(`/boards/${board.id}/timeline-placements`, { name: 'Move rows', include_demo_items: false })
+  const timeline = placement.timeline
+  const lane = await post(`/timelines/${timeline.id}/lanes`, { label: 'Delivery' })
+  const createRow = async (title: string, parent_id: string | null, sibling_order: number) => {
+    const task = await post('/tasks', { project_id: project.id, title })
+    return post(`/timelines/${timeline.id}/tasks`, { task_id: task.id, lane_id: lane.id, parent_id, sibling_order, start_date: '2026-09-01', finish_date: '2026-09-10' })
+  }
+  const parent = await createRow('Parent', null, 0)
+  const child = await createRow('Child', parent.id, 0)
+  const grandchild = await createRow('Grandchild', child.id, 0)
+  const sibling = await createRow('Sibling', parent.id, 1)
+  const other = await createRow('Other', null, 1)
+  await page.goto(`/projects/${project.id}/boards/${board.id}`)
+  await page.getByRole('button', { name: 'Maximise timeline and table', exact: true }).first().click()
+  const expand = page.getByRole('button', { name: 'Expand Parent', exact: true })
+  if (await expand.count()) await expand.click()
+  const handle = page.getByRole('button', { name: 'Drag Child row', exact: true })
+  await expect(handle).toBeVisible()
+  const reordered = page.waitForResponse((r) => r.url().endsWith('/wbs/move') && r.request().method() === 'POST')
+  await handle.dragTo(page.locator(`tr[data-timeline-item-id="${sibling.id}"]`), { targetPosition: { x: 16, y: 30 } })
+  const reorderedResponse = await reordered
+  expect(reorderedResponse.ok(), await reorderedResponse.text()).toBeTruthy()
+  expect(reorderedResponse.request().postDataJSON().position).toBe('after')
+  const withinGroup = (await (await page.request.get(`/api/v1/timelines/${timeline.id}/tasks`, { headers })).json()).timelineTasks
+  expect(withinGroup.find((r: any) => r.id === child.id).parent_id).toBe(parent.id)
+  expect(withinGroup.find((r: any) => r.id === child.id).sibling_order).toBe(1)
+  const parentRow = page.locator(`tr[data-timeline-item-id="${parent.id}"]`)
+  const saved = page.waitForResponse((r) => r.url().endsWith('/wbs/move') && r.request().method() === 'POST')
+  await handle.dragTo(parentRow, { targetPosition: { x: 16, y: 2 } })
+  const response = await saved
+  expect(response.ok(), await response.text()).toBeTruthy()
+  expect(response.request().postDataJSON().position).toBe('root_before')
+  const schedules = async () => (await (await page.request.get(`/api/v1/timelines/${timeline.id}/tasks`, { headers })).json()).timelineTasks
+  let rows = await schedules()
+  expect(rows.find((r: any) => r.id === child.id).parent_id).toBeNull()
+  expect(rows.find((r: any) => r.id === grandchild.id).parent_id).toBe(child.id)
+  await page.reload()
+  await page.getByRole('button', { name: 'Maximise timeline and table', exact: true }).first().click()
+  await expect(handle).toBeVisible()
+  const movedAgain = page.waitForResponse((r) => r.url().endsWith('/wbs/move') && r.request().method() === 'POST')
+  const otherRow = page.locator(`tr[data-timeline-item-id="${other.id}"]`)
+  await handle.dragTo(otherRow, { targetPosition: { x: 16, y: 30 } })
+  expect((await movedAgain).ok()).toBeTruthy()
+  await expect.poll(async () => (await schedules()).find((r: any) => r.id === child.id).sibling_order).toBe(2)
+  await handle.click({ button: 'right' })
+  await page.getByRole('menuitem', { name: 'Delete row', exact: true }).click()
+  const confirmation = page.getByRole('dialog', { name: 'Remove activity from timeline?' })
+  await expect(confirmation).toContainText('project task')
+  await confirmation.getByRole('button', { name: 'Remove activity', exact: true }).click()
+  await expect(handle).toHaveCount(0)
+  rows = await schedules()
+  expect(rows.find((r: any) => r.id === grandchild.id).parent_id).toBeNull()
+  await page.getByRole('button', { name: /^Undo/ }).first().click()
+  await expect(handle).toBeVisible()
+  expect((await schedules()).find((r: any) => r.id === grandchild.id).parent_id).toBe(child.id)
+  await page.screenshot({ path: testInfo.outputPath('row-actions.png') })
+})

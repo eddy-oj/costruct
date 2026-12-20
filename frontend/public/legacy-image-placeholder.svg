@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="280" viewBox="0 0 320 280" role="img" aria-labelledby="title desc">
+  <title id="title">Legacy visual placeholder</title>
+  <desc id="desc">A neutral placeholder shown for a retired legacy visual.</desc>
+  <rect x="8" y="8" width="304" height="264" rx="20" fill="#111827" stroke="#46566b" stroke-width="4" stroke-dasharray="12 10"/>
+  <path d="M74 204l54-62 40 42 34-32 44 52H74z" fill="#1f3449" stroke="#78c8dc" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="208" cy="91" r="22" fill="#24465a" stroke="#9fe7f4" stroke-width="5"/>
+  <path d="M126 72h68M126 92h42" fill="none" stroke="#8b9bad" stroke-width="8" stroke-linecap="round"/>
+</svg>

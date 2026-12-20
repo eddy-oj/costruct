@@ -1,0 +1,347 @@
+# Production stack for the existing DigitalOcean Droplet and managed PostgreSQL
+# cluster. Unlike compose.yaml, this file never creates a database container.
+
+x-backend-image: &backend-image
+  image: ${COSTRUCT_REGISTRY:-registry.digitalocean.com/costruct}/costruct2-backend:${COSTRUCT_IMAGE_TAG:?Set COSTRUCT_IMAGE_TAG to an immutable release tag}@${COSTRUCT_BACKEND_IMAGE_DIGEST:?Set COSTRUCT_BACKEND_IMAGE_DIGEST to the published sha256 digest}
+
+x-runtime-environment: &runtime-environment
+  ENVIRONMENT: production
+  DATABASE_URL: ${COSTRUCT_DATABASE_URL:?Set COSTRUCT_DATABASE_URL to the restricted app-role URL}
+  COSTRUCT_DATABASE_NAME: ${COSTRUCT_DATABASE_NAME:-costruct2}
+  COSTRUCT_DATABASE_OWNER_ROLE: ${COSTRUCT_DATABASE_OWNER_ROLE:-costruct2_owner}
+  COSTRUCT_DATABASE_RUNTIME_ROLE: ${COSTRUCT_DATABASE_RUNTIME_ROLE:-costruct2_app}
+  COSTRUCT_DATABASE_AGENT_WORKER_ROLE: ${COSTRUCT_DATABASE_AGENT_WORKER_ROLE:-costruct2_ai_worker}
+  COSTRUCT_DATABASE_EXPECTED_HOST: ${COSTRUCT_DATABASE_EXPECTED_HOST:?Set COSTRUCT_DATABASE_EXPECTED_HOST to the managed cluster hostname}
+  COSTRUCT_DATABASE_REQUIRE_TLS: "true"
+  JWT_SECRET: ${COSTRUCT_JWT_SECRET:?Set COSTRUCT_JWT_SECRET}
+  DATABASE_CONNECTION_SECRET: ${COSTRUCT_DATABASE_CONNECTION_SECRET:?Set COSTRUCT_DATABASE_CONNECTION_SECRET}
+  MFA_CREDENTIAL_SECRET: ${COSTRUCT_MFA_CREDENTIAL_SECRET:?Set COSTRUCT_MFA_CREDENTIAL_SECRET}
+  PLATFORM_ADMIN_MFA_REQUIRED: ${COSTRUCT_PLATFORM_ADMIN_MFA_REQUIRED:-false}
+  AI_PROVIDER_CREDENTIAL_SECRET: ${COSTRUCT_AI_PROVIDER_CREDENTIAL_SECRET:?Set COSTRUCT_AI_PROVIDER_CREDENTIAL_SECRET}
+  DATABASE_OUTBOUND_POLICY: ${COSTRUCT_DATABASE_OUTBOUND_POLICY:-allowlist}
+  DATABASE_ALLOWED_HOSTS: ${COSTRUCT_DATABASE_ALLOWED_HOSTS:-}
+  DATABASE_ALLOWED_CIDRS: ${COSTRUCT_DATABASE_ALLOWED_CIDRS:-}
+  ALLOW_SQLITE_CONNECTIONS: "false"
+  DATABASE_SQLITE_ALLOWED_ROOTS: ${COSTRUCT_DATABASE_SQLITE_ALLOWED_ROOTS:-}
+  AGENT_WORKER_SECRET: ${COSTRUCT_AGENT_WORKER_SECRET:?Set COSTRUCT_AGENT_WORKER_SECRET}
+  METRICS_BEARER_TOKEN: ${COSTRUCT_METRICS_BEARER_TOKEN:?Set COSTRUCT_METRICS_BEARER_TOKEN}
+  MCP_RATE_LIMIT_BACKEND: postgres
+  REALTIME_BACKEND: postgres
+  ANALYTICS_EVENTS_PER_MINUTE: ${COSTRUCT_ANALYTICS_EVENTS_PER_MINUTE:-600}
+  FRONTEND_ORIGIN: ${COSTRUCT_PUBLIC_ORIGIN:?Set COSTRUCT_PUBLIC_ORIGIN}
+  API_PUBLIC_ORIGIN: ${COSTRUCT_PUBLIC_ORIGIN:?Set COSTRUCT_PUBLIC_ORIGIN}
+  GOOGLE_OAUTH_CLIENT_ID: ${COSTRUCT_GOOGLE_OAUTH_CLIENT_ID:-}
+  GOOGLE_OAUTH_CLIENT_SECRET: ${COSTRUCT_GOOGLE_OAUTH_CLIENT_SECRET:-}
+  MICROSOFT_OAUTH_CLIENT_ID: ${COSTRUCT_MICROSOFT_OAUTH_CLIENT_ID:-}
+  MICROSOFT_OAUTH_CLIENT_SECRET: ${COSTRUCT_MICROSOFT_OAUTH_CLIENT_SECRET:-}
+  GITHUB_OAUTH_CLIENT_ID: ${COSTRUCT_GITHUB_OAUTH_CLIENT_ID:-}
+  GITHUB_OAUTH_CLIENT_SECRET: ${COSTRUCT_GITHUB_OAUTH_CLIENT_SECRET:-}
+  OPENAI_API_KEY: ${COSTRUCT_OPENAI_API_KEY:-}
+  OPENAI_API_KEY_ENCRYPTED: ${COSTRUCT_OPENAI_API_KEY_ENCRYPTED:-}
+  OPENAI_MODEL: ${COSTRUCT_OPENAI_MODEL:-gpt-5.6-terra}
+  OPENAI_ALLOWED_MODELS: ${COSTRUCT_OPENAI_ALLOWED_MODELS:-gpt-5.6-luna,gpt-5.6-terra,gpt-5.6-sol}
+  AI_SPECIALIST_ORCHESTRATION_ENABLED: ${COSTRUCT_AI_SPECIALIST_ORCHESTRATION_ENABLED:-true}
+  AI_CANONICAL_BPMN_ENABLED: ${COSTRUCT_AI_CANONICAL_BPMN_ENABLED:-true}
+  ANTHROPIC_API_KEY_ENCRYPTED: ${COSTRUCT_ANTHROPIC_API_KEY_ENCRYPTED:-}
+  ANTHROPIC_MODEL: ${COSTRUCT_ANTHROPIC_MODEL:-}
+  EMAIL_VERIFICATION_REQUIRED: "true"
+  SMTP_HOST: ${COSTRUCT_SMTP_HOST:?Set COSTRUCT_SMTP_HOST}
+  # DigitalOcean blocks the conventional SMTP submission ports on many
+  # droplets. Brevo supports STARTTLS on 2525, which remains reachable.
+  SMTP_PORT: ${COSTRUCT_SMTP_PORT:-2525}
+  SMTP_USERNAME: ${COSTRUCT_SMTP_USERNAME:-}
+  SMTP_PASSWORD: ${COSTRUCT_SMTP_PASSWORD:-}
+  SMTP_FROM_ADDRESS: ${COSTRUCT_SMTP_FROM_ADDRESS:?Set COSTRUCT_SMTP_FROM_ADDRESS}
+  SMTP_STARTTLS: ${COSTRUCT_SMTP_STARTTLS:-true}
+  STRIPE_MODE: live
+  STRIPE_SECRET_KEY: ${COSTRUCT_STRIPE_SECRET_KEY:?Set COSTRUCT_STRIPE_SECRET_KEY}
+  STRIPE_WEBHOOK_SECRET: ${COSTRUCT_STRIPE_WEBHOOK_SECRET:?Set COSTRUCT_STRIPE_WEBHOOK_SECRET}
+  STRIPE_PORTAL_CONFIGURATION_ID: ${COSTRUCT_STRIPE_PORTAL_CONFIGURATION_ID:-}
+  # Self-hosted licences stay off sale until switched on and a signing key
+  # exists; see LICENSING.md and docs/self-hosted-licensing.md.
+  SELF_HOSTED_SALES_ENABLED: ${COSTRUCT_SELF_HOSTED_SALES_ENABLED:-false}
+  # Key of the platform whose definition library projects connect to; it
+  # prefixes the role and participant values exchanged with that platform.
+  DEFINITION_PLATFORM_KEY: ${COSTRUCT_DEFINITION_PLATFORM_KEY:-platform}
+  SELF_HOSTED_LICENCE_SIGNING_KEY: ${COSTRUCT_SELF_HOSTED_LICENCE_SIGNING_KEY:-}
+  COSTRUCT_RELEASE: ${COSTRUCT_IMAGE_TAG:?Set COSTRUCT_IMAGE_TAG to an immutable release tag}
+  ALLOWED_HOSTS: ${COSTRUCT_ALLOWED_HOSTS:?Set COSTRUCT_ALLOWED_HOSTS},api,localhost,127.0.0.1
+  TRUSTED_PROXY_CIDRS: ${COSTRUCT_TRUSTED_PROXY_CIDRS:-172.16.0.0/12}
+  SECURE_COOKIES: "true"
+  PAINT_SNAPSHOT_CACHE_DIR: /var/cache/costruct/paint-snapshots
+
+x-backend-service: &backend-service
+  <<: *backend-image
+  init: true
+  security_opt:
+    - no-new-privileges:true
+
+services:
+  # Deliberately one-shot. The API image never mutates the schema on startup.
+  migrate:
+    <<: *backend-service
+    restart: "no"
+    command:
+      - sh
+      - -euc
+      - >-
+        python -m app.grant_runtime_database --dry-run &&
+        alembic upgrade head
+    environment:
+      <<: *runtime-environment
+      DATABASE_URL: ${COSTRUCT_MIGRATION_DATABASE_URL:?Set COSTRUCT_MIGRATION_DATABASE_URL to the owner-role URL}
+
+  # Fresh production launch: seed the verified catalogue and platform AI
+  # policy, but import no legacy users, organisations, or billing records.
+  # This is the default because the original database's two apparent "live"
+  # subscription IDs do not exist in the deployed Stripe account.
+  bootstrap:
+    <<: *backend-service
+    profiles: ["bootstrap"]
+    restart: "no"
+    command:
+      - sh
+      - -euc
+      - >-
+        python -m app.grant_runtime_database --dry-run &&
+        python -m app.production_bootstrap
+        --catalog /run/secrets/costruct-billing-catalog.json
+        --catalog-sha256 "$${COSTRUCT_BILLING_CATALOG_SHA256}"
+        --strict --validate-stripe --fresh-launch --apply
+        --confirm bootstrap-fresh-production
+    environment:
+      <<: *runtime-environment
+      DATABASE_URL: ${COSTRUCT_MIGRATION_DATABASE_URL:?Set COSTRUCT_MIGRATION_DATABASE_URL to the owner-role URL}
+      COSTRUCT_BILLING_CATALOG_SHA256: ${COSTRUCT_BILLING_CATALOG_SHA256:-}
+    volumes:
+      - type: bind
+        source: ${COSTRUCT_BILLING_CATALOG_FILE:-./deployment/bootstrap/costruct-billing-catalog.json}
+        target: /run/secrets/costruct-billing-catalog.json
+        read_only: true
+
+  # Retained as an explicit, fail-closed operator action if a Stripe key that
+  # can resolve the original subscriptions is recovered. It is never invoked
+  # by the normal fresh-launch deployment path.
+  billing-import:
+    <<: *backend-service
+    profiles: ["billing-import"]
+    restart: "no"
+    command:
+      - sh
+      - -euc
+      - >-
+        python -m app.grant_runtime_database --dry-run &&
+        python -m app.production_bootstrap
+        --catalog /run/secrets/costruct-billing-catalog.json
+        --catalog-sha256 "$${COSTRUCT_BILLING_CATALOG_SHA256}"
+        --strict --validate-stripe --apply --confirm bootstrap-production
+    environment:
+      <<: *runtime-environment
+      DATABASE_URL: ${COSTRUCT_MIGRATION_DATABASE_URL:?Set COSTRUCT_MIGRATION_DATABASE_URL to the owner-role URL}
+      COSTRUCT_BILLING_CATALOG_SHA256: ${COSTRUCT_BILLING_CATALOG_SHA256:-}
+      COSTRUCT_SOURCE_DATABASE_URL: ${COSTRUCT_SOURCE_DATABASE_URL:-}
+    volumes:
+      - type: bind
+        source: ${COSTRUCT_BILLING_CATALOG_FILE:-./deployment/bootstrap/costruct-billing-catalog.json}
+        target: /run/secrets/costruct-billing-catalog.json
+        read_only: true
+
+  # Read-only launch gate supplied by the backend image.
+  readiness:
+    <<: *backend-service
+    profiles: ["operations"]
+    restart: "no"
+    command: ["python", "-m", "app.production_readiness"]
+    environment:
+      <<: *runtime-environment
+      DATABASE_URL: ${COSTRUCT_DATABASE_URL:?Set COSTRUCT_DATABASE_URL to the restricted app-role URL}
+
+  grant-runtime:
+    <<: *backend-service
+    profiles: ["operations"]
+    restart: "no"
+    command:
+      - python
+      - -m
+      - app.grant_runtime_database
+      - --apply
+      - --confirm
+      - grant-runtime-privileges
+    environment:
+      <<: *runtime-environment
+      DATABASE_URL: ${COSTRUCT_MIGRATION_DATABASE_URL:?Set COSTRUCT_MIGRATION_DATABASE_URL to the owner-role URL}
+      COSTRUCT_DATABASE_NAME: ${COSTRUCT_DATABASE_NAME:-costruct2}
+      COSTRUCT_DATABASE_OWNER_ROLE: ${COSTRUCT_DATABASE_OWNER_ROLE:-costruct2_owner}
+      COSTRUCT_DATABASE_RUNTIME_ROLE: ${COSTRUCT_DATABASE_RUNTIME_ROLE:-costruct2_app}
+      COSTRUCT_DATABASE_AGENT_WORKER_ROLE: ${COSTRUCT_DATABASE_AGENT_WORKER_ROLE:-costruct2_ai_worker}
+
+  # Run only after the intended owner has registered and verified their
+  # account. The command performs an additive, audited admin grant.
+  superadmin:
+    <<: *backend-service
+    profiles: ["operations"]
+    restart: "no"
+    command:
+      - sh
+      - -euc
+      - >-
+        test -n "$${COSTRUCT_SUPERADMIN_EMAIL}" ||
+        { echo 'COSTRUCT_SUPERADMIN_EMAIL is required' >&2; exit 2; };
+        python -m app.bootstrap_superadmin
+        --email "$${COSTRUCT_SUPERADMIN_EMAIL}"
+        --confirm-grant
+    environment:
+      <<: *runtime-environment
+      COSTRUCT_SUPERADMIN_EMAIL: ${COSTRUCT_SUPERADMIN_EMAIL:-}
+
+  api:
+    <<: *backend-service
+    restart: unless-stopped
+    environment:
+      <<: *runtime-environment
+    volumes:
+      - paint-snapshot-cache:/var/cache/costruct
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "http://localhost:8010/api/v1/health/ready"]
+      interval: 10s
+      timeout: 5s
+      retries: 18
+      start_period: 15s
+
+  # Keep CPU-heavy MCP reads and exports out of the interactive API process.
+  # Both services use the same audited application and database permissions;
+  # nginx only sends /mcp traffic to this isolated process.
+  mcp-api:
+    <<: *backend-service
+    restart: unless-stopped
+    environment:
+      <<: *runtime-environment
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "http://localhost:8010/api/v1/health/ready"]
+      interval: 10s
+      timeout: 5s
+      retries: 18
+      start_period: 15s
+
+  # Background canvas hydration is deliberately resource-capped so loading
+  # off-screen/editor data cannot starve the interactive API event loop.
+  hydration-api:
+    <<: *backend-service
+    restart: unless-stopped
+    cpus: 0.35
+    mem_limit: 768m
+    environment:
+      <<: *runtime-environment
+    volumes:
+      - paint-snapshot-cache:/var/cache/costruct
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "http://localhost:8010/api/v1/health/ready"]
+      interval: 10s
+      timeout: 5s
+      retries: 18
+      start_period: 15s
+
+  agent-worker:
+    <<: *backend-service
+    restart: unless-stopped
+    command: ["python", "-m", "app.agent_worker"]
+    environment:
+      ENVIRONMENT: production
+      SERVICE_ROLE: agent_worker
+      DATABASE_URL: ${COSTRUCT_AGENT_WORKER_DATABASE_URL:?Set COSTRUCT_AGENT_WORKER_DATABASE_URL to the AI catalog read role URL}
+      AI_PROVIDER_CREDENTIAL_SECRET: ${COSTRUCT_AI_PROVIDER_CREDENTIAL_SECRET:?Set COSTRUCT_AI_PROVIDER_CREDENTIAL_SECRET}
+      AGENT_WORKER_SECRET: ${COSTRUCT_AGENT_WORKER_SECRET:?Set COSTRUCT_AGENT_WORKER_SECRET}
+      AGENT_PROVIDER: auto
+      AGENT_WORKER_API_URL: http://api:8010
+      AGENT_WORKER_CONCURRENCY: ${COSTRUCT_AGENT_WORKER_CONCURRENCY:-2}
+      AGENT_WORKER_HEARTBEAT_SECONDS: ${COSTRUCT_AGENT_WORKER_HEARTBEAT_SECONDS:-30}
+      AGENT_WORKER_LEASE_SECONDS: ${COSTRUCT_AGENT_WORKER_LEASE_SECONDS:-120}
+    depends_on:
+      api:
+        condition: service_healthy
+
+  scheduler:
+    <<: *backend-service
+    restart: unless-stopped
+    command: ["python", "-m", "app.scheduler"]
+    environment:
+      ENVIRONMENT: production
+      SERVICE_ROLE: scheduler
+      DATABASE_URL: ${COSTRUCT_DATABASE_URL:?Set COSTRUCT_DATABASE_URL to the restricted app-role URL}
+      STRIPE_MODE: live
+      STRIPE_SECRET_KEY: ${COSTRUCT_STRIPE_SECRET_KEY:?Set COSTRUCT_STRIPE_SECRET_KEY}
+      COSTRUCT_RELEASE: ${COSTRUCT_IMAGE_TAG:?Set COSTRUCT_IMAGE_TAG to an immutable release tag}
+      SCHEDULER_INTERVAL_SECONDS: ${COSTRUCT_SCHEDULER_INTERVAL_SECONDS:-60}
+      SCHEDULER_BILLING_STALE_MINUTES: ${COSTRUCT_SCHEDULER_BILLING_STALE_MINUTES:-360}
+      SCHEDULER_BILLING_BATCH_SIZE: ${COSTRUCT_SCHEDULER_BILLING_BATCH_SIZE:-25}
+      SCHEDULER_AUTH_RETENTION_DAYS: ${COSTRUCT_SCHEDULER_AUTH_RETENTION_DAYS:-7}
+      SCHEDULER_WEBHOOK_RETENTION_DAYS: ${COSTRUCT_SCHEDULER_WEBHOOK_RETENTION_DAYS:-90}
+      SCHEDULER_WORKER_RETENTION_DAYS: ${COSTRUCT_SCHEDULER_WORKER_RETENTION_DAYS:-7}
+      SCHEDULER_SOFT_DELETE_RETENTION_DAYS: ${COSTRUCT_SCHEDULER_SOFT_DELETE_RETENTION_DAYS:-30}
+      ANALYTICS_RETENTION_DAYS: ${COSTRUCT_ANALYTICS_RETENTION_DAYS:-30}
+      DATA_RIGHTS_RETENTION_DAYS: ${COSTRUCT_DATA_RIGHTS_RETENTION_DAYS:-730}
+    depends_on:
+      api:
+        condition: service_healthy
+
+  web:
+    image: ${COSTRUCT_REGISTRY:-registry.digitalocean.com/costruct}/costruct2-frontend:${COSTRUCT_IMAGE_TAG:?Set COSTRUCT_IMAGE_TAG to an immutable release tag}@${COSTRUCT_FRONTEND_IMAGE_DIGEST:?Set COSTRUCT_FRONTEND_IMAGE_DIGEST to the published sha256 digest}
+    init: true
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    read_only: true
+    cap_drop:
+      - ALL
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m,mode=1777
+    pids_limit: 128
+    mem_limit: 256m
+    cpus: 1.0
+    ports:
+      - "127.0.0.1:${COSTRUCT_HTTP_PORT:-8081}:8080"
+    networks:
+      default:
+      edge:
+        aliases:
+          - costruct2-web
+    depends_on:
+      api:
+        condition: service_healthy
+      mcp-api:
+        condition: service_healthy
+      hydration-api:
+        condition: service_healthy
+
+  # PostgreSQL 18 client matching the managed cluster. It is used only by the
+  # guarded backup and restore scripts and never starts with the app stack.
+  db-tools:
+    image: postgres:18-alpine
+    profiles: ["operations"]
+    restart: "no"
+    environment:
+      DATABASE_URL: ${COSTRUCT_MIGRATION_DATABASE_URL:?Set COSTRUCT_MIGRATION_DATABASE_URL to the owner-role URL}
+      EXPECTED_DATABASE: ${COSTRUCT_DATABASE_NAME:-costruct2}
+      EXPECTED_DATABASE_HOST: ${COSTRUCT_DATABASE_EXPECTED_HOST:?Set COSTRUCT_DATABASE_EXPECTED_HOST to the managed cluster hostname}
+    security_opt:
+      - no-new-privileges:true
+
+# The existing TLS nginx container joins this network only during cutover. It
+# can then reach the stable `costruct2-web:8080` alias without exposing the
+# service on a public host interface or assuming host-loopback semantics from
+# inside a container.
+networks:
+  edge:
+    name: costruct2-edge
+
+volumes:
+  paint-snapshot-cache:

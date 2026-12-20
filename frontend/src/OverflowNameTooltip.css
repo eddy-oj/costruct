@@ -1,0 +1,18 @@
+.overflow-name-tooltip {
+  position: fixed;
+  z-index: 10000;
+  width: max-content;
+  max-width: min(360px, calc(100vw - 16px));
+  padding: 7px 10px;
+  border: 1px solid var(--theme-border-strong, #475569);
+  border-radius: 7px;
+  color: var(--theme-text, #e2e8f0);
+  background: var(--theme-panel-raised, #101827);
+  box-shadow: 0 8px 24px rgb(0 0 0 / .3);
+  font: 500 12px/1.4 Archivo, system-ui, sans-serif;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-transform: none;
+  letter-spacing: normal;
+  pointer-events: none;
+}

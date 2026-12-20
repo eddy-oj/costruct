@@ -1,0 +1,110 @@
+/* Shared by the public navigation bars. Kept outside the page stylesheets so
+   the link renders identically on home, pricing, and the technical spec. */
+.source-code-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 12px;
+  border: 1px solid rgba(241, 236, 224, 0.28);
+  border-radius: 999px;
+  color: #f1ece0;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+.source-code-link:hover {
+  border-color: #f1ece0;
+  background-color: rgba(241, 236, 224, 0.06);
+}
+.source-code-link:focus-visible {
+  outline: 2px solid #6c7fff;
+  outline-offset: 3px;
+}
+.source-code-link .github-mark {
+  flex: none;
+}
+.source-code-link--compact .source-code-link__label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.source-code-link--compact {
+  padding: 8px;
+}
+/* The home navigation hides its text links on small screens; keep the source
+   link reachable there as an icon. */
+.public-home .editorial-nav > div > .source-code-link {
+  display: inline-flex !important;
+  background: none;
+}
+@media (max-width: 1180px) {
+  .public-home .editorial-nav > div > .source-code-link .source-code-link__label,
+  .pricing-nav .source-code-link .source-code-link__label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+  .public-home .editorial-nav > div > .source-code-link,
+  .pricing-nav .source-code-link {
+    padding: 8px;
+  }
+}
+
+/* While the repository is private the source cue is a label, not a link. */
+.source-code-link--soon {
+  cursor: default;
+}
+.source-code-link--soon:hover {
+  border-color: rgba(241, 236, 224, 0.28);
+  background-color: transparent;
+}
+.source-code-link__soon {
+  display: inline-block;
+  padding: 2px 7px;
+  border-radius: 999px;
+  color: #0c0b0a;
+  background: #f1ece0;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.3;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.source-code-text--soon {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  opacity: 0.85;
+}
+/* Compact (icon-only) badges keep the "Coming soon" pill visible. */
+.source-code-link--compact .source-code-link__soon {
+  position: static;
+  width: auto;
+  height: auto;
+  clip: auto;
+}
+
+/* Small screens and icon-only badges shorten the pill to "Soon". */
+.source-code-link--compact .source-code-link__soon-lead {
+  display: none;
+}
+@media (max-width: 1180px) {
+  .public-home .editorial-nav > div > .source-code-link .source-code-link__soon-lead {
+    display: none;
+  }
+}
+@media (max-width: 820px) {
+  .pricing-nav .source-code-link .source-code-link__soon-lead {
+    display: none;
+  }
+}

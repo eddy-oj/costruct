@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="860" viewBox="0 0 2100 860" role="img" aria-labelledby="title desc">
+  <title id="title">Costruct programme atlas dashboard</title>
+  <desc id="desc">A high-resolution portfolio dashboard with programme KPIs, a ninety-day timeline, governance queue, and status signals.</desc>
+  <defs>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080E1A"/>
+      <stop offset="0.58" stop-color="#0C0B0A"/>
+      <stop offset="1" stop-color="#09175F"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#171B26"/>
+      <stop offset="1" stop-color="#100F0D"/>
+    </linearGradient>
+    <linearGradient id="blueBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1734D8"/>
+      <stop offset="1" stop-color="#37D6FF"/>
+    </linearGradient>
+    <linearGradient id="violetBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2647FF"/>
+      <stop offset="1" stop-color="#A48EFF"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#7E90FF" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      text { font-family: "Liberation Sans", Arial, sans-serif; }
+      .eyebrow { fill: #AEB9FF; font-size: 13px; font-weight: 700; letter-spacing: 2.4px; }
+      .label { fill: #A79F90; font-size: 14px; font-weight: 700; letter-spacing: 1.2px; }
+      .small { fill: #A79F90; font-size: 12px; font-weight: 600; }
+      .body { fill: #E9E3D6; font-size: 16px; font-weight: 700; }
+      .metric { fill: #F4F1E8; font-size: 46px; font-weight: 700; letter-spacing: -1px; }
+      .panel { fill: url(#panel); stroke: #332F48; stroke-width: 1.5; }
+      .rule { stroke: #514A66; stroke-opacity: .65; stroke-width: 1; }
+    </style>
+  </defs>
+
+  <rect width="2100" height="860" fill="url(#screen)"/>
+  <rect width="2100" height="860" fill="url(#grid)"/>
+  <path d="M0 0H2100V7H0Z" fill="#2647FF"/>
+  <path d="M0 7H770L640 85H0Z" fill="#2647FF" opacity="0.07"/>
+
+  <!-- Header -->
+  <path d="M34 31V69" stroke="#2647FF" stroke-width="5"/>
+  <text x="54" y="46" fill="#F4F1E8" font-size="26" font-weight="700" letter-spacing="4">PROGRAMME ATLAS</text>
+  <text x="54" y="68" class="eyebrow">GOVERNED PORTFOLIO MISSION CONTROL</text>
+  <g transform="translate(1155 26)">
+    <rect width="168" height="44" rx="6" fill="#2647FF" fill-opacity="0.14" stroke="#2647FF"/>
+    <text x="84" y="28" text-anchor="middle" fill="#F4F1E8" font-size="13" font-weight="700" letter-spacing="1.5">PORTFOLIO</text>
+    <text x="240" y="28" text-anchor="middle" class="label">DELIVERY</text>
+    <text x="400" y="28" text-anchor="middle" class="label">GOVERNANCE</text>
+  </g>
+  <g transform="translate(1841 26)">
+    <circle cx="8" cy="21" r="6" fill="#28C76F" filter="url(#softGlow)"/>
+    <text x="25" y="26" fill="#A4EFC4" font-size="13" font-weight="700" letter-spacing="1.5">LIVE</text>
+    <text x="225" y="26" text-anchor="end" class="label">27 AUG 2026</text>
+  </g>
+
+  <!-- KPI strip -->
+  <g transform="translate(34 92)">
+    <rect class="panel" width="390" height="132" rx="8"/>
+    <rect width="390" height="4" rx="2" fill="#2647FF"/>
+    <text x="24" y="35" class="label">ACTIVE PROGRAMS</text>
+    <text x="24" y="88" class="metric">12</text>
+    <text x="24" y="112" class="small">across 4 workspaces</text>
+    <g transform="translate(307 36)" fill="none" stroke="#7E90FF" stroke-width="4">
+      <path d="M2 58V22L28 8V58M28 58V0L59 13V58M0 58H66"/>
+      <path d="M13 30h5m-5 12h5m22-22h5m-5 12h5m-5 12h5" stroke-width="3"/>
+    </g>
+  </g>
+  <g transform="translate(439 92)">
+    <rect class="panel" width="390" height="132" rx="8"/>
+    <rect width="390" height="4" rx="2" fill="#37D6FF"/>
+    <text x="24" y="35" class="label">MEAN COMPLETION</text>
+    <text x="24" y="88" class="metric">68<tspan font-size="24">%</tspan></text>
+    <text x="24" y="112" class="small">+8% this quarter</text>
+    <g transform="translate(305 31)">
+      <circle cx="38" cy="38" r="31" fill="none" stroke="#332F48" stroke-width="10"/>
+      <circle cx="38" cy="38" r="31" fill="none" stroke="#37D6FF" stroke-width="10" stroke-linecap="round" stroke-dasharray="132 195" transform="rotate(-90 38 38)"/>
+    </g>
+  </g>
+  <g transform="translate(844 92)">
+    <rect class="panel" width="390" height="132" rx="8"/>
+    <rect width="390" height="4" rx="2" fill="#F59E0B"/>
+    <text x="24" y="35" class="label">MILESTONES</text>
+    <text x="24" y="88" class="metric">34</text>
+    <text x="24" y="112" class="small">7 due in 30 days</text>
+    <g transform="translate(306 39)">
+      <path d="M0 40H64M9 20h46" stroke="#514A66" stroke-width="2"/>
+      <rect x="8" y="8" width="12" height="12" transform="rotate(45 14 14)" fill="#F59E0B"/>
+      <rect x="39" y="28" width="12" height="12" transform="rotate(45 45 34)" fill="#FFC85C"/>
+      <circle cx="64" cy="40" r="6" fill="#2647FF"/>
+    </g>
+  </g>
+  <g transform="translate(1249 92)">
+    <rect class="panel" width="390" height="132" rx="8"/>
+    <rect width="390" height="4" rx="2" fill="#FF6B7A"/>
+    <text x="24" y="35" class="label">NEEDS ATTENTION</text>
+    <text x="24" y="88" class="metric" fill="#FF8D9A">3</text>
+    <text x="24" y="112" class="small">2 risks · 1 overdue</text>
+    <path d="M329 37 365 98h-72z" fill="#FF6B7A" fill-opacity="0.14" stroke="#FF6B7A" stroke-width="3"/>
+    <path d="M329 56v20m0 10v2" stroke="#FF8D9A" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(1654 92)">
+    <rect class="panel" width="412" height="132" rx="8"/>
+    <rect width="412" height="4" rx="2" fill="#A48EFF"/>
+    <text x="24" y="35" class="label">AWAITING APPROVAL</text>
+    <text x="24" y="88" class="metric">5</text>
+    <text x="24" y="112" class="small">governed proposals</text>
+    <g transform="translate(328 36)" fill="none" stroke="#A48EFF" stroke-width="3">
+      <path d="M7 0h43l14 14v54H7z"/>
+      <path d="M50 0v15h14M21 33l8 8 17-18M21 55h28"/>
+    </g>
+  </g>
+
+  <!-- Portfolio trajectory -->
+  <g transform="translate(34 244)">
+    <rect class="panel" width="1380" height="500" rx="8"/>
+    <text x="24" y="35" class="eyebrow">PORTFOLIO TRAJECTORY</text>
+    <text x="24" y="61" fill="#F4F1E8" font-size="21" font-weight="700">90-day programme timeline</text>
+    <g transform="translate(1060 20)">
+      <rect width="128" height="36" rx="18" fill="#2647FF" fill-opacity="0.14" stroke="#2647FF"/>
+      <text x="64" y="23" text-anchor="middle" fill="#AEB9FF" font-size="12" font-weight="700">ALL HEALTH</text>
+      <rect x="140" width="110" height="36" rx="18" fill="#171512" stroke="#514A66"/>
+      <text x="195" y="23" text-anchor="middle" class="small">90 DAYS</text>
+    </g>
+    <path d="M0 81H1380" class="rule"/>
+    <path d="M260 81V500" class="rule"/>
+
+    <g transform="translate(286 104)">
+      <text x="0" y="0" class="label">SEP 01</text>
+      <text x="260" y="0" class="label">OCT 01</text>
+      <text x="520" y="0" class="label">NOV 01</text>
+      <text x="780" y="0" class="label">DEC 01</text>
+      <path d="M0 18V375M260 18V375M520 18V375M780 18V375M1040 18V375" stroke="#514A66" stroke-opacity=".45"/>
+      <path d="M650 8V375" stroke="#F59E0B" stroke-width="2" stroke-dasharray="5 6"/>
+      <rect x="611" y="-13" width="78" height="25" rx="12" fill="#472700" stroke="#F59E0B"/>
+      <text x="650" y="4" text-anchor="middle" fill="#FFE0A3" font-size="11" font-weight="700">TODAY</text>
+    </g>
+
+    <g transform="translate(0 132)">
+      <path d="M0 0H1380M0 72H1380M0 144H1380M0 216H1380M0 288H1380M0 360H1380" stroke="#332F48"/>
+      <g transform="translate(22 0)">
+        <circle cx="8" cy="35" r="6" fill="#28C76F"/>
+        <text x="25" y="31" class="body">Northstar</text><text x="25" y="50" class="small">ON TRACK · 76%</text>
+        <circle cx="8" cy="107" r="6" fill="#A48EFF"/>
+        <text x="25" y="103" class="body">Atlas</text><text x="25" y="122" class="small">APPROVAL · 64%</text>
+        <circle cx="8" cy="179" r="6" fill="#F59E0B"/>
+        <text x="25" y="175" class="body">Helix</text><text x="25" y="194" class="small">AT RISK · 48%</text>
+        <circle cx="8" cy="251" r="6" fill="#37D6FF"/>
+        <text x="25" y="247" class="body">Keystone</text><text x="25" y="266" class="small">ON TRACK · 82%</text>
+        <circle cx="8" cy="323" r="6" fill="#7E90FF"/>
+        <text x="25" y="319" class="body">Orbit</text><text x="25" y="338" class="small">PLANNED · 32%</text>
+      </g>
+      <g transform="translate(286 0)">
+        <rect x="32" y="23" width="690" height="24" rx="12" fill="#1734D8" fill-opacity=".28"/>
+        <rect x="32" y="23" width="524" height="24" rx="12" fill="url(#blueBar)"/>
+        <circle cx="556" cy="35" r="7" fill="#B4F1FF"/>
+        <rect x="154" y="95" width="612" height="24" rx="12" fill="#6547DC" fill-opacity=".28"/>
+        <rect x="154" y="95" width="392" height="24" rx="12" fill="url(#violetBar)"/>
+        <rect x="535" y="101" width="12" height="12" transform="rotate(45 541 107)" fill="#F59E0B"/>
+        <rect x="250" y="167" width="624" height="24" rx="12" fill="#472700"/>
+        <rect x="250" y="167" width="301" height="24" rx="12" fill="#D57D00"/>
+        <rect x="541" y="173" width="12" height="12" transform="rotate(45 547 179)" fill="#FF6B7A"/>
+        <rect x="10" y="239" width="942" height="24" rx="12" fill="#073E51"/>
+        <rect x="10" y="239" width="772" height="24" rx="12" fill="url(#blueBar)"/>
+        <circle cx="782" cy="251" r="7" fill="#28C76F"/>
+        <rect x="460" y="311" width="478" height="24" rx="12" fill="#1E164E"/>
+        <rect x="460" y="311" width="154" height="24" rx="12" fill="#6547DC"/>
+        <circle cx="614" cy="323" r="7" fill="#AEB9FF"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Governance rail -->
+  <g transform="translate(1430 244)">
+    <rect class="panel" width="636" height="322" rx="8"/>
+    <text x="24" y="35" class="eyebrow">GOVERNANCE QUEUE</text>
+    <text x="24" y="61" fill="#F4F1E8" font-size="21" font-weight="700">3 decisions need attention</text>
+    <path d="M0 81H636" class="rule"/>
+    <g transform="translate(20 99)">
+      <rect width="596" height="61" rx="7" fill="#171512" stroke="#514A3E"/>
+      <rect width="5" height="61" rx="2" fill="#A48EFF"/>
+      <text x="22" y="25" fill="#C9BCFF" font-size="12" font-weight="700" letter-spacing="1.2">APPROVAL NEEDED</text>
+      <text x="22" y="47" class="body">Atlas interface model</text>
+      <text x="568" y="37" text-anchor="end" class="small">2H</text>
+    </g>
+    <g transform="translate(20 170)">
+      <rect width="596" height="61" rx="7" fill="#171512" stroke="#514A3E"/>
+      <rect width="5" height="61" rx="2" fill="#FF6B7A"/>
+      <text x="22" y="25" fill="#FF8D9A" font-size="12" font-weight="700" letter-spacing="1.2">RISK SIGNAL</text>
+      <text x="22" y="47" class="body">Helix integration gate</text>
+      <text x="568" y="37" text-anchor="end" class="small">1D</text>
+    </g>
+    <g transform="translate(20 241)">
+      <rect width="596" height="61" rx="7" fill="#171512" stroke="#514A3E"/>
+      <rect width="5" height="61" rx="2" fill="#37D6FF"/>
+      <text x="22" y="25" fill="#79E5FF" font-size="12" font-weight="700" letter-spacing="1.2">MODEL REVIEW</text>
+      <text x="22" y="47" class="body">Northstar data domain</text>
+      <text x="568" y="37" text-anchor="end" class="small">FRI</text>
+    </g>
+  </g>
+
+  <!-- Signals -->
+  <g transform="translate(1430 582)">
+    <rect class="panel" width="636" height="162" rx="8"/>
+    <text x="24" y="34" class="eyebrow">PORTFOLIO SIGNALS</text>
+    <g transform="translate(24 54)">
+      <text x="0" y="16" class="label">HEALTH DISTRIBUTION</text>
+      <rect y="35" width="588" height="18" rx="9" fill="#332F28"/>
+      <path d="M0 44a9 9 0 0 1 9-9h351v18H9a9 9 0 0 1-9-9" fill="#28C76F"/>
+      <rect x="360" y="35" width="96" height="18" fill="#F59E0B"/>
+      <rect x="456" y="35" width="58" height="18" fill="#FF6B7A"/>
+      <path d="M514 35h65a9 9 0 0 1 9 9 9 9 0 0 1-9 9h-65z" fill="#7E90FF"/>
+      <g transform="translate(0 78)">
+        <circle cx="5" cy="5" r="5" fill="#28C76F"/><text x="17" y="10" class="small">8 on track</text>
+        <circle cx="154" cy="5" r="5" fill="#F59E0B"/><text x="166" y="10" class="small">2 at risk</text>
+        <circle cx="290" cy="5" r="5" fill="#FF6B7A"/><text x="302" y="10" class="small">1 overdue</text>
+        <circle cx="440" cy="5" r="5" fill="#7E90FF"/><text x="452" y="10" class="small">1 planned</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Footer telemetry -->
+  <g transform="translate(34 775)">
+    <path d="M0 0H2032" class="rule"/>
+    <circle cx="8" cy="41" r="6" fill="#28C76F" filter="url(#softGlow)"/>
+    <text x="25" y="46" fill="#A4EFC4" font-size="13" font-weight="700" letter-spacing="1.8">LIVE PORTFOLIO</text>
+    <text x="1016" y="46" text-anchor="middle" class="label">12 PROGRAMS  •  34 MILESTONES  •  5 APPROVALS</text>
+    <text x="2032" y="46" text-anchor="end" class="label">SYNCED 27 AUG 2026</text>
+  </g>
+</svg>

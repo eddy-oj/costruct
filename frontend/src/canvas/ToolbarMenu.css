@@ -1,0 +1,26 @@
+.selection-toolbar.selection-toolbar--popover { position:fixed; z-index:1000; display:flex; flex-direction:column; align-items:stretch; gap:5px; padding:8px; transform:none; overflow:auto; max-width:calc(100vw - 16px); box-sizing:border-box; backdrop-filter:blur(18px); }
+.selection-toolbar--popover > button { flex:none; width:100%; justify-content:flex-start; white-space:normal; text-align:left; }
+.selection-toolbar--popover label { flex-wrap:wrap; justify-content:flex-start; white-space:normal; }
+.selection-toolbar--popover label > input:not([type=color]),.selection-toolbar--popover label > select { flex:1; min-width:0; }
+.selection-toolbar--popover .selection-toolbar__menu-label { margin:6px 4px 2px; color:#94a3b8; font-size:10px; text-transform:uppercase; letter-spacing:.04em; }
+.selection-toolbar--popover [role=separator] { height:1px; margin:4px 0; background:var(--theme-border-strong,#334155); }
+.selection-toolbar__tool-icon { width:18px; height:18px; flex:none; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
+.node-color-picker__extra { display:grid; gap:8px; padding-top:10px; border-top:1px solid var(--theme-border-strong,#334155); }
+.node-color-picker__extra > strong { font-size:11px; }
+.selection-toolbar__corner-radius { flex-wrap:wrap; }
+.selection-toolbar--popover > strong { margin:4px; font-size:12px; }
+@media (pointer:coarse),(max-width:640px) { .selection-toolbar--popover button,.selection-toolbar--popover input,.selection-toolbar--popover select { min-height:44px; } }
+
+.selection-toolbar--popover button[aria-checked=true] { color:var(--theme-accent-bright,#67e8f9); border-color:var(--theme-primary-strong,#0891b2); background:var(--theme-primary-surface,#164e63); }
+.selection-toolbar--popover button:focus-visible { outline:2px solid var(--theme-accent-bright,#67e8f9); outline-offset:1px; }
+
+.selection-toolbar--colour .node-color-picker__panel { position:static; width:auto; max-width:100%; border:0; padding:3px; box-shadow:none; background:transparent; }
+.toolbar-alignment-options { display:flex; gap:4px; }
+.selection-toolbar .toolbar-alignment-options button { flex:1; flex-direction:column; min-width:0; padding:8px 4px; }
+.toolbar-alignment-options svg { width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; }
+.selection-toolbar__icon-button > svg { width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; }
+@media (max-width:640px) { .selection-toolbar:not(.selection-toolbar--popover) { flex-wrap:wrap; justify-content:center; overflow:visible; } }
+
+.selection-toolbar__icon-button { position:relative; }
+
+.selection-toolbar--popover > button { min-height:34px; font-size:12px; }

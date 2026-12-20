@@ -1,0 +1,8 @@
+.invitation-card > .invitation-eyebrow { margin-bottom:-13px; color:var(--theme-accent-bright); font-size:9px; font-weight:850; letter-spacing:.1em; text-transform:uppercase; }
+.invitation-card h1 { margin-top:0; }
+.invitation-card p strong { color:#dce8f5; text-transform:capitalize; }
+.invitation-card dl { display:grid; gap:8px; margin:0; }
+.invitation-card dl div { display:flex; justify-content:space-between; gap:14px; padding:10px 12px; border:1px solid #293d54; border-radius:8px; background:#08111e; }
+.invitation-card dt { color:#8297ad; font-size:10px; }.invitation-card dd { margin:0; overflow:hidden; color:#d6e2ee; font-size:10px; font-weight:750; text-overflow:ellipsis; white-space:nowrap; }.invitation-card dl div:last-child dd { text-transform:capitalize; }
+.invitation-card .invitation-signed-in { margin:0; color:#8297ad; font-size:10px; text-align:center; }
+.invitation-actions { display:grid; gap:10px; }.invitation-actions > button:not(.primary-button) { padding:8px; border:0; color:var(--theme-accent-bright); background:transparent; font-size:11px; }

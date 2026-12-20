@@ -1,0 +1,15 @@
+.canvas-dbml-notes-tooltip { position:absolute; z-index:27; box-sizing:border-box; width:max-content; max-width:min(420px,calc(100% - 12px)); max-height:min(400px,calc(100% - 12px)); overflow:auto; overscroll-behavior:contain; padding:12px 14px; border:1px solid var(--theme-canvas-label-border); border-radius:7px; color:var(--theme-canvas-text); background:var(--theme-canvas-label); box-shadow:0 10px 28px rgba(0,0,0,.48); font:400 14px/1.5 Archivo,system-ui,sans-serif; white-space:pre-wrap; overflow-wrap:anywhere; pointer-events:auto; }
+.canvas-dbml-notes-tooltip[hidden] { display:none; }
+.canvas-dbml-notes-tooltip__heading { display:block; margin-bottom:8px; font-size:16px; font-weight:700; overflow-wrap:anywhere; }
+.canvas-dbml-notes-tooltip__badges { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:10px; }
+.canvas-dbml-notes-tooltip__badges:empty,.canvas-dbml-notes-tooltip__body:empty { display:none; }
+.canvas-dbml-notes-tooltip__badge { display:inline-flex; align-items:center; gap:6px; min-height:24px; }
+.canvas-dbml-notes-tooltip__icon { display:block; flex:none; width:15px; height:15px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+.canvas-dbml-notes-tooltip__body { display:block; white-space:pre-wrap; }
+.canvas-dbml-relationship-tooltip { position:absolute; z-index:27; width:min(290px,calc(100% - 12px)); display:grid; gap:7px; padding:10px 11px; border:1px solid var(--theme-accent-bright); border-radius:8px; color:var(--theme-canvas-text); background:var(--theme-canvas-label); box-shadow:0 12px 32px rgba(0,0,0,.54); font:650 11px/1.35 Archivo,system-ui,sans-serif; overflow-wrap:anywhere; pointer-events:none; }
+.canvas-dbml-relationship-tooltip[hidden] { display:none; }
+.canvas-dbml-relationship-tooltip > b { color:var(--theme-accent-bright); font-size:12px; }
+.canvas-dbml-relationship-tooltip > div { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:2px 9px; padding-top:6px; border-top:1px solid var(--theme-canvas-label-border); }
+.canvas-dbml-relationship-tooltip span { grid-column:1 / -1; color:var(--theme-canvas-muted); font-size:9px; font-weight:850; letter-spacing:.07em; text-transform:uppercase; }
+.canvas-dbml-relationship-tooltip strong { min-width:0; color:var(--theme-canvas-text); }
+.canvas-dbml-relationship-tooltip code { color:var(--theme-accent-bright); font:700 10px/1.35 Archivo,system-ui,sans-serif; text-align:right; }

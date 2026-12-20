@@ -1,0 +1,13 @@
+# co:struct — https://co-struct.ai
+# Public pages are open to every crawler, including AI assistants. Signed-in
+# workspaces and APIs hold private customer content and are not for crawling.
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /mcp/
+Disallow: /projects
+Disallow: /admin
+Disallow: /invitation
+Disallow: /auth/
+
+Sitemap: https://co-struct.ai/sitemap.xml

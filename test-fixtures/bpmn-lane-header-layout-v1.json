@@ -1,0 +1,9 @@
+[
+  {"title":"Matching Service","railLength":180,"expected":{"width":74,"fontSize":16,"lines":["Matching Service"],"truncated":false}},
+  {"title":"Accounts Payable Operator for Supplier Invoice Exceptions","railLength":150,"expected":{"width":120,"fontSize":12,"lines":["Accounts Payable","Operator for","Supplier Invoice Exc…"],"truncated":true}},
+  {"title":"An exceptionally long external participant responsibility name that cannot fit safely","railLength":64,"expected":{"width":120,"fontSize":12,"lines":["An","except","ionall…"],"truncated":true}},
+  {"title":"Waiver Risk Owner","railLength":180,"expected":{"width":74,"fontSize":16,"lines":["Waiver Risk Owner"],"truncated":false}},
+  {"title":"Independent Client Cell Accounts Payable Operator","railLength":110,"expected":{"width":120,"fontSize":12,"lines":["Independent","Client Cell","Accounts Pay…"],"truncated":true}},
+  {"title":"","railLength":180,"expected":{"width":74,"fontSize":16,"lines":["Lane"],"truncated":false}},
+  {"title":"MW@# narrow iii","railLength":100,"expected":{"width":74,"fontSize":16,"lines":["MW@#","narrow iii"],"truncated":false}}
+]

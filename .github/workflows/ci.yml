@@ -1,0 +1,256 @@
+name: quality-gates
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - name: Install independent Visio reader
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libreoffice-draw
+      - name: Install backend
+        run: python -m pip install -e 'backend[dev]'
+      - name: Install frontend
+        working-directory: frontend
+        run: npm ci
+      - name: Check committed secret patterns
+        run: python scripts/check-secrets.py
+      - name: Test backend
+        working-directory: backend
+        run: pytest -q
+      - name: Rehearse migrations and schema drift
+        working-directory: backend
+        env:
+          DATABASE_URL: sqlite+aiosqlite:////tmp/costruct2-ci.sqlite
+        run: |
+          alembic upgrade head
+          alembic check
+          alembic downgrade f0a1b2c3d4e5
+          alembic upgrade head
+      - name: Test frontend
+        working-directory: frontend
+        run: npm test -- --run
+      - name: Build and enforce route budgets
+        working-directory: frontend
+        run: npm run build
+
+  dependencies:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Audit Python dependencies
+        run: |
+          python -m pip install pip-audit
+          python -m pip install -e backend
+          python -m pip_audit
+      - name: Audit npm dependencies
+        working-directory: frontend
+        run: npm audit --audit-level=high
+
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - name: Install backend
+        run: python -m pip install -e backend
+      - name: Install frontend
+        working-directory: frontend
+        run: npm ci
+      - name: Install Playwright Chromium
+        working-directory: frontend
+        run: npx playwright install --with-deps chromium
+      - name: Run browser, mobile, accessibility, and canvas budgets
+        working-directory: frontend
+        run: npm run test:e2e
+      - name: Upload browser quality evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-quality-evidence
+          path: frontend/test-results
+          if-no-files-found: ignore
+          retention-days: 14
+
+  containers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate production Compose configuration
+        env:
+          COSTRUCT_POSTGRES_PASSWORD: ci-database-password
+          COSTRUCT_DATABASE_URL: postgresql+psycopg://costruct:ci-database-password@database:5432/costruct
+          COSTRUCT_MIGRATION_DATABASE_URL: postgresql+psycopg://costruct:ci-database-password@database:5432/costruct
+          COSTRUCT_AGENT_WORKER_DATABASE_URL: postgresql+psycopg://costruct:ci-database-password@database:5432/costruct
+          COSTRUCT_DATABASE_NAME: costruct
+          COSTRUCT_DATABASE_OWNER_ROLE: costruct
+          COSTRUCT_DATABASE_RUNTIME_ROLE: costruct_app
+          COSTRUCT_DATABASE_EXPECTED_HOST: database
+          COSTRUCT_IMAGE_TAG: ci-test-sha
+          COSTRUCT_BACKEND_IMAGE_DIGEST: sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+          COSTRUCT_FRONTEND_IMAGE_DIGEST: sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+          COSTRUCT_JWT_SECRET: ci-jwt-secret-with-at-least-32-characters
+          COSTRUCT_DATABASE_CONNECTION_SECRET: ci-database-secret-with-at-least-32-characters
+          COSTRUCT_MFA_CREDENTIAL_SECRET: ci-mfa-secret-with-at-least-32-characters
+          COSTRUCT_AI_PROVIDER_CREDENTIAL_SECRET: ci-ai-provider-secret-with-at-least-32-characters
+          COSTRUCT_AGENT_WORKER_SECRET: ci-worker-secret-with-at-least-32-characters
+          COSTRUCT_METRICS_BEARER_TOKEN: ci-metrics-token-with-at-least-32-characters
+          COSTRUCT_OPENAI_API_KEY: ci-openai-key-placeholder
+          COSTRUCT_PUBLIC_ORIGIN: https://costruct.example.com
+          COSTRUCT_ALLOWED_HOSTS: costruct.example.com
+          COSTRUCT_SMTP_HOST: smtp.example.com
+          COSTRUCT_SMTP_FROM_ADDRESS: accounts@costruct.example.com
+          COSTRUCT_STRIPE_SECRET_KEY: sk_live_ci_placeholder
+          COSTRUCT_STRIPE_WEBHOOK_SECRET: whsec_ci_placeholder
+          COSTRUCT_STRIPE_PROFESSIONAL_PRICE_ID: price_ci_placeholder
+        run: |
+          docker compose config --quiet
+          docker compose --file compose.digitalocean.yaml config --quiet
+          sh -n scripts/backup-postgres.sh scripts/restore-postgres.sh
+          sh -n scripts/deploy-digitalocean.sh scripts/publish-digitalocean-images.sh scripts/cutover-digitalocean-nginx.sh
+          python -m py_compile scripts/rotate-production-app-secrets.py
+      - name: Validate Prometheus alert rules
+        run: >-
+          docker run --rm
+          --entrypoint /bin/promtool
+          -v "$PWD/ops/prometheus:/etc/costruct-prometheus:ro"
+          prom/prometheus:v3.5.0
+          check rules /etc/costruct-prometheus/costruct.rules.yml
+      - name: Build API image
+        run: docker build -t costruct-api-ci backend
+      - name: Validate packaged agent worker
+        run: >-
+          docker run --rm
+          -e AGENT_WORKER_SECRET=ci-worker-secret-with-at-least-32-characters
+          -e OPENAI_API_KEY=ci-openai-key-placeholder
+          costruct-api-ci python -m app.agent_worker --check
+      - name: Validate packaged scheduler
+        run: >-
+          docker run --rm
+          -e ENVIRONMENT=production
+          -e SERVICE_ROLE=scheduler
+          -e DATABASE_URL=postgresql+psycopg://costruct:ci-password@database:5432/costruct
+          -e STRIPE_MODE=live
+          -e STRIPE_SECRET_KEY=sk_live_ci_placeholder
+          -e STRIPE_PROFESSIONAL_PRICE_ID=price_ci_placeholder
+          costruct-api-ci python -m app.scheduler --check
+      - name: Build web image
+        run: docker build -t costruct-web-ci frontend
+      - name: Smoke-test web routing
+        run: |
+          docker run --detach --name costruct-web-ci-smoke \
+            --add-host api:127.0.0.1 \
+            --publish 127.0.0.1:18080:8080 \
+            costruct-web-ci
+          trap 'docker rm --force costruct-web-ci-smoke >/dev/null 2>&1 || true' EXIT
+          for attempt in 1 2 3 4 5; do
+            [ "$(curl --silent --output /dev/null --write-out '%{http_code}' http://127.0.0.1:18080/)" = 200 ] && break
+            sleep 1
+          done
+          test "$(curl --silent --output /dev/null --write-out '%{http_code}' http://127.0.0.1:18080/)" = 200
+          test "$(curl --silent --output /dev/null --write-out '%{http_code}' 'http://127.0.0.1:18080/auth/social/complete?return_to=%2Fprojects')" = 200
+          test "$(curl --silent --output /dev/null --write-out '%{content_type}' 'http://127.0.0.1:18080/auth/social/complete?return_to=%2Fprojects')" = text/html
+          test "$(curl --silent --output /dev/null --write-out '%{http_code}' http://127.0.0.1:18080/_allauth/google/login/callback/)" = 404
+
+  postgres-migrations:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_DB: costruct_ci
+          POSTGRES_USER: costruct
+          POSTGRES_PASSWORD: costruct-ci-password
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U costruct -d costruct_ci"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install backend
+        run: python -m pip install -e 'backend[dev]'
+      - name: Upgrade, compare, reverse, and reapply PostgreSQL schema
+        working-directory: backend
+        env:
+          DATABASE_URL: postgresql+psycopg://costruct:costruct-ci-password@localhost:5432/costruct_ci
+        run: |
+          alembic upgrade head
+          alembic check
+          alembic downgrade f0a1b2c3d4e5
+          alembic upgrade head
+      - name: Verify shared MCP and authentication admission on PostgreSQL
+        working-directory: backend
+        env:
+          COSTRUCT_TEST_DATABASE_URL: postgresql+psycopg://costruct:costruct-ci-password@localhost:5432/costruct_ci
+          COSTRUCT_TEST_DATABASE_CONFIRM: reset-test-database
+        run: pytest -q tests/test_mcp_rate_limit.py tests/test_auth_rate_limit.py tests/test_realtime_postgres.py
+      - name: Run bounded PostgreSQL API concurrency gate
+        working-directory: backend
+        env:
+          DATABASE_URL: postgresql+psycopg://costruct:costruct-ci-password@localhost:5432/costruct_ci
+          REALTIME_BACKEND: postgres
+        run: |
+          python -m app.seed
+          python -m uvicorn app.main:app --host 127.0.0.1 --port 8010 >/tmp/costruct-api-load.log 2>&1 &
+          api_pid=$!
+          trap 'kill "$api_pid"' EXIT
+          python - <<'PY'
+          import time
+          import urllib.request
+
+          for attempt in range(60):
+              try:
+                  with urllib.request.urlopen("http://127.0.0.1:8010/api/v1/health/ready", timeout=1) as response:
+                      if response.status == 200:
+                          break
+              except Exception:
+                  if attempt == 59:
+                      raise
+                  time.sleep(0.25)
+          PY
+          python scripts/load_smoke.py \
+            --read-requests 180 \
+            --read-concurrency 12 \
+            --write-cycles 12 \
+            --write-concurrency 4 \
+            --confirm-writes create-and-delete-temporary-boards \
+            --max-error-rate 0 \
+            --max-p95-ms 1000

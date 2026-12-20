@@ -1,0 +1,141 @@
+import { readFile } from 'node:fs/promises'
+import { expect, test, type Locator, type Page } from '@playwright/test'
+
+const processName = 'A purchase approval process with a deliberately long name for the explorer'
+const folderName = 'Approval processes with a deliberately long folder name'
+const boardName = 'An operations board with a deliberately long name for the board picker'
+
+async function expand(button: Locator) {
+  if (await button.getAttribute('aria-expanded') !== 'true') await button.click()
+}
+async function drag(page: Page, source: Locator, destination: Locator) {
+  const dataTransfer = await page.evaluateHandle(() => new DataTransfer())
+  await source.dispatchEvent('dragstart', { dataTransfer })
+  await destination.dispatchEvent('dragover', { dataTransfer })
+  await destination.dispatchEvent('drop', { dataTransfer })
+  await page.locator('#workspace-navigation-drawer').dispatchEvent('dragend', { dataTransfer })
+  await dataTransfer.dispose()
+}
+
+test('BPMN default supports nested folders, process moves, persistence and instant name tooltips', async ({ page }) => {
+  test.setTimeout(90_000)
+  page.setDefaultTimeout(15_000)
+  await page.goto('/login')
+  const authResponse = page.waitForResponse((response) => response.url().endsWith('/auth/login') && response.request().method() === 'POST')
+  await page.getByLabel('Email', { exact: true }).fill('demo@example.com')
+  await page.getByLabel('Password', { exact: true }).fill('demo-password')
+  await page.getByRole('button', { name: 'Sign in', exact: true }).click()
+  const { access_token: token } = await (await authResponse).json()
+  const headers = { Authorization: `Bearer ${token}` }
+  const projectResponse = await page.request.post('/api/v1/projects', { headers, data: { name: `Explorer regression ${Date.now()}`, description: '' } })
+  expect(projectResponse.ok(), await projectResponse.text()).toBeTruthy()
+  const project = await projectResponse.json()
+  const boardResponse = await page.request.post('/api/v1/boards', { headers, data: { project_id: project.id, name: boardName } })
+  expect(boardResponse.ok(), await boardResponse.text()).toBeTruthy()
+  const board = await boardResponse.json()
+  const boardUrl = `/projects/${project.id}/boards/${board.id}`
+  await page.goto(boardUrl)
+  await page.getByRole('button', { name: 'Open project explorer' }).click()
+  const explorer = page.getByRole('complementary', { name: 'Project explorer' })
+  await explorer.getByRole('button', { name: 'Add board or folder' }).click()
+  await page.getByRole('menu', { name: 'Add to Boards' }).getByRole('menuitem', { name: 'New folder' }).click()
+  await page.getByLabel('Folder name', { exact: true }).fill('Board filing regression')
+  await page.getByRole('button', { name: 'Create folder', exact: true }).click()
+  const boardFolder = explorer.getByTestId('board-folder').filter({ hasText: 'Board filing regression' })
+  const boardRow = explorer.locator('.workspace-navigation-board-row').filter({ hasText: boardName })
+  await drag(page, boardRow.locator(':scope > button').first(), boardFolder.locator(':scope > .workspace-navigation-board-folder__heading'))
+  await expect(boardFolder.locator('.workspace-navigation-board-row').filter({ hasText: boardName })).toBeVisible()
+
+  await expand(explorer.getByRole('button', { name: /^Items/ }))
+  const builtin = explorer.locator('[data-folder-id="bpmn-processes"]')
+  const builtinHeader = builtin.locator(':scope > .workspace-navigation-user-folder-header')
+  const builtinButton = builtinHeader.getByRole('button', { name: /^BPMN Processes,/ })
+  await expect(builtinButton).toBeVisible()
+  await builtinButton.click({ button: 'right' })
+  const menu = page.getByRole('menu', { name: 'BPMN Processes actions' })
+  await expect(menu.getByRole('menuitem')).toHaveCount(1)
+  await menu.getByRole('menuitem', { name: 'Add New Folder' }).click()
+  await page.getByLabel('Folder name', { exact: true }).fill(folderName)
+  await page.getByRole('button', { name: 'Create folder', exact: true }).click()
+  const folder = builtin.locator('[data-testid="item-folder"]').filter({ has: page.locator(`b[data-overflow-name="${folderName}"]`) })
+  const folderButton = explorer.getByRole('button', { name: new RegExp(`^${folderName},`) })
+  await expect(folderButton).toBeVisible()
+  await folderButton.click({ button: 'right' })
+  await page.getByRole('menu', { name: `${folderName} actions` }).getByRole('menuitem', { name: 'Add New Folder' }).click()
+  await page.getByLabel('Folder name', { exact: true }).fill('Nested')
+  await page.getByRole('button', { name: 'Create folder', exact: true }).click()
+  await expect(folder.getByRole('button', { name: /^Nested,/ })).toBeVisible()
+
+  const xml = (await readFile('e2e/fixtures/explorer-folder.bpmn', 'utf8')).replace('Dropped approval', processName)
+  const snapshotResponse = await page.request.get(`/api/v1/boards/${board.id}/snapshot`, { headers })
+  expect(snapshotResponse.ok(), await snapshotResponse.text()).toBeTruthy()
+  const currentRevision = (await snapshotResponse.json()).board.revision as number
+  const imported = await page.request.post(`/api/v1/projects/${project.id}/bpmn/import/commit`, { headers, data: {
+    xml, target: { kind: 'new_process' }, destination: { kind: 'current_board', board_id: board.id, expected_board_revision: currentRevision },
+  } })
+  expect(imported.ok(), await imported.text()).toBeTruthy()
+  await page.reload()
+  if (!await explorer.isVisible()) await page.getByRole('button', { name: 'Open project explorer' }).click()
+  await expand(explorer.getByRole('button', { name: /^Items/ }))
+  await expand(builtinButton)
+  const processButton = () => explorer.getByRole('button', { name: new RegExp(`^${processName},`) })
+  await expect(processButton()).toBeVisible()
+  await expand(processButton())
+  await expect(explorer.getByText('Review drop', { exact: true })).toBeVisible()
+  const folderId = await folder.getAttribute('data-folder-id')
+  await drag(page, processButton(), folderButton)
+  await expect(folder.locator('.workspace-navigation-bpmn-directory')).toHaveCount(1)
+  await expect(explorer.locator('.workspace-navigation-bpmn-directory')).toHaveCount(1)
+  await expect(folder.getByText('Review drop', { exact: true })).toBeVisible()
+
+  await explorer.getByRole('button', { name: 'New item folder', exact: true }).click()
+  await page.getByLabel('Folder name', { exact: true }).fill('Operations')
+  await page.getByRole('button', { name: 'Create folder', exact: true }).click()
+  const ordinary = explorer.locator('[data-testid="item-folder"]').filter({ has: page.locator('b[data-overflow-name="Operations"]') })
+  await drag(page, processButton(), ordinary.getByRole('button', { name: /^Operations,/ }))
+  await expect(ordinary.locator('.workspace-navigation-bpmn-directory')).toHaveCount(1)
+  await drag(page, processButton(), builtinButton)
+  await expect(builtin.locator(':scope > .workspace-navigation-item-folder__contents > .workspace-navigation-bpmn-directory')).toHaveCount(1)
+  await expect(explorer.locator('.workspace-navigation-bpmn-directory')).toHaveCount(1)
+
+  // Move an entire folder out of and back into the default root.
+  await drag(page, folderButton, ordinary.getByRole('button', { name: /^Operations,/ }))
+  await expect(ordinary.locator(`[data-folder-id="${folderId}"]`)).toHaveCount(1)
+  await drag(page, folderButton, builtinButton)
+  await expect(builtin.locator(`[data-folder-id="${folderId}"]`)).toHaveCount(1)
+  await page.reload()
+  if (!await explorer.isVisible()) await page.getByRole('button', { name: 'Open project explorer' }).click()
+  await expand(explorer.getByRole('button', { name: /^Items/ }))
+  await expand(builtinButton)
+  await expect(builtin.locator(`[data-folder-id="${folderId}"]`)).toHaveCount(1)
+  await expect(explorer.locator('.workspace-navigation-bpmn-directory')).toHaveCount(1)
+
+  // Actual layout overflow, including the portal escaping the explorer width.
+  const label = folderButton.locator('[data-overflow-name]')
+  expect(await label.evaluate((element) => element.scrollWidth > element.clientWidth)).toBeTruthy()
+  await label.hover()
+  const tooltip = page.getByRole('tooltip')
+  await expect(tooltip).toHaveText(folderName)
+  expect(await tooltip.evaluate((element) => element.closest('#workspace-navigation-drawer'))).toBeNull()
+  await page.keyboard.press('Escape')
+  await expect(tooltip).toHaveCount(0)
+  await processButton().focus()
+  await expect(tooltip).toHaveText(processName)
+  await page.keyboard.press('Escape')
+
+  const boardPicker = page.getByRole('button', { name: `Current page: ${boardName}. Choose a board` })
+  await boardPicker.hover()
+  await expect(tooltip).toHaveText(boardName)
+  await boardPicker.click()
+  const pickerMenu = page.getByRole('menu', { name: 'Boards', exact: true })
+  await pickerMenu.getByRole('menuitem', { name: 'Board filing regression, 1 board, expand folder' }).click()
+  await pickerMenu.getByRole('menuitem', { name: new RegExp(boardName) }).hover()
+  await expect(tooltip).toHaveText(boardName)
+  await page.screenshot({ path: 'test-results/explorer-folder-tooltips.png' })
+  const box = await tooltip.boundingBox()
+  const viewport = page.viewportSize()!
+  expect(box!.x).toBeGreaterThanOrEqual(0)
+  expect(box!.x + box!.width).toBeLessThanOrEqual(viewport.width)
+  await page.keyboard.press('Escape')
+  await expect(tooltip).toHaveCount(0)
+})

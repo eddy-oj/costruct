@@ -1,0 +1,2865 @@
+{
+  "board": {
+    "id": "payroll-fixture",
+    "project_id": "project-fixture",
+    "name": "Payroll fixture",
+    "revision": 1,
+    "layers": [
+      {
+        "id": "layer-0",
+        "name": "Main"
+      }
+    ],
+    "camera": {
+      "focusX": 1400,
+      "focusY": 800,
+      "zoom": 1,
+      "pitch": 1.5707963267948966,
+      "distance": 1000,
+      "panX": 0,
+      "panY": 0,
+      "yaw": 0
+    }
+  },
+  "nodes": [
+    {
+      "node_type": "text",
+      "x": 90.0,
+      "y": 70.0,
+      "width": 1040.0,
+      "height": 64.0,
+      "style": {
+        "fill": "#111315",
+        "fillOpacity": 0,
+        "stroke": "#111315",
+        "strokeOpacity": 0,
+        "textColor": "#73e9ff",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 1,
+      "locked": 1,
+      "hidden": 0,
+      "sort_order": 0,
+      "id": "node-01",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 01",
+        "anchor": "inside",
+        "fontSize": 28,
+        "textAlign": "left"
+      },
+      "payload": {},
+      "revision": 1
+    },
+    {
+      "node_type": "container",
+      "x": 2305.7497899095624,
+      "y": 16.150669320271845,
+      "width": 360.0,
+      "height": 330.0,
+      "style": {
+        "fill": "#171a1e",
+        "fillOpacity": 0.26,
+        "stroke": "#7f8b96",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 14
+      },
+      "layer_index": 0,
+      "lift": 2,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 1,
+      "id": "node-02",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 02",
+        "anchor": "header",
+        "fontSize": 24,
+        "textAlign": "left",
+        "verticalAlign": "top"
+      },
+      "payload": {},
+      "revision": 1
+    },
+    {
+      "node_type": "rect",
+      "x": 2365.7497899095624,
+      "y": 101.15066932027185,
+      "width": 240.0,
+      "height": 54.0,
+      "style": {
+        "fill": "#38372f",
+        "fillOpacity": 0.94,
+        "stroke": "#f5cf4a",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 1,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 2,
+      "id": "node-03",
+      "board_id": "payroll-fixture",
+      "parent_node_id": "node-02",
+      "label": {
+        "text": "Example 03",
+        "anchor": "inside",
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "payload": {},
+      "revision": 1
+    },
+    {
+      "node_type": "rect",
+      "x": 2365.7497899095624,
+      "y": 181.15066932027185,
+      "width": 240.0,
+      "height": 54.0,
+      "style": {
+        "fill": "#197da3",
+        "fillOpacity": 0.94,
+        "stroke": "#66e4ff",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 1,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 3,
+      "id": "node-04",
+      "board_id": "payroll-fixture",
+      "parent_node_id": "node-02",
+      "label": {
+        "text": "Example 04",
+        "anchor": "inside",
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "payload": {},
+      "revision": 1
+    },
+    {
+      "node_type": "rect",
+      "x": 2365.7497899095624,
+      "y": 261.15066932027185,
+      "width": 240.0,
+      "height": 54.0,
+      "style": {
+        "fill": "#9a5b35",
+        "fillOpacity": 0.94,
+        "stroke": "#ffc06b",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 1,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 4,
+      "id": "node-05",
+      "board_id": "payroll-fixture",
+      "parent_node_id": "node-02",
+      "label": {
+        "text": "Example 05",
+        "anchor": "inside",
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "payload": {},
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 90.0,
+      "y": 260.0,
+      "width": 300.0,
+      "height": 66.0,
+      "style": {
+        "fill": "#38372f",
+        "fillOpacity": 0.94,
+        "stroke": "#f5cf4a",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 3,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 5,
+      "id": "node-06",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 06\nExample 06 detail",
+        "anchor": "center",
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u25a4",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 90.0,
+      "y": 350.0,
+      "width": 300.0,
+      "height": 66.0,
+      "style": {
+        "fill": "#38372f",
+        "fillOpacity": 0.94,
+        "stroke": "#f5cf4a",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 4,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 6,
+      "id": "node-07",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 07\nExample 07 detail",
+        "anchor": "center",
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u2713",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 90.0,
+      "y": 440.0,
+      "width": 300.0,
+      "height": 66.0,
+      "style": {
+        "fill": "#38372f",
+        "fillOpacity": 0.94,
+        "stroke": "#f5cf4a",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 5,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 7,
+      "id": "node-08",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 08\nExample 08 detail",
+        "anchor": "center",
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u25c7",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 90.0,
+      "y": 530.0,
+      "width": 300.0,
+      "height": 66.0,
+      "style": {
+        "fill": "#38372f",
+        "fillOpacity": 0.94,
+        "stroke": "#f5cf4a",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 6,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 8,
+      "id": "node-09",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 09\nExample 09 detail",
+        "anchor": "center",
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u25c6",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 90.0,
+      "y": 620.0,
+      "width": 300.0,
+      "height": 66.0,
+      "style": {
+        "fill": "#38372f",
+        "fillOpacity": 0.94,
+        "stroke": "#f5cf4a",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 7,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 9,
+      "id": "node-10",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 10\nExample 10 detail",
+        "anchor": "center",
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u25a4",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 90.0,
+      "y": 730.0,
+      "width": 300.0,
+      "height": 66.0,
+      "style": {
+        "fill": "#38372f",
+        "fillOpacity": 0.94,
+        "stroke": "#f5cf4a",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 8,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 10,
+      "id": "node-11",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 11\nExample 11 detail",
+        "anchor": "center",
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u2713",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 520.0,
+      "y": 300.0,
+      "width": 300.0,
+      "height": 210.0,
+      "style": {
+        "fill": "#197da3",
+        "fillOpacity": 0.94,
+        "stroke": "#66e4ff",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 9,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 11,
+      "id": "node-12",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 12",
+        "anchor": "top",
+        "fontSize": 16,
+        "textAlign": "center",
+        "rotation": 0
+      },
+      "payload": {
+        "icon": "\u25c7",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 535.2001937771785,
+      "y": 590.0,
+      "width": 308.72555785261136,
+      "height": 141.08375681114717,
+      "style": {
+        "fill": "#197da3",
+        "fillOpacity": 0.94,
+        "stroke": "#66e4ff",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 0,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 12,
+      "id": "node-13",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 13",
+        "anchor": "top",
+        "fontSize": 15,
+        "textAlign": "center",
+        "rotation": 0
+      },
+      "payload": {
+        "icon": "\u25c6",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 870.0,
+      "y": 500.0,
+      "width": 240.0,
+      "height": 112.0,
+      "style": {
+        "fill": "#197da3",
+        "fillOpacity": 0.94,
+        "stroke": "#66e4ff",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 10,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 13,
+      "id": "node-14",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 14",
+        "anchor": "center",
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u25a4",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 1120.0,
+      "y": 310.0,
+      "width": 300.0,
+      "height": 180.0,
+      "style": {
+        "fill": "#197da3",
+        "fillOpacity": 0.94,
+        "stroke": "#66e4ff",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 11,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 14,
+      "id": "node-15",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 15\nExample 15 detail\nExample 15 detail\nExample 15 detail",
+        "anchor": "center",
+        "fontSize": 17,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u2713",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "container",
+      "x": 60.0,
+      "y": 835.0,
+      "width": 420.0,
+      "height": 640.0,
+      "style": {
+        "fill": "#171a1e",
+        "fillOpacity": 0.26,
+        "stroke": "#7f8b96",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 14
+      },
+      "layer_index": 0,
+      "lift": 12,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 15,
+      "id": "node-16",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 16",
+        "anchor": "header",
+        "fontSize": 18,
+        "textAlign": "center",
+        "verticalAlign": "top"
+      },
+      "payload": {},
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 180.0,
+      "y": 905.0,
+      "width": 240.0,
+      "height": 54.0,
+      "style": {
+        "fill": "#197da3",
+        "fillOpacity": 0.94,
+        "stroke": "#66e4ff",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 1,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 16,
+      "id": "node-17",
+      "board_id": "payroll-fixture",
+      "parent_node_id": "node-16",
+      "label": {
+        "text": "Example 17",
+        "anchor": "center",
+        "fontSize": 14,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u25c6",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 180.0,
+      "y": 981.0,
+      "width": 240.0,
+      "height": 54.0,
+      "style": {
+        "fill": "#197da3",
+        "fillOpacity": 0.94,
+        "stroke": "#66e4ff",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 1,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 17,
+      "id": "node-18",
+      "board_id": "payroll-fixture",
+      "parent_node_id": "node-16",
+      "label": {
+        "text": "Example 18",
+        "anchor": "center",
+        "fontSize": 14,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u25a4",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 180.0,
+      "y": 1057.0,
+      "width": 240.0,
+      "height": 54.0,
+      "style": {
+        "fill": "#197da3",
+        "fillOpacity": 0.94,
+        "stroke": "#66e4ff",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 1,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 18,
+      "id": "node-19",
+      "board_id": "payroll-fixture",
+      "parent_node_id": "node-16",
+      "label": {
+        "text": "Example 19",
+        "anchor": "center",
+        "fontSize": 14,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u2713",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 180.0,
+      "y": 1133.0,
+      "width": 240.0,
+      "height": 54.0,
+      "style": {
+        "fill": "#197da3",
+        "fillOpacity": 0.94,
+        "stroke": "#66e4ff",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 1,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 19,
+      "id": "node-20",
+      "board_id": "payroll-fixture",
+      "parent_node_id": "node-16",
+      "label": {
+        "text": "Example 20",
+        "anchor": "center",
+        "fontSize": 14,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u25c7",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 180.0,
+      "y": 1209.0,
+      "width": 240.0,
+      "height": 54.0,
+      "style": {
+        "fill": "#197da3",
+        "fillOpacity": 0.94,
+        "stroke": "#66e4ff",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 1,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 20,
+      "id": "node-21",
+      "board_id": "payroll-fixture",
+      "parent_node_id": "node-16",
+      "label": {
+        "text": "Example 21",
+        "anchor": "center",
+        "fontSize": 14,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u25c6",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 180.0,
+      "y": 1285.0,
+      "width": 240.0,
+      "height": 54.0,
+      "style": {
+        "fill": "#197da3",
+        "fillOpacity": 0.94,
+        "stroke": "#66e4ff",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 1,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 21,
+      "id": "node-22",
+      "board_id": "payroll-fixture",
+      "parent_node_id": "node-16",
+      "label": {
+        "text": "Example 22",
+        "anchor": "center",
+        "fontSize": 14,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u25a4",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 180.0,
+      "y": 1361.0,
+      "width": 240.0,
+      "height": 54.0,
+      "style": {
+        "fill": "#197da3",
+        "fillOpacity": 0.94,
+        "stroke": "#66e4ff",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 1,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 22,
+      "id": "node-23",
+      "board_id": "payroll-fixture",
+      "parent_node_id": "node-16",
+      "label": {
+        "text": "Example 23",
+        "anchor": "center",
+        "fontSize": 14,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u2713",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 570.0,
+      "y": 885.0,
+      "width": 270.0,
+      "height": 106.0,
+      "style": {
+        "fill": "#197da3",
+        "fillOpacity": 0.94,
+        "stroke": "#66e4ff",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 13,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 23,
+      "id": "node-24",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 24",
+        "anchor": "center",
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u25c7",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 570.0,
+      "y": 1070.0,
+      "width": 270.0,
+      "height": 106.0,
+      "style": {
+        "fill": "#197da3",
+        "fillOpacity": 0.94,
+        "stroke": "#66e4ff",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 14,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 24,
+      "id": "node-25",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 25",
+        "anchor": "center",
+        "fontSize": 16,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u25c6",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 865.0,
+      "y": 880.0,
+      "width": 280.0,
+      "height": 136.0,
+      "style": {
+        "fill": "#9a5b35",
+        "fillOpacity": 0.94,
+        "stroke": "#ffc06b",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 15,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 25,
+      "id": "node-26",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 26\nExample 26 detail\nExample 26 detail\nExample 26 detail",
+        "anchor": "center",
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u25a4",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 1165.0,
+      "y": 880.0,
+      "width": 260.0,
+      "height": 136.0,
+      "style": {
+        "fill": "#9a5b35",
+        "fillOpacity": 0.94,
+        "stroke": "#ffc06b",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 16,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 26,
+      "id": "node-27",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 27\nExample 27 detail\nExample 27 detail\nExample 27 detail",
+        "anchor": "center",
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u2713",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 1510.0,
+      "y": 300.0,
+      "width": 310.0,
+      "height": 92.0,
+      "style": {
+        "fill": "#38372f",
+        "fillOpacity": 0.94,
+        "stroke": "#f5cf4a",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 17,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 27,
+      "id": "node-28",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 28\nExample 28 detail\nExample 28 detail",
+        "anchor": "center",
+        "fontSize": 16,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u25c7",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 1510.0,
+      "y": 465.0,
+      "width": 310.0,
+      "height": 100.0,
+      "style": {
+        "fill": "#38372f",
+        "fillOpacity": 0.94,
+        "stroke": "#f5cf4a",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 18,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 28,
+      "id": "node-29",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 29\nExample 29 detail\nExample 29 detail",
+        "anchor": "center",
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u25c6",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 1510.0,
+      "y": 630.0,
+      "width": 310.0,
+      "height": 100.0,
+      "style": {
+        "fill": "#38372f",
+        "fillOpacity": 0.94,
+        "stroke": "#f5cf4a",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 19,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 29,
+      "id": "node-30",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 30\nExample 30 detail\nExample 30 detail",
+        "anchor": "center",
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u25a4",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 1510.0,
+      "y": 795.0,
+      "width": 310.0,
+      "height": 92.0,
+      "style": {
+        "fill": "#38372f",
+        "fillOpacity": 0.94,
+        "stroke": "#f5cf4a",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 20,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 30,
+      "id": "node-31",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 31\nExample 31 detail\nExample 31 detail",
+        "anchor": "center",
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u2713",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 1510.0,
+      "y": 960.0,
+      "width": 310.0,
+      "height": 102.0,
+      "style": {
+        "fill": "#38372f",
+        "fillOpacity": 0.94,
+        "stroke": "#f5cf4a",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 21,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 31,
+      "id": "node-32",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 32\nExample 32 detail\nExample 32 detail",
+        "anchor": "center",
+        "fontSize": 14,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u25c7",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 1510.0,
+      "y": 1130.0,
+      "width": 310.0,
+      "height": 96.0,
+      "style": {
+        "fill": "#38372f",
+        "fillOpacity": 0.94,
+        "stroke": "#f5cf4a",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 22,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 32,
+      "id": "node-33",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 33\nExample 33 detail\nExample 33 detail",
+        "anchor": "center",
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u25c6",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 2000.0,
+      "y": 295.0,
+      "width": 300.0,
+      "height": 110.0,
+      "style": {
+        "fill": "#197da3",
+        "fillOpacity": 0.94,
+        "stroke": "#66e4ff",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 23,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 33,
+      "id": "node-34",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 34\nExample 34 detail\nExample 34 detail",
+        "anchor": "center",
+        "fontSize": 14,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u25a4",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 1900.0,
+      "y": 455.0,
+      "width": 300.0,
+      "height": 110.0,
+      "style": {
+        "fill": "#9a5b35",
+        "fillOpacity": 0.94,
+        "stroke": "#ffc06b",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 24,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 34,
+      "id": "node-35",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 35\nExample 35 detail\nExample 35 detail",
+        "anchor": "center",
+        "fontSize": 14,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u2713",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 2300.0,
+      "y": 470.0,
+      "width": 260.0,
+      "height": 86.0,
+      "style": {
+        "fill": "#197da3",
+        "fillOpacity": 0.94,
+        "stroke": "#66e4ff",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 25,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 35,
+      "id": "node-36",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 36\nExample 36 detail",
+        "anchor": "center",
+        "fontSize": 14,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u25c7",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 1900.0,
+      "y": 660.0,
+      "width": 100.0,
+      "height": 66.0,
+      "style": {
+        "fill": "#9a5b35",
+        "fillOpacity": 0.94,
+        "stroke": "#ffc06b",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 26,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 36,
+      "id": "node-37",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 37\nExample 37 detail",
+        "anchor": "center",
+        "fontSize": 13,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u25c6",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 2070.0,
+      "y": 625.0,
+      "width": 300.0,
+      "height": 120.0,
+      "style": {
+        "fill": "#197da3",
+        "fillOpacity": 0.94,
+        "stroke": "#66e4ff",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 27,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 37,
+      "id": "node-38",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 38\nExample 38 detail\nExample 38 detail\nExample 38 detail",
+        "anchor": "center",
+        "fontSize": 14,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u25a4",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 2460.0,
+      "y": 640.0,
+      "width": 190.0,
+      "height": 86.0,
+      "style": {
+        "fill": "#197da3",
+        "fillOpacity": 0.94,
+        "stroke": "#66e4ff",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 28,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 38,
+      "id": "node-39",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 39\nExample 39 detail",
+        "anchor": "center",
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u2713",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 2000.0,
+      "y": 780.0,
+      "width": 520.0,
+      "height": 120.0,
+      "style": {
+        "fill": "#197da3",
+        "fillOpacity": 0.94,
+        "stroke": "#66e4ff",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 29,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 39,
+      "id": "node-40",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 40\nExample 40 detail\nExample 40 detail\nExample 40 detail",
+        "anchor": "center",
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u25c7",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 2590.0,
+      "y": 800.0,
+      "width": 230.0,
+      "height": 92.0,
+      "style": {
+        "fill": "#197da3",
+        "fillOpacity": 0.94,
+        "stroke": "#66e4ff",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 30,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 40,
+      "id": "node-41",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 41\nExample 41 detail\nExample 41 detail",
+        "anchor": "center",
+        "fontSize": 14,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u25c6",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 1910.0,
+      "y": 950.0,
+      "width": 280.0,
+      "height": 100.0,
+      "style": {
+        "fill": "#197da3",
+        "fillOpacity": 0.94,
+        "stroke": "#66e4ff",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 31,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 41,
+      "id": "node-42",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 42\nExample 42 detail\nExample 42 detail",
+        "anchor": "center",
+        "fontSize": 14,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u25a4",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 2240.0,
+      "y": 970.0,
+      "width": 100.0,
+      "height": 66.0,
+      "style": {
+        "fill": "#9a5b35",
+        "fillOpacity": 0.94,
+        "stroke": "#ffc06b",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 32,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 42,
+      "id": "node-43",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 43\nExample 43 detail",
+        "anchor": "center",
+        "fontSize": 13,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u2713",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 2410.0,
+      "y": 945.0,
+      "width": 300.0,
+      "height": 110.0,
+      "style": {
+        "fill": "#197da3",
+        "fillOpacity": 0.94,
+        "stroke": "#66e4ff",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 33,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 43,
+      "id": "node-44",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 44\nExample 44 detail\nExample 44 detail",
+        "anchor": "center",
+        "fontSize": 14,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u25c7",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 2080.0,
+      "y": 1147.0,
+      "width": 100.0,
+      "height": 66.0,
+      "style": {
+        "fill": "#9a5b35",
+        "fillOpacity": 0.94,
+        "stroke": "#ffc06b",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 34,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 44,
+      "id": "node-45",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 45\nExample 45 detail",
+        "anchor": "center",
+        "fontSize": 13,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u25c6",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "icon",
+      "x": 2370.0,
+      "y": 1125.0,
+      "width": 300.0,
+      "height": 110.0,
+      "style": {
+        "fill": "#197da3",
+        "fillOpacity": 0.94,
+        "stroke": "#66e4ff",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 12
+      },
+      "layer_index": 0,
+      "lift": 35,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 45,
+      "id": "node-46",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 46\nExample 46 detail\nExample 46 detail",
+        "anchor": "center",
+        "fontSize": 14,
+        "textAlign": "center"
+      },
+      "payload": {
+        "icon": "\u25a4",
+        "nodeShape": "rounded_rectangle",
+        "modelObjectReference": true
+      },
+      "revision": 1
+    },
+    {
+      "node_type": "rect",
+      "x": 600.0,
+      "y": 1515.0,
+      "width": 1900.0,
+      "height": 72.0,
+      "style": {
+        "fill": "#171a1e",
+        "fillOpacity": 0.55,
+        "stroke": "#7f8b96",
+        "strokeOpacity": 1,
+        "textColor": "#f8fafc",
+        "textColorExplicit": true,
+        "cornerRadius": 10
+      },
+      "layer_index": 0,
+      "lift": 36,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 46,
+      "id": "node-47",
+      "board_id": "payroll-fixture",
+      "parent_node_id": null,
+      "label": {
+        "text": "Example 47",
+        "anchor": "inside",
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "payload": {},
+      "revision": 1
+    },
+    {
+      "node_type": "rect",
+      "x": 597.0126844774738,
+      "y": 658.1489317481077,
+      "width": 197.95684251828663,
+      "height": 65.03845640320696,
+      "style": {
+        "fill": "#0f2740",
+        "fillOpacity": 1,
+        "stroke": "#64748b",
+        "textColor": "#e2e8f0"
+      },
+      "layer_index": 0,
+      "lift": 0,
+      "locked": 0,
+      "hidden": 0,
+      "sort_order": 89,
+      "id": "node-48",
+      "board_id": "payroll-fixture",
+      "parent_node_id": "node-13",
+      "label": {
+        "text": "Example 48\nExample 48 detail",
+        "anchor": "bottom",
+        "fontSize": 16
+      },
+      "payload": {},
+      "revision": 1
+    }
+  ],
+  "edges": [
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.25
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 47,
+      "id": "edge-01",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-06",
+      "target_node_id": "node-12",
+      "style": {
+        "stroke": "#73e9ff",
+        "strokeWidth": 3,
+        "lineStyle": "solid",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.25
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 48,
+      "id": "edge-02",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-07",
+      "target_node_id": "node-12",
+      "style": {
+        "stroke": "#73e9ff",
+        "strokeWidth": 3,
+        "lineStyle": "solid",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.5
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 49,
+      "id": "edge-03",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-08",
+      "target_node_id": "node-12",
+      "style": {
+        "stroke": "#73e9ff",
+        "strokeWidth": 3,
+        "lineStyle": "solid",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.75
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 50,
+      "id": "edge-04",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-09",
+      "target_node_id": "node-12",
+      "style": {
+        "stroke": "#73e9ff",
+        "strokeWidth": 3,
+        "lineStyle": "solid",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.75
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 51,
+      "id": "edge-05",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-10",
+      "target_node_id": "node-12",
+      "style": {
+        "stroke": "#73e9ff",
+        "strokeWidth": 3,
+        "lineStyle": "solid",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.25
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 52,
+      "id": "edge-06",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-11",
+      "target_node_id": "node-26",
+      "style": {
+        "stroke": "#f8d95a",
+        "strokeWidth": 3,
+        "lineStyle": "dashed",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "bottom",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "top",
+        "offset": 0.5
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 53,
+      "id": "edge-07",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-12",
+      "target_node_id": "node-13",
+      "style": {
+        "stroke": "#73e9ff",
+        "strokeWidth": 3,
+        "lineStyle": "solid",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.5
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 54,
+      "id": "edge-08",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-12",
+      "target_node_id": "node-14",
+      "style": {
+        "stroke": "#f8d95a",
+        "strokeWidth": 3,
+        "lineStyle": "dashed",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "top",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "bottom",
+        "offset": 0.5
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 55,
+      "id": "edge-09",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-14",
+      "target_node_id": "node-15",
+      "style": {
+        "stroke": "#f8d95a",
+        "strokeWidth": 3,
+        "lineStyle": "dashed",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "bottom",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "top",
+        "offset": 0.5
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 56,
+      "id": "edge-10",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-14",
+      "target_node_id": "node-26",
+      "style": {
+        "stroke": "#f8d95a",
+        "strokeWidth": 3,
+        "lineStyle": "dashed",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.5
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 57,
+      "id": "edge-11",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-12",
+      "target_node_id": "node-15",
+      "style": {
+        "stroke": "#73e9ff",
+        "strokeWidth": 3,
+        "lineStyle": "solid",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.5
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 58,
+      "id": "edge-12",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-13",
+      "target_node_id": "node-27",
+      "style": {
+        "stroke": "#f8d95a",
+        "strokeWidth": 3,
+        "lineStyle": "dashed",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.25
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 59,
+      "id": "edge-13",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-17",
+      "target_node_id": "node-24",
+      "style": {
+        "stroke": "#73e9ff",
+        "strokeWidth": 3,
+        "lineStyle": "solid",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.25
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 60,
+      "id": "edge-14",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-18",
+      "target_node_id": "node-24",
+      "style": {
+        "stroke": "#73e9ff",
+        "strokeWidth": 3,
+        "lineStyle": "solid",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.75
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 61,
+      "id": "edge-15",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-19",
+      "target_node_id": "node-24",
+      "style": {
+        "stroke": "#73e9ff",
+        "strokeWidth": 3,
+        "lineStyle": "solid",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.75
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 62,
+      "id": "edge-16",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-20",
+      "target_node_id": "node-24",
+      "style": {
+        "stroke": "#73e9ff",
+        "strokeWidth": 3,
+        "lineStyle": "solid",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.25
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 63,
+      "id": "edge-17",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-21",
+      "target_node_id": "node-25",
+      "style": {
+        "stroke": "#73e9ff",
+        "strokeWidth": 3,
+        "lineStyle": "solid",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.75
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 64,
+      "id": "edge-18",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-22",
+      "target_node_id": "node-25",
+      "style": {
+        "stroke": "#73e9ff",
+        "strokeWidth": 3,
+        "lineStyle": "solid",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.75
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 65,
+      "id": "edge-19",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-23",
+      "target_node_id": "node-25",
+      "style": {
+        "stroke": "#73e9ff",
+        "strokeWidth": 3,
+        "lineStyle": "solid",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.5
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 66,
+      "id": "edge-20",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-24",
+      "target_node_id": "node-26",
+      "style": {
+        "stroke": "#f8d95a",
+        "strokeWidth": 3,
+        "lineStyle": "dashed",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.5
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 67,
+      "id": "edge-21",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-25",
+      "target_node_id": "node-26",
+      "style": {
+        "stroke": "#f8d95a",
+        "strokeWidth": 3,
+        "lineStyle": "dashed",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.5
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 68,
+      "id": "edge-22",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-26",
+      "target_node_id": "node-27",
+      "style": {
+        "stroke": "#f8d95a",
+        "strokeWidth": 3,
+        "lineStyle": "dashed",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "top",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "bottom",
+        "offset": 0.5
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 69,
+      "id": "edge-23",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-27",
+      "target_node_id": "node-15",
+      "style": {
+        "stroke": "#f8d95a",
+        "strokeWidth": 3,
+        "lineStyle": "dashed",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.25
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.5
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 70,
+      "id": "edge-24",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-15",
+      "target_node_id": "node-28",
+      "style": {
+        "stroke": "#f8d95a",
+        "strokeWidth": 3,
+        "lineStyle": "dashed",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.5
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 71,
+      "id": "edge-25",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-15",
+      "target_node_id": "node-29",
+      "style": {
+        "stroke": "#f8d95a",
+        "strokeWidth": 3,
+        "lineStyle": "dashed",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.75
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.5
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 72,
+      "id": "edge-26",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-15",
+      "target_node_id": "node-30",
+      "style": {
+        "stroke": "#f8d95a",
+        "strokeWidth": 3,
+        "lineStyle": "dashed",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.75
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.5
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 73,
+      "id": "edge-27",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-15",
+      "target_node_id": "node-31",
+      "style": {
+        "stroke": "#f8d95a",
+        "strokeWidth": 3,
+        "lineStyle": "dashed",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.75
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.5
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 74,
+      "id": "edge-28",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-15",
+      "target_node_id": "node-32",
+      "style": {
+        "stroke": "#f8d95a",
+        "strokeWidth": 3,
+        "lineStyle": "dashed",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.75
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.5
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 75,
+      "id": "edge-29",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-15",
+      "target_node_id": "node-33",
+      "style": {
+        "stroke": "#f8d95a",
+        "strokeWidth": 3,
+        "lineStyle": "dashed",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.5
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 76,
+      "id": "edge-30",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-28",
+      "target_node_id": "node-34",
+      "style": {
+        "stroke": "#f8d95a",
+        "strokeWidth": 3,
+        "lineStyle": "dashed",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.5
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 77,
+      "id": "edge-31",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-29",
+      "target_node_id": "node-35",
+      "style": {
+        "stroke": "#f8d95a",
+        "strokeWidth": 3,
+        "lineStyle": "dashed",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.5
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 78,
+      "id": "edge-32",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-35",
+      "target_node_id": "node-36",
+      "style": {
+        "stroke": "#f8d95a",
+        "strokeWidth": 3,
+        "lineStyle": "dashed",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.5
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 79,
+      "id": "edge-33",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-30",
+      "target_node_id": "node-37",
+      "style": {
+        "stroke": "#f8d95a",
+        "strokeWidth": 3,
+        "lineStyle": "dashed",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.5
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 80,
+      "id": "edge-34",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-37",
+      "target_node_id": "node-38",
+      "style": {
+        "stroke": "#f8d95a",
+        "strokeWidth": 3,
+        "lineStyle": "dashed",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.5
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 81,
+      "id": "edge-35",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-38",
+      "target_node_id": "node-39",
+      "style": {
+        "stroke": "#73e9ff",
+        "strokeWidth": 3,
+        "lineStyle": "solid",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.5
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 82,
+      "id": "edge-36",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-31",
+      "target_node_id": "node-40",
+      "style": {
+        "stroke": "#73e9ff",
+        "strokeWidth": 3,
+        "lineStyle": "solid",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.5
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 83,
+      "id": "edge-37",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-40",
+      "target_node_id": "node-41",
+      "style": {
+        "stroke": "#73e9ff",
+        "strokeWidth": 3,
+        "lineStyle": "solid",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.5
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 84,
+      "id": "edge-38",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-32",
+      "target_node_id": "node-42",
+      "style": {
+        "stroke": "#f8d95a",
+        "strokeWidth": 3,
+        "lineStyle": "dashed",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.5
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 85,
+      "id": "edge-39",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-42",
+      "target_node_id": "node-43",
+      "style": {
+        "stroke": "#f8d95a",
+        "strokeWidth": 3,
+        "lineStyle": "dashed",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.5
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 86,
+      "id": "edge-40",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-43",
+      "target_node_id": "node-44",
+      "style": {
+        "stroke": "#f8d95a",
+        "strokeWidth": 3,
+        "lineStyle": "dashed",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.5
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 87,
+      "id": "edge-41",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-33",
+      "target_node_id": "node-45",
+      "style": {
+        "stroke": "#f8d95a",
+        "strokeWidth": 3,
+        "lineStyle": "dashed",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    },
+    {
+      "source": {
+        "port": "right",
+        "offset": 0.5
+      },
+      "target": {
+        "port": "left",
+        "offset": 0.5
+      },
+      "waypoints": [],
+      "routing": "smoothstep",
+      "directed": 1,
+      "rewirable": 1,
+      "sort_order": 88,
+      "id": "edge-42",
+      "board_id": "payroll-fixture",
+      "source_node_id": "node-45",
+      "target_node_id": "node-46",
+      "style": {
+        "stroke": "#f8d95a",
+        "strokeWidth": 3,
+        "lineStyle": "dashed",
+        "layerIndex": 0
+      },
+      "label": "",
+      "revision": 1
+    }
+  ],
+  "timelinePlacements": [],
+  "timelines": [],
+  "lanes": [],
+  "timelineTasks": [],
+  "timelineDependencies": [],
+  "tasks": [],
+  "assignments": []
+}

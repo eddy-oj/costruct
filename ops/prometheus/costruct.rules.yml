@@ -1,0 +1,117 @@
+groups:
+  - name: costruct-api
+    rules:
+      - alert: CostructApiUnavailable
+        expr: up{job="costruct-api"} == 0
+        for: 2m
+        labels:
+          severity: critical
+        annotations:
+          summary: Costruct API metrics target is unavailable
+          runbook_url: https://costruct.example.com/runbooks/api-unavailable
+
+      - alert: CostructHighApiErrorRate
+        expr: |
+          sum by (job) (rate(costruct_http_requests_total{status_class="5xx"}[5m]))
+          /
+          clamp_min(sum by (job) (rate(costruct_http_requests_total[5m])), 0.001)
+          > 0.05
+        for: 10m
+        labels:
+          severity: critical
+        annotations:
+          summary: Costruct API 5xx rate exceeds 5 percent
+          runbook_url: https://costruct.example.com/runbooks/api-errors
+
+      - alert: CostructHighApiLatency
+        expr: |
+          histogram_quantile(
+            0.95,
+            sum by (job, le) (rate(costruct_http_request_duration_seconds_bucket[5m]))
+          ) > 1
+        for: 10m
+        labels:
+          severity: warning
+        annotations:
+          summary: Costruct API p95 latency exceeds one second
+          runbook_url: https://costruct.example.com/runbooks/api-latency
+
+      - alert: CostructAuthenticationAbuseSpike
+        expr: |
+          sum by (job, operation, scope) (
+            increase(costruct_auth_rate_limit_rejections_total[10m])
+          ) > 25
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: Costruct authentication rate-limit rejections are sustained
+          runbook_url: https://costruct.example.com/runbooks/authentication-abuse
+
+  - name: costruct-operations
+    rules:
+      - alert: CostructAgentQueueWithoutCapacity
+        expr: |
+          costruct_queue_depth{queue="agent_queued"} > 0
+          unless on (job)
+          costruct_worker_capacity{kind="agent"} > 0
+        for: 5m
+        labels:
+          severity: critical
+        annotations:
+          summary: Agent work is queued without online worker capacity
+          runbook_url: https://costruct.example.com/runbooks/agent-capacity
+
+      - alert: CostructBillingReconciliationFailed
+        expr: costruct_queue_depth{queue="billing_failed"} > 0
+        for: 15m
+        labels:
+          severity: critical
+        annotations:
+          summary: Billing webhook reconciliation has unresolved failures
+          runbook_url: https://costruct.example.com/runbooks/billing-reconciliation
+
+      - alert: CostructAIUsageBillingReconciliationRequired
+        expr: costruct_queue_depth{queue="ai_billing_reconciliation"} > 0
+        for: 2m
+        labels:
+          severity: critical
+        annotations:
+          summary: AI provider calls are missing matched customer billing evidence
+          runbook_url: https://costruct.example.com/runbooks/ai-usage-billing-reconciliation
+
+      - alert: CostructAIProviderCostSyncStale
+        expr: costruct_ai_cost_sync_age_seconds > 172800
+        for: 15m
+        labels:
+          severity: warning
+        annotations:
+          summary: AI provider cost evidence has not synchronized for 48 hours
+          runbook_url: https://costruct.example.com/runbooks/ai-provider-cost-sync
+
+      - alert: CostructAIProviderCostDrift
+        expr: costruct_ai_cost_reconciliation_drift == 1
+        for: 30m
+        labels:
+          severity: warning
+        annotations:
+          summary: AI provider reported cost differs from the metered ledger
+          runbook_url: https://costruct.example.com/runbooks/ai-provider-cost-drift
+
+      - alert: CostructAIMonthlyBudgetPressure
+        expr: costruct_ai_monthly_budget_ratio >= 0.8
+        for: 30m
+        labels:
+          severity: warning
+        annotations:
+          summary: Platform AI spend has reached 80 percent of its monthly budget
+          runbook_url: https://costruct.example.com/runbooks/ai-monthly-budget
+
+      - alert: CostructRealtimeDegraded
+        expr: costruct_realtime_state{state=~"degraded|stopped"} == 1
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: Realtime fan-out is degraded or stopped
+          runbook_url: https://costruct.example.com/runbooks/realtime-fanout

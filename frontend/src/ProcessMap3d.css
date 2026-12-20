@@ -1,0 +1,146 @@
+/* ── P1 process map in the editor's 3D camera ───────────────────────────────
+   Camera: pitch 75° (rotateX 15°), focal = 1200 at a 896px board → perspective scales with the board.
+   Tokens stand on 38px pedestals extruded 7×9px toward bottom-right, shadow 10×12 @ .4 (pedestalVisual.ts).
+   1 board px = (100/896)cqw of .bpmn3d. */
+.bpmn3d-fit{width:100%;height:100%;display:grid;place-items:center;container-type:size}
+.bpmn3d{--u:calc(100cqw / 896);position:relative;width:min(94cqw,calc(86cqh * 1.75));aspect-ratio:896/512;container-type:inline-size;perspective:calc(min(94cqw,calc(86cqh * 1.75)) * 1.339);perspective-origin:50% 50%}
+.bpmn3d-world{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(15deg);transform-origin:50% 50%}
+.bpmn3d-world>*{position:absolute;box-sizing:border-box}
+.bpmn3d-lane{border:1px solid #22232a;border-radius:calc(var(--u) * 12);background:#111114}
+.bpmn3d-lane:nth-child(2){background:#0f0f13}
+.bpmn3d-lane strong{position:absolute;left:calc(var(--u) * 12);top:calc(var(--u) * 10);color:#8e94a6;font:700 calc(var(--u) * 10.5)/1.3 Archivo,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.bpmn3d-halt{display:flex;align-items:center;margin:0;padding:0 calc(var(--u) * 10);border:1px solid #6b3b17;border-radius:calc(var(--u) * 8);color:#ffc59a;background:#2a1a0e;font:500 calc(var(--u) * 11)/1.25 Archivo,sans-serif}
+.bpmn3d-edges{inset:0;transform-style:preserve-3d;transform:translateZ(calc(var(--u) * 37))}
+.bpmn3d-edges>*{position:absolute;box-sizing:border-box}
+.bpmn3d-edge{--c:#5b6170}
+.bpmn3d-edge.soft{--c:#7d7869}
+.bpmn3d-edge--h{border-top:2px solid var(--c);transform:translateY(-1px)}
+.bpmn3d-edge--v{border-left:2px solid var(--c);transform:translateX(-1px)}
+.bpmn3d-edge.soft.bpmn3d-edge--h{border-top-style:dashed}.bpmn3d-edge.soft.bpmn3d-edge--v{border-left-style:dashed}
+.bpmn3d-edge:after{content:'';position:absolute;width:0;height:0;border:calc(var(--u) * 5) solid transparent}
+.bpmn3d-edge.head-r:after{right:-2px;top:calc(var(--u) * -5 - 1px);border-right:0;border-left:calc(var(--u) * 8) solid var(--c)}
+.bpmn3d-edge.head-l:after{left:-2px;top:calc(var(--u) * -5 - 1px);border-left:0;border-right:calc(var(--u) * 8) solid var(--c)}
+.bpmn3d-edge.head-d:after{bottom:-2px;left:calc(var(--u) * -5 - 1px);border-bottom:0;border-top:calc(var(--u) * 8) solid var(--c)}
+.bpmn3d-edge.head-u:after{top:-2px;left:calc(var(--u) * -5 - 1px);border-top:0;border-bottom:calc(var(--u) * 8) solid var(--c)}
+.bpmn3d-edge.head-none:after{display:none}
+.bpmn3d-edges small{color:#a9a294;font:500 calc(var(--u) * 11)/1.4 Archivo,sans-serif;white-space:nowrap}
+.bpmn3d-token{--wall:#22242e;display:grid;place-items:center;padding:calc(var(--u) * 6);border:1.5px solid #343743;border-radius:calc(var(--u) * 10);color:#f1ece0;background:#16171d;font:600 calc(var(--u) * 13)/1.25 Archivo,sans-serif;font-style:normal;text-align:center;transform:translateZ(calc(var(--u) * 38));
+  box-shadow:calc(var(--u)*1) calc(var(--u)*1.29) 0 var(--wall),calc(var(--u)*2) calc(var(--u)*2.57) 0 var(--wall),calc(var(--u)*3) calc(var(--u)*3.86) 0 var(--wall),calc(var(--u)*4) calc(var(--u)*5.14) 0 var(--wall),calc(var(--u)*5) calc(var(--u)*6.43) 0 var(--wall),calc(var(--u)*6) calc(var(--u)*7.71) 0 var(--wall),calc(var(--u)*7) calc(var(--u)*9) 0 var(--wall),calc(var(--u)*10) calc(var(--u)*12) 0 rgba(0,0,0,.55)}
+.bpmn3d-token b{display:block;margin-top:calc(var(--u) * 3);font:700 calc(var(--u) * 9)/1.2 Archivo,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.bpmn3d-ai{--wall:#34407e;border-color:#7088ff}.bpmn3d-ai b{color:#7088ff}
+.bpmn3d-gate,.bpmn3d-audit{--wall:#7a4a22;border:1.5px dashed #ff9a4d}.bpmn3d-gate b,.bpmn3d-audit b{color:#ff9a4d}
+.bpmn3d-token>span{position:relative;display:block}.bpmn3d-token .after{position:absolute;left:0;right:0;bottom:0;opacity:0}
+.bpmn3d-event{border-radius:50%;border-color:#7088ff;background:#0c0b0a}
+.bpmn3d-event--end{border:calc(var(--u) * 4) solid #f1ece0}
+.bpmn3d-gateway{padding:0;border:0;border-radius:0;background:none;box-shadow:none;filter:drop-shadow(calc(var(--u)*3) calc(var(--u)*3.9) 0 #1b1e2e) drop-shadow(calc(var(--u)*4) calc(var(--u)*5.1) 0 #1b1e2e) drop-shadow(calc(var(--u)*3) calc(var(--u)*3) 0 rgba(0,0,0,.5))}
+.bpmn3d-gateway span{width:100%;height:100%;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);background:#343a58}
+.bpmn3d-case{left:calc(504% / 8.96);top:calc(432% / 5.12);width:calc(var(--u) * 16);height:calc(var(--u) * 16);margin:calc(var(--u) * -8) 0 0 calc(var(--u) * -8);border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,#7088ff 45%,#2647ff);box-shadow:0 0 calc(var(--u)*18) calc(var(--u)*2) rgba(112,136,255,.7);transform:translateZ(calc(var(--u) * 39))}
+/* ── Motion ──────────────────────────────────────────────────────────────────
+   Shared timeline (by %): case starts 0–30%, halts at Sign-off 30–55%, controls land at 39/46/53%,
+   gate turns green at 55%, case completes by 86%.  Hero = 10s loop; demo Govern beat = one 12s pass. */
+.bpmn3d-pin{position:absolute;display:flex;align-items:center;gap:calc(var(--u)*6);padding:calc(var(--u)*5) calc(var(--u)*10);border-radius:999px;border:1px solid #4fd18b;background:#0f2a1c;color:#bff0d3;font:700 calc(var(--u)*12.5)/1 Archivo,sans-serif;letter-spacing:.04em;white-space:nowrap;box-shadow:0 calc(var(--u)*8) calc(var(--u)*18) rgba(0,0,0,.5);opacity:0;transform:translateZ(calc(var(--u)*70))}
+.bpmn3d-pin i{display:inline-grid;place-items:center;width:calc(var(--u)*15);height:calc(var(--u)*15);border-radius:50%;background:#4fd18b;color:#0b2416;font-style:normal;font-size:calc(var(--u)*10)}
+@property --wall{syntax:'<color>';inherits:true;initial-value:#22242e}
+
+/* Build (demo "Model" beat): steps appear one by one while playing. */
+.public-demo__player.is-playing .bpmn3d--build .bpmn3d-token,.public-demo__player.is-playing .bpmn3d--build .bpmn3d-edge{opacity:.1;animation:bpmn3d-in .35s calc(var(--d,0s) * 1.4) forwards}
+@keyframes bpmn3d-in{to{opacity:1}}
+
+/* Hero loop (10s). */
+.bpmn3d--hero .bpmn3d-case{opacity:0;animation:bpmn3d-case 10s cubic-bezier(.55,0,.45,1) infinite}
+.bpmn3d--hero .bpmn3d-gate,.bpmn3d--hero .bpmn3d-audit{animation:bpmn3d-gate-loop 10s steps(1,end) infinite}
+.bpmn3d--hero .bpmn3d-token .before{animation:bpmn3d-before-loop 10s infinite}
+.bpmn3d--hero .bpmn3d-token .after{color:#4fd18b;animation:bpmn3d-after-loop 10s infinite}
+.bpmn3d--hero .bpmn3d-pin--1{animation:bpmn3d-pin1-loop 10s infinite}.bpmn3d--hero .bpmn3d-pin--2{animation:bpmn3d-pin2-loop 10s infinite}.bpmn3d--hero .bpmn3d-pin--3{animation:bpmn3d-pin3-loop 10s infinite}
+
+/* Govern (demo beat): paused = halted state (case waiting at the gate); playing = one 12s pass that ends governed. */
+.public-demo__player.is-playing .bpmn3d--govern .bpmn3d-case{animation:bpmn3d-case 12s cubic-bezier(.55,0,.45,1) forwards}
+.public-demo__player.is-playing .bpmn3d--govern .bpmn3d-halt{opacity:0;animation:bpmn3d-halt 12s linear forwards}
+.public-demo__player.is-playing .bpmn3d--govern .bpmn3d-gate,.public-demo__player.is-playing .bpmn3d--govern .bpmn3d-audit{animation:bpmn3d-gate-once 12s steps(1,end) forwards}
+.public-demo__player.is-playing .bpmn3d--govern .bpmn3d-token .before{animation:bpmn3d-before-once 12s forwards}
+.public-demo__player.is-playing .bpmn3d--govern .bpmn3d-token .after{color:#4fd18b;animation:bpmn3d-after-once 12s forwards}
+.public-demo__player.is-playing .bpmn3d--govern .bpmn3d-pin--1{animation:bpmn3d-pin1-once 12s forwards}.public-demo__player.is-playing .bpmn3d--govern .bpmn3d-pin--2{animation:bpmn3d-pin2-once 12s forwards}.public-demo__player.is-playing .bpmn3d--govern .bpmn3d-pin--3{animation:bpmn3d-pin3-once 12s forwards}
+
+@keyframes bpmn3d-case{
+  0%{opacity:0;left:calc(72% / 8.96);top:calc(80% / 5.12)}
+  4%{opacity:1;left:calc(72% / 8.96);top:calc(80% / 5.12)}
+  14%{left:calc(400% / 8.96);top:calc(80% / 5.12)}
+  24%{left:calc(400% / 8.96);top:calc(432% / 5.12)}
+  30%,55%{left:calc(504% / 8.96);top:calc(432% / 5.12)}
+  60%{left:calc(592% / 8.96);top:calc(432% / 5.12)}
+  68%{left:calc(592% / 8.96);top:calc(256% / 5.12)}
+  77%{left:calc(784% / 8.96);top:calc(256% / 5.12)}
+  86%{opacity:1;left:calc(784% / 8.96);top:calc(80% / 5.12)}
+  94%,100%{opacity:0;left:calc(784% / 8.96);top:calc(80% / 5.12)}}
+@keyframes bpmn3d-halt{0%,30%{opacity:0}32%,38%{opacity:1}40%,100%{opacity:0}}
+@keyframes bpmn3d-gate-loop{0%{--wall:#7a4a22;border-color:#ff9a4d;border-style:dashed}55%{--wall:#22704a;border-color:#4fd18b;border-style:solid}97%{--wall:#7a4a22;border-color:#ff9a4d;border-style:dashed}}
+@keyframes bpmn3d-gate-once{0%{--wall:#7a4a22;border-color:#ff9a4d;border-style:dashed}55%,100%{--wall:#22704a;border-color:#4fd18b;border-style:solid}}
+@keyframes bpmn3d-before-loop{0%,53%{opacity:1}56%,95%{opacity:0}98%,100%{opacity:1}}
+@keyframes bpmn3d-after-loop{0%,54%{opacity:0}57%,95%{opacity:1}98%,100%{opacity:0}}
+@keyframes bpmn3d-before-once{0%,53%{opacity:1}56%,100%{opacity:0}}
+@keyframes bpmn3d-after-once{0%,54%{opacity:0}57%,100%{opacity:1}}
+@keyframes bpmn3d-pin1-loop{0%,35%{opacity:0;transform:translateZ(calc(var(--u)*140))}39%{opacity:1;transform:translateZ(calc(var(--u)*62))}41%,94%{opacity:1;transform:translateZ(calc(var(--u)*70))}98%,100%{opacity:0;transform:translateZ(calc(var(--u)*70))}}
+@keyframes bpmn3d-pin2-loop{0%,42%{opacity:0;transform:translateZ(calc(var(--u)*140))}46%{opacity:1;transform:translateZ(calc(var(--u)*62))}48%,94%{opacity:1;transform:translateZ(calc(var(--u)*70))}98%,100%{opacity:0;transform:translateZ(calc(var(--u)*70))}}
+@keyframes bpmn3d-pin3-loop{0%,49%{opacity:0;transform:translateZ(calc(var(--u)*140))}53%{opacity:1;transform:translateZ(calc(var(--u)*62))}55%,94%{opacity:1;transform:translateZ(calc(var(--u)*70))}98%,100%{opacity:0;transform:translateZ(calc(var(--u)*70))}}
+@keyframes bpmn3d-pin1-once{0%,35%{opacity:0;transform:translateZ(calc(var(--u)*140))}39%{opacity:1;transform:translateZ(calc(var(--u)*62))}41%,100%{opacity:1;transform:translateZ(calc(var(--u)*70))}}
+@keyframes bpmn3d-pin2-once{0%,42%{opacity:0;transform:translateZ(calc(var(--u)*140))}46%{opacity:1;transform:translateZ(calc(var(--u)*62))}48%,100%{opacity:1;transform:translateZ(calc(var(--u)*70))}}
+@keyframes bpmn3d-pin3-once{0%,49%{opacity:0;transform:translateZ(calc(var(--u)*140))}53%{opacity:1;transform:translateZ(calc(var(--u)*62))}55%,100%{opacity:1;transform:translateZ(calc(var(--u)*70))}}
+
+/* Stepped readiness score + caption (shared). */
+.readiness-steps{position:relative;display:inline-block;flex:0 0 92px;width:92px;height:40px;font:500 38px/40px 'Bodoni Moda',Georgia,serif}
+.readiness-steps b{position:absolute;inset:0;font-weight:500;opacity:0}
+.readiness-steps .s0{color:#ff9a4d;opacity:1}.readiness-steps .s1{color:#ffc25a}.readiness-steps .s2{color:#b9d86a}.readiness-steps .s3{color:#4fd18b}
+.hero-process-plate .readiness-steps .s0{animation:rs0-loop 10s infinite}.hero-process-plate .readiness-steps .s1{animation:rs1 10s infinite}.hero-process-plate .readiness-steps .s2{animation:rs2 10s infinite}.hero-process-plate .readiness-steps .s3{animation:rs3-loop 10s infinite}
+.public-demo__player.is-playing .readiness-steps .s0{animation:rs0-once 12s forwards}.public-demo__player.is-playing .readiness-steps .s1{animation:rs1 12s forwards}.public-demo__player.is-playing .readiness-steps .s2{animation:rs2 12s forwards}.public-demo__player.is-playing .readiness-steps .s3{animation:rs3-once 12s forwards}
+@keyframes rs0-loop{0%,38%{opacity:1}39%,97%{opacity:0}98%,100%{opacity:1}}
+@keyframes rs0-once{0%,38%{opacity:1}39%,100%{opacity:0}}
+@keyframes rs1{0%,38%{opacity:0}39%,45%{opacity:1}46%,100%{opacity:0}}
+@keyframes rs2{0%,45%{opacity:0}46%,52%{opacity:1}53%,100%{opacity:0}}
+@keyframes rs3-loop{0%,52%{opacity:0}53%,96%{opacity:1}97%,100%{opacity:0}}
+@keyframes rs3-once{0%,52%{opacity:0}53%,100%{opacity:1}}
+@keyframes rmeter-loop{0%,38%{width:38%;background:#ff9a4d}39%,45%{width:54%;background:#ffc25a}46%,52%{width:70%;background:#b9d86a}53%,96%{width:86%;background:#4fd18b}100%{width:38%;background:#ff9a4d}}
+@keyframes rmeter-once{0%,38%{width:38%;background:#ff9a4d}39%,45%{width:54%;background:#ffc25a}46%,52%{width:70%;background:#b9d86a}53%,100%{width:86%;background:#4fd18b}}
+
+/* Hero plate */
+.hero-process-plate{margin:0;padding:16px;border:1px solid #2a2c38;border-radius:18px;background:linear-gradient(180deg,#121320,#0d0d12);box-shadow:0 40px 80px rgba(0,0,0,.45),0 0 0 1px rgba(38,71,255,.08),0 0 60px rgba(38,71,255,.12);color:#f1ece0;font-family:Archivo,sans-serif}
+.hero-process-plate>header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:2px 4px 12px;font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+.hero-process-plate>header span{color:#7088ff}.hero-process-plate>header small{color:#6b6f80;font-size:10px}
+.hero-process-plate__prompt{margin:0;padding:11px 13px;border:1px solid #262838;border-radius:10px;background:#0b0b10;font-size:14px;line-height:1.4}
+.hero-process-plate__prompt i{display:inline-block;width:7px;height:14px;margin-left:3px;background:#2647ff;vertical-align:-2px;animation:plate-think 1.1s ease-in-out infinite}
+/* Option D — spotlight: no inner frame; a pool of blue light sits under the board and lanes go slightly translucent so it reads through. */
+.hero-process-plate__map{margin-top:12px;aspect-ratio:896/600;overflow:visible;background:radial-gradient(ellipse 58% 52% at 50% 60%,rgba(38,71,255,.20),rgba(38,71,255,.06) 55%,transparent 75%)}
+.hero-process-plate__map .bpmn3d-lane{background:rgba(17,17,22,.78);border-color:rgba(112,136,255,.16)}.hero-process-plate__map .bpmn3d-lane:nth-child(2){background:rgba(15,15,20,.78)}
+/* Hero legibility: short labels at ~11.6px (tasks) / ~7.4px (tags) when the board is ~500px wide. */
+.hero-process-plate__map .bpmn3d-token{font-size:calc(var(--u) * 21)}
+.hero-process-plate__map .bpmn3d-token b{font-size:calc(var(--u) * 13.5);letter-spacing:.08em}
+.hero-process-plate__map .bpmn3d-lane strong{font-size:calc(var(--u) * 15)}
+.hero-process-plate__map .bpmn3d-edges small{font-size:calc(var(--u) * 14)}
+.hero-process-plate>footer{display:flex;align-items:center;gap:16px;padding:14px 4px 2px}
+.hero-process-plate>footer{display:flex;align-items:center;gap:16px;padding:14px 4px 2px}
+.hero-process-plate>footer>div{flex:1;display:grid;gap:8px}
+.hero-process-plate__caption{position:relative;display:block;height:14px;color:#8e94a6;font-size:10px;font-weight:700;line-height:14px;letter-spacing:.16em;text-transform:uppercase}
+.hero-process-plate__caption span{position:absolute;inset:0;opacity:0;white-space:nowrap}
+.hero-process-plate__caption .c0{animation:cap0 10s infinite}.hero-process-plate__caption .c1{animation:cap1 10s infinite}.hero-process-plate__caption .c2{animation:cap2 10s infinite}.hero-process-plate__caption .c3{animation:cap3 10s infinite}
+@keyframes cap0{0%,29%{opacity:1}31%,97%{opacity:0}99%,100%{opacity:1}}
+@keyframes cap1{0%,29%{opacity:0}31%,35%{opacity:1}37%,100%{opacity:0}}
+@keyframes cap2{0%,35%{opacity:0}37%,54%{opacity:1}56%,100%{opacity:0}}
+@keyframes cap3{0%,54%{opacity:0}56%,96%{opacity:1}98%,100%{opacity:0}}
+.hero-process-plate>footer i{display:block;height:6px;overflow:hidden;border-radius:4px;background:#23242b}
+.hero-process-plate>footer i b{display:block;height:100%;width:38%;border-radius:4px;background:#ff9a4d;animation:rmeter-loop 10s infinite}
+@keyframes plate-think{0%,100%{opacity:.42}50%{opacity:1}}
+
+/* Phones: the status caption is wider than the space beside the score, so let it wrap onto two lines. */
+@media(max-width:520px){
+  .hero-process-plate>footer{gap:12px}
+  .hero-process-plate__caption{height:26px;font-size:9px;line-height:13px;letter-spacing:.12em}
+  .hero-process-plate__caption span{white-space:normal}
+}
+
+/* Reduced motion: show the settled, governed state everywhere. */
+@media(prefers-reduced-motion:reduce){
+  .bpmn3d-fit *,.hero-process-plate *{animation:none!important}
+  .bpmn3d-gate,.bpmn3d-audit{--wall:#22704a;border:1.5px solid #4fd18b!important}.bpmn3d-gate b,.bpmn3d-audit b{color:#4fd18b}
+  .bpmn3d-token .before{opacity:0}.bpmn3d-token .after{opacity:1}.bpmn3d-halt,.bpmn3d-case{display:none}.bpmn3d-pin{opacity:1}
+  .readiness-steps .s0{opacity:0}.readiness-steps .s3{opacity:1}
+  .hero-process-plate__caption .c3{opacity:1}.hero-process-plate>footer i b{width:86%;background:#4fd18b}
+}

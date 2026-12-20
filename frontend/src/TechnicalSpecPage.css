@@ -1,0 +1,43 @@
+.tech-page{height:100%;min-height:100%;overflow-x:clip;overflow-y:auto;color:#15130e;background:#e9e3d6;font-family:'Archivo',sans-serif}
+.tech-hero{color:#f1ece0;background:radial-gradient(ellipse 50% 80% at 85% 10%,rgba(38,71,255,.18),rgba(12,11,10,0) 70%),#0c0b0a}
+.tech-nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px clamp(20px,5vw,72px)}
+.tech-nav>div{display:flex;align-items:center;flex-wrap:wrap;gap:clamp(14px,2.3vw,38px)}
+.tech-nav a{color:#f1ece0;font-size:12.5px;letter-spacing:.04em;text-decoration:none}
+.tech-nav a[aria-current="page"]{text-decoration:underline;text-decoration-color:#2647ff;text-underline-offset:6px}
+.tech-nav button{border:0;color:#f1ece0;background:transparent;font:12.5px 'Archivo',sans-serif;letter-spacing:.04em;cursor:pointer}
+.tech-nav .tech-login{padding:11px 20px;border:1px solid #fff;border-radius:999px}
+.tech-nav .tech-start{padding:11px 20px;border-radius:999px;color:#fff;background:#2647ff}
+.tech-wordmark{color:#f1ece0;font:400 23px/1 'Bodoni Moda',Georgia,serif;letter-spacing:-.01em}
+.tech-wordmark i{color:#2647ff;font-style:normal}
+.tech-hero>header{max-width:1180px;margin:0 auto;padding:clamp(64px,10vh,110px) clamp(20px,5vw,72px)}
+.tech-hero small{color:#8fa0ff;font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase}
+.tech-hero h1{margin:20px 0 0;font:500 clamp(52px,7vw,108px)/.95 'Bodoni Moda',serif}
+.tech-hero h1 em{color:#2647ff}
+.tech-hero p{max-width:600px;margin:28px 0 0;color:#bdb4a3;font-size:17px;line-height:1.6}
+.tech-body{max-width:1180px;margin:0 auto;padding:72px clamp(20px,5vw,72px)}
+.tech-toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-bottom:24px}
+.tech-toolbar>span{color:#5a5144;font-size:10px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+.tech-chips{display:flex;flex-wrap:wrap;gap:8px}
+.tech-chips button{min-height:40px;padding:0 18px;border:1px solid rgba(21,19,14,.3);border-radius:999px;color:#15130e;background:transparent;font:600 13px 'Archivo',sans-serif;cursor:pointer}
+.tech-chips button:hover{border-color:#15130e}
+.tech-chips button.is-active{color:#e9e3d6;background:#15130e;border-color:#15130e}
+.tech-table-wrap{overflow-x:auto;border:1px solid rgba(21,19,14,.16);background:#f5efe2}
+.tech-table{width:100%;min-width:820px;border-collapse:collapse}
+.tech-table thead th{padding:16px 22px;text-align:left;color:#5a5144;background:#efe8da;border-bottom:1px solid rgba(21,19,14,.16);font-size:10px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+.tech-table td,.tech-table tbody th{padding:20px 22px;vertical-align:top;border-top:1px solid rgba(21,19,14,.1);text-align:left}
+.tech-table tbody th{width:26%;color:#15130e;font:500 22px/1.15 'Bodoni Moda',serif}
+.tech-table td{color:#3d372d;font-size:15px;line-height:1.55}
+.tech-table td:nth-child(2){width:17%}
+.tech-std{display:inline-block;padding:3px 9px;border:1px solid rgba(38,71,255,.45);border-radius:999px;color:#2647ff;font:500 11px/15px ui-monospace,SFMono-Regular,Menlo,monospace}
+.tech-table .tech-area{width:13%;color:#5a5144;font-size:10px;font-weight:800;letter-spacing:.18em;line-height:23px;text-transform:uppercase}
+.tech-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:56px}
+.tech-actions button,.tech-actions a{display:inline-flex;align-items:center;min-height:52px;padding:0 30px;border-radius:999px;font:500 15px 'Archivo',sans-serif;text-decoration:none;box-sizing:border-box;cursor:pointer}
+.tech-actions button{border:1px solid #15130e;color:#e9e3d6;background:#15130e}
+.tech-actions a{border:1px solid rgba(21,19,14,.4);color:#15130e}
+.tech-actions a:hover{border-color:#15130e}
+.tech-footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;padding:56px clamp(20px,5vw,72px) 40px;color:#bdb4a3;background:#0c0b0a}
+.tech-footer a{color:#bdb4a3;text-decoration:none}
+.tech-footer nav{display:flex;flex-wrap:wrap;gap:24px;font-size:14px}
+.tech-footer nav a:hover{color:#f1ece0}
+.tech-footer p{flex-basis:100%;display:flex;justify-content:space-between;gap:12px;margin:12px 0 0;padding-top:22px;border-top:1px solid rgba(233,227,214,.16);color:#918878;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+@media(max-width:560px){.tech-nav>div>a{display:none}.tech-footer p{flex-direction:column}}

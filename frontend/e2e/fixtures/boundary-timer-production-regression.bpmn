@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL"
+                  xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI"
+                  xmlns:dc="http://www.omg.org/spec/DD/20100524/DC"
+                  xmlns:di="http://www.omg.org/spec/DD/20100524/DI"
+                  id="Definitions_Boundary_Timer_Regression"
+                  targetNamespace="urn:costruct:test:boundary-timer">
+  <bpmn:process id="Process_Boundary_Timer" name="Boundary timer visual regression" isExecutable="false">
+    <bpmn:startEvent id="Start_Request" name="Request received" />
+    <bpmn:task id="Task_Execute_P2P_001" name="Agent extracts and validates invoice, checks duplicates, prepares the match; it can approve or post" />
+    <bpmn:boundaryEvent id="Event_Provider_Deadline" name="Provider response or Client Approver deadline exceeded" attachedToRef="Task_Execute_P2P_001" cancelActivity="true">
+      <bpmn:timerEventDefinition id="Timer_Provider_Deadline">
+        <bpmn:timeDuration xsi:type="bpmn:tFormalExpression" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">P2D</bpmn:timeDuration>
+      </bpmn:timerEventDefinition>
+    </bpmn:boundaryEvent>
+    <bpmn:task id="Task_Record_Evidence" name="Record deadline, provider status and incomplete-work evidence" />
+    <bpmn:endEvent id="End_Complete" name="Complete" />
+    <bpmn:sequenceFlow id="Flow_Start_Task" sourceRef="Start_Request" targetRef="Task_Execute_P2P_001" />
+    <bpmn:sequenceFlow id="Flow_Task_End" sourceRef="Task_Execute_P2P_001" targetRef="End_Complete" />
+    <bpmn:sequenceFlow id="Flow_Timeout_Evidence" name="Timeout" sourceRef="Event_Provider_Deadline" targetRef="Task_Record_Evidence" />
+    <bpmn:sequenceFlow id="Flow_Evidence_End" sourceRef="Task_Record_Evidence" targetRef="End_Complete" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="Diagram_Boundary_Timer">
+    <bpmndi:BPMNPlane id="Plane_Boundary_Timer" bpmnElement="Process_Boundary_Timer">
+      <bpmndi:BPMNShape id="Shape_Start" bpmnElement="Start_Request"><dc:Bounds x="310" y="620" width="36" height="36" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_Activity" bpmnElement="Task_Execute_P2P_001"><dc:Bounds x="500" y="600" width="250" height="80" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_Deadline" bpmnElement="Event_Provider_Deadline"><dc:Bounds x="546.105555" y="662" width="36" height="36" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_Evidence" bpmnElement="Task_Record_Evidence"><dc:Bounds x="510" y="790" width="250" height="80" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_End" bpmnElement="End_Complete"><dc:Bounds x="900" y="620" width="36" height="36" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Edge_Start_Task" bpmnElement="Flow_Start_Task"><di:waypoint x="346" y="638" /><di:waypoint x="500" y="638" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Task_End" bpmnElement="Flow_Task_End"><di:waypoint x="750" y="638" /><di:waypoint x="900" y="638" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Timeout_Evidence" bpmnElement="Flow_Timeout_Evidence"><di:waypoint x="564.105555" y="698" /><di:waypoint x="564.105555" y="745" /><di:waypoint x="635" y="745" /><di:waypoint x="635" y="790" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Evidence_End" bpmnElement="Flow_Evidence_End"><di:waypoint x="760" y="830" /><di:waypoint x="918" y="830" /><di:waypoint x="918" y="656" /></bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

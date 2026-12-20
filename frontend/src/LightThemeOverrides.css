@@ -1,0 +1,606 @@
+/*
+ * Light-theme compatibility layer for feature surfaces that historically
+ * shipped with local dark colours. Keep this file after styles.css so lazy
+ * feature styles still inherit the application theme consistently.
+ */
+:root[data-theme-mode="light"] {
+  color-scheme: light;
+  --light-overlay: rgba(37, 42, 50, .42);
+  --light-shadow: 0 24px 70px rgba(37, 42, 50, .18);
+  --light-subtle: color-mix(in srgb, var(--theme-panel) 88%, var(--theme-border));
+  --light-accent-subtle: color-mix(in srgb, var(--theme-panel-raised) 88%, var(--theme-primary));
+}
+
+/* Authentication and global branding */
+:root[data-theme-mode="light"] .costruct-wordmark {
+  color: var(--text);
+}
+
+/* Explorer board folders */
+:root[data-theme-mode="light"] .workspace-navigation-board-folder__heading {
+  color: var(--text-secondary);
+  background: var(--theme-panel-raised);
+}
+:root[data-theme-mode="light"] .workspace-navigation-board-folder__title:hover {
+  color: var(--text);
+}
+:root[data-theme-mode="light"] .workspace-navigation-board-folder__heading small {
+  color: var(--muted);
+}
+:root[data-theme-mode="light"] .workspace-navigation-board-folder__contents {
+  border-left-color: var(--theme-border);
+}
+:root[data-theme-mode="light"] .workspace-navigation-board-folder__expander:hover {
+  color: var(--theme-primary-strong);
+}
+
+/* Shared compact dialogs */
+:root[data-theme-mode="light"] .react-dialog-backdrop,
+:root[data-theme-mode="light"] .dialog-backdrop,
+:root[data-theme-mode="light"] .model-explorer-backdrop,
+:root[data-theme-mode="light"] .project-settings-backdrop,
+:root[data-theme-mode="light"] .subscriptions-dialog-backdrop,
+:root[data-theme-mode="light"] .support-backdrop:not(.support-backdrop--floating) {
+  background: var(--light-overlay);
+}
+:root[data-theme-mode="light"] .react-dialog,
+:root[data-theme-mode="light"] .insert-dialog,
+:root[data-theme-mode="light"] .create-item-dialog {
+  border-color: var(--theme-border-strong);
+  color: var(--text-secondary);
+  background: var(--theme-panel-raised);
+  box-shadow: var(--light-shadow);
+}
+:root[data-theme-mode="light"] .react-dialog__header h2,
+:root[data-theme-mode="light"] .insert-dialog h2,
+:root[data-theme-mode="light"] .create-item-dialog > header h2 {
+  color: var(--text);
+}
+:root[data-theme-mode="light"] .react-dialog__header p,
+:root[data-theme-mode="light"] .create-item-dialog > header p {
+  color: var(--muted);
+}
+:root[data-theme-mode="light"] .react-dialog__fields label,
+:root[data-theme-mode="light"] .insert-dialog label {
+  color: var(--text-secondary);
+}
+:root[data-theme-mode="light"] .react-dialog__details {
+  border-color: var(--theme-border-strong);
+  background: var(--theme-panel-raised);
+}
+:root[data-theme-mode="light"] .react-dialog__details h3 { color: var(--text); }
+:root[data-theme-mode="light"] .react-dialog__details ul { color: var(--text-secondary); }
+:root[data-theme-mode="light"] .react-dialog__fields input,
+:root[data-theme-mode="light"] .react-dialog__fields select,
+:root[data-theme-mode="light"] .insert-dialog input,
+:root[data-theme-mode="light"] .insert-dialog textarea {
+  border-color: var(--theme-border-strong);
+  color: var(--text);
+  background: var(--theme-panel-raised);
+  box-shadow: inset 0 1px 2px rgba(37, 42, 50, .08);
+  color-scheme: light;
+}
+:root[data-theme-mode="light"] .react-dialog__fields input::placeholder {
+  color: var(--muted);
+}
+:root[data-theme-mode="light"] .react-dialog__autocomplete-popover,
+:root[data-theme-mode="light"] .react-dialog__choice-tooltip {
+  border-color: var(--theme-border-strong);
+  color: var(--text-secondary);
+  background: var(--theme-panel-raised);
+  box-shadow: var(--light-shadow);
+}
+:root[data-theme-mode="light"] .react-dialog__autocomplete-list [role="option"] {
+  color: var(--text-secondary);
+}
+:root[data-theme-mode="light"] .react-dialog__autocomplete-list [role="option"]:hover,
+:root[data-theme-mode="light"] .react-dialog__autocomplete-list [role="option"].active {
+  color: var(--text);
+  background: var(--panel-hover);
+}
+:root[data-theme-mode="light"] .react-dialog__autocomplete-list p,
+:root[data-theme-mode="light"] .react-dialog__autocomplete-popover > small {
+  color: var(--muted);
+}
+:root[data-theme-mode="light"] .react-dialog__autocomplete-popover > small {
+  border-top-color: var(--theme-border);
+  background: var(--light-subtle);
+}
+:root[data-theme-mode="light"] .react-dialog footer,
+:root[data-theme-mode="light"] .insert-catalog > footer,
+:root[data-theme-mode="light"] .create-item-dialog > footer {
+  border-top-color: var(--theme-border);
+  color: var(--muted);
+  background: var(--light-subtle);
+}
+:root[data-theme-mode="light"] .react-dialog footer button,
+:root[data-theme-mode="light"] .insert-dialog footer button,
+:root[data-theme-mode="light"] .insert-catalog > footer .insert-catalog__create-item,
+:root[data-theme-mode="light"] .insert-catalog > footer .insert-catalog__back,
+:root[data-theme-mode="light"] .create-item-dialog button {
+  border-color: var(--theme-border-strong);
+  color: var(--text-secondary);
+  background: var(--theme-panel-raised);
+}
+:root[data-theme-mode="light"] .react-dialog footer button:hover {
+  border-color: var(--theme-primary);
+  color: var(--text);
+  background: var(--panel-hover);
+}
+
+/* Projects index account menu and slide-over panels */
+:root[data-theme-mode="light"] .projects-home--index {
+  --ph-bone: #252A32;
+  --ph-panel: rgba(255, 255, 255, .98);
+  --ph-panel-raised: #F7F5F0;
+  --ph-line: rgba(37, 42, 50, .14);
+  --ph-line-strong: rgba(37, 42, 50, .24);
+  --ph-muted: #626B78;
+  --ph-subtle: #6B7280;
+  --ph-glass: rgba(255, 255, 255, .92);
+  --ph-glass-strong: rgba(255, 255, 255, .98);
+  --ph-glass-border: rgba(37, 42, 50, .16);
+  --ph-overlay-text: #252A32;
+  --ph-overlay-muted: rgba(37, 42, 50, .7);
+  --ph-overlay-soft: rgba(37, 42, 50, .06);
+  --ph-overlay-accent: #1734D8;
+}
+:root[data-theme-mode="light"] .projects-home--index .projects-home__menu,
+:root[data-theme-mode="light"] .projects-home--index .projects-home__panel {
+  color-scheme: light;
+  box-shadow: var(--light-shadow);
+}
+:root[data-theme-mode="light"] .projects-home--index .projects-home__menu {
+  border-color: var(--theme-border-strong);
+  color: var(--text);
+  background: var(--theme-panel-raised);
+}
+:root[data-theme-mode="light"] .projects-home--index .projects-home__menu > header,
+:root[data-theme-mode="light"] .projects-home--index .projects-home__room-control {
+  border-color: var(--theme-border);
+}
+:root[data-theme-mode="light"] .projects-home--index .projects-home__menu > header small,
+:root[data-theme-mode="light"] .projects-home--index .projects-home__room-control > span,
+:root[data-theme-mode="light"] .projects-home--index .projects-home__room-control > small {
+  color: var(--muted);
+}
+:root[data-theme-mode="light"] .projects-home--index .projects-home__room-control {
+  color: var(--text-secondary);
+}
+:root[data-theme-mode="light"] .projects-home--index .projects-home__room-control select {
+  border-color: var(--theme-border-strong);
+  color: var(--text);
+  background: var(--theme-panel-raised);
+}
+:root[data-theme-mode="light"] .projects-home--index .projects-home__menu-actions button {
+  color: var(--text-secondary);
+}
+:root[data-theme-mode="light"] .projects-home--index .projects-home__menu-actions button:hover {
+  color: var(--text);
+  background: var(--panel-hover);
+}
+:root[data-theme-mode="light"] .projects-home--index .projects-home__panel-header {
+  border-color: var(--theme-border);
+  background: var(--light-subtle);
+}
+:root[data-theme-mode="light"] .projects-home--index .projects-home__panel-identity small,
+:root[data-theme-mode="light"] .projects-home--index .projects-home__section-title p,
+:root[data-theme-mode="light"] .projects-home--index .projects-home__toolbar > div > p,
+:root[data-theme-mode="light"] .projects-home--index .projects-home__risk-strip > div > p,
+:root[data-theme-mode="light"] .projects-home--index .projects-home__synced {
+  color: var(--muted);
+}
+:root[data-theme-mode="light"] .projects-home--index .projects-home__icon-button,
+:root[data-theme-mode="light"] .projects-home--index .projects-home__close-button {
+  color: var(--text-secondary);
+  background: var(--theme-panel-raised);
+}
+:root[data-theme-mode="light"] .projects-home--index .projects-home__close-button kbd {
+  border-color: var(--theme-border);
+  color: var(--muted);
+  background: var(--theme-panel);
+}
+:root[data-theme-mode="light"] .projects-home--index :is(.projects-home__section-title, .projects-home__toolbar, .projects-home__risk-strip) h2,
+:root[data-theme-mode="light"] .projects-home--index .projects-home__empty h3,
+:root[data-theme-mode="light"] .projects-home--index .projects-home__kpis strong,
+:root[data-theme-mode="light"] .projects-home--index .projects-home__project-card h3 {
+  color: var(--text);
+}
+:root[data-theme-mode="light"] .projects-home--index :is(.projects-home__organization-bar, .projects-home__project-card, .projects-home__kpis article, .projects-home__approvals, .projects-home__timeline-shell, .projects-home__deliveries, .projects-home__risk-strip, .projects-home__milestones, .projects-home__empty) {
+  border-color: var(--theme-border);
+  color: var(--text-secondary);
+  background: var(--theme-panel-raised);
+  box-shadow: 0 8px 24px rgba(37, 42, 50, .06);
+}
+:root[data-theme-mode="light"] .projects-home--index :is(.projects-home__organization-bar select, .projects-home__toolbar select, .projects-home__delivery-filters select) {
+  border-color: var(--theme-border-strong);
+  color: var(--text);
+  background: var(--theme-panel-raised);
+  color-scheme: light;
+}
+:root[data-theme-mode="light"] .projects-home--index :is(.projects-home__project-card p, .projects-home__project-card footer, .projects-home__empty p, .projects-home__kpis small, .projects-home__kpis span, .projects-home__approval-grid p, .projects-home__approval-grid small, .projects-home__timeline-head, .projects-home__milestones small, .projects-home__milestones time) {
+  color: var(--muted);
+}
+:root[data-theme-mode="light"] .projects-home--index .projects-home__approval-grid > button {
+  border-color: var(--theme-border);
+  color: var(--text-secondary);
+  background: var(--light-accent-subtle);
+}
+:root[data-theme-mode="light"] .projects-home--index .projects-home__segmented {
+  border-color: var(--theme-border);
+  background: var(--theme-panel);
+}
+:root[data-theme-mode="light"] .projects-home--index .projects-home__timeline-row,
+:root[data-theme-mode="light"] .projects-home--index .projects-home__milestones > button,
+:root[data-theme-mode="light"] .projects-home--index .projects-home__risk-strip button {
+  color: var(--text-secondary);
+}
+
+/* Add-to-canvas catalogue */
+:root[data-theme-mode="light"] .insert-catalog__header,
+:root[data-theme-mode="light"] .insert-catalog__body section + section {
+  border-color: var(--theme-border);
+}
+:root[data-theme-mode="light"] .insert-catalog__header h2,
+:root[data-theme-mode="light"] .insert-catalog__configuration-heading h3,
+:root[data-theme-mode="light"] .insert-catalog__section-heading h3,
+:root[data-theme-mode="light"] .insert-types button strong,
+:root[data-theme-mode="light"] .custom-shape-card strong,
+:root[data-theme-mode="light"] .stock-item-card strong {
+  color: var(--text);
+}
+:root[data-theme-mode="light"] .insert-catalog__header p,
+:root[data-theme-mode="light"] .insert-catalog__configuration-heading p,
+:root[data-theme-mode="light"] .insert-catalog__section-heading span,
+:root[data-theme-mode="light"] .insert-types button small,
+:root[data-theme-mode="light"] .custom-shape-card small,
+:root[data-theme-mode="light"] .stock-item-card small,
+:root[data-theme-mode="light"] .insert-catalog__empty {
+  color: var(--muted);
+}
+:root[data-theme-mode="light"] .insert-catalog__close,
+:root[data-theme-mode="light"] .insert-types button,
+:root[data-theme-mode="light"] .custom-shape-card,
+:root[data-theme-mode="light"] .stock-item-card,
+:root[data-theme-mode="light"] .insert-catalog__configure .bpmn-import-button {
+  border-color: var(--theme-border-strong) !important;
+  color: var(--text-secondary) !important;
+  background: var(--theme-panel-raised) !important;
+}
+:root[data-theme-mode="light"] .insert-types button:hover,
+:root[data-theme-mode="light"] .custom-shape-card:hover,
+:root[data-theme-mode="light"] .stock-item-card:hover,
+:root[data-theme-mode="light"] .insert-catalog__configure .bpmn-import-button:hover {
+  border-color: var(--theme-primary) !important;
+  color: var(--text) !important;
+  background: var(--light-accent-subtle) !important;
+}
+:root[data-theme-mode="light"] .insert-types button.active {
+  border-color: var(--theme-primary) !important;
+  color: var(--theme-primary-strong) !important;
+  background: var(--light-accent-subtle) !important;
+}
+:root[data-theme-mode="light"] .insert-catalog > .insert-catalog__search,
+:root[data-theme-mode="light"] .insert-catalog__configuration-heading,
+:root[data-theme-mode="light"] .insert-catalog__configure .insert-catalog__demo-option {
+  border-color: var(--theme-border);
+  color: var(--text-secondary);
+  background: var(--light-subtle);
+}
+:root[data-theme-mode="light"] .insert-catalog__demo-option strong {
+  color: var(--text);
+}
+:root[data-theme-mode="light"] .insert-catalog__demo-option small {
+  color: var(--muted);
+}
+
+/* Model Explorer */
+:root[data-theme-mode="light"] .model-explorer {
+  border-color: var(--theme-border-strong);
+  color: var(--text);
+  background: var(--theme-panel-raised);
+  box-shadow: var(--light-shadow);
+}
+:root[data-theme-mode="light"] .model-explorer__header,
+:root[data-theme-mode="light"] .model-explorer__help,
+:root[data-theme-mode="light"] .model-explorer__toolbar,
+:root[data-theme-mode="light"] .model-explorer__context-bar,
+:root[data-theme-mode="light"] .model-explorer__filters,
+:root[data-theme-mode="light"] .model-explorer__scope-bar,
+:root[data-theme-mode="light"] .model-explorer__details {
+  border-color: var(--theme-border);
+  background: var(--light-subtle);
+}
+:root[data-theme-mode="light"] .model-explorer__heading h2,
+:root[data-theme-mode="light"] .model-explorer__help strong,
+:root[data-theme-mode="light"] .model-explorer__start h3,
+:root[data-theme-mode="light"] .model-explorer__state h3,
+:root[data-theme-mode="light"] .model-explorer__details > h3,
+:root[data-theme-mode="light"] .model-explorer__details li strong,
+:root[data-theme-mode="light"] .model-explorer__diagram-node strong {
+  color: var(--text);
+}
+:root[data-theme-mode="light"] .model-explorer__heading p,
+:root[data-theme-mode="light"] .model-explorer__help p,
+:root[data-theme-mode="light"] .model-explorer__start > p,
+:root[data-theme-mode="light"] .model-explorer__start > small,
+:root[data-theme-mode="light"] .model-explorer__state p,
+:root[data-theme-mode="light"] .model-explorer__details > p,
+:root[data-theme-mode="light"] .model-explorer__details section > p,
+:root[data-theme-mode="light"] .model-explorer__details li small,
+:root[data-theme-mode="light"] .model-explorer__diagram-node small {
+  color: var(--muted);
+}
+:root[data-theme-mode="light"] .model-explorer__header-actions button,
+:root[data-theme-mode="light"] .model-explorer__filters-button,
+:root[data-theme-mode="light"] .model-explorer__filters button,
+:root[data-theme-mode="light"] .model-explorer__scope-bar button,
+:root[data-theme-mode="light"] .model-explorer__details li button,
+:root[data-theme-mode="light"] .model-explorer__state button {
+  border-color: var(--theme-border-strong);
+  color: var(--text-secondary);
+  background: var(--theme-panel-raised);
+}
+:root[data-theme-mode="light"] .model-explorer__header-actions button:hover,
+:root[data-theme-mode="light"] .model-explorer__header-actions button.is-active,
+:root[data-theme-mode="light"] .model-explorer__context-bar button:hover,
+:root[data-theme-mode="light"] .model-explorer__context-bar button[aria-current="page"] {
+  border-color: var(--theme-primary);
+  color: var(--text);
+  background: var(--light-accent-subtle);
+}
+:root[data-theme-mode="light"] .model-explorer__search input,
+:root[data-theme-mode="light"] .model-explorer__filters select,
+:root[data-theme-mode="light"] .model-explorer__toolbar fieldset {
+  border-color: var(--theme-border-strong);
+  color: var(--text);
+  background: var(--theme-panel-raised);
+  color-scheme: light;
+}
+:root[data-theme-mode="light"] .model-explorer__toolbar fieldset button {
+  color: var(--text-secondary);
+}
+:root[data-theme-mode="light"] .model-explorer__toolbar fieldset button.is-active {
+  color: var(--theme-on-action);
+  background: var(--theme-action);
+}
+:root[data-theme-mode="light"] .model-explorer__suggestions,
+:root[data-theme-mode="light"] .model-explorer__relationship-list section,
+:root[data-theme-mode="light"] .model-explorer__diagram,
+:root[data-theme-mode="light"] .model-explorer__diagram-node {
+  border-color: var(--theme-border-strong);
+  color: var(--text);
+  background: var(--theme-panel-raised);
+  box-shadow: 0 10px 28px rgba(37, 42, 50, .1);
+}
+:root[data-theme-mode="light"] .model-explorer__suggestions button,
+:root[data-theme-mode="light"] .model-explorer__directory button {
+  color: var(--text);
+}
+:root[data-theme-mode="light"] .model-explorer__suggestions button:hover,
+:root[data-theme-mode="light"] .model-explorer__directory button:hover {
+  border-color: var(--theme-primary);
+  background: var(--light-accent-subtle);
+}
+:root[data-theme-mode="light"] .model-explorer__suggestions small,
+:root[data-theme-mode="light"] .model-explorer__directory small {
+  color: var(--muted);
+}
+:root[data-theme-mode="light"] .model-explorer__canvas {
+  background-color: var(--theme-canvas);
+  background-image:
+    linear-gradient(rgb(var(--theme-canvas-rgb) / 0) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(var(--theme-canvas-rgb) / 0) 1px, transparent 1px);
+}
+:root[data-theme-mode="light"] .model-explorer__result-summary {
+  background: color-mix(in srgb, var(--theme-panel-raised) 92%, transparent);
+}
+:root[data-theme-mode="light"] .model-explorer__result-summary span {
+  border-color: var(--theme-border);
+  color: var(--text-secondary);
+  background: var(--theme-panel-raised);
+}
+:root[data-theme-mode="light"] .model-explorer__result-summary span strong {
+  color: var(--text);
+}
+
+/* Documents and MCP access */
+:root[data-theme-mode="light"] .project-documents-dialog,
+:root[data-theme-mode="light"] .mcp-setup {
+  border-color: var(--theme-border-strong);
+  color: var(--text-secondary);
+  background: var(--theme-panel-raised);
+  box-shadow: var(--light-shadow);
+}
+:root[data-theme-mode="light"] .project-documents-dialog > header,
+:root[data-theme-mode="light"] .mcp-setup > header {
+  border-color: var(--theme-border);
+  background: var(--light-subtle);
+}
+:root[data-theme-mode="light"] .project-documents-dialog > header h2,
+:root[data-theme-mode="light"] .mcp-setup > header h2,
+:root[data-theme-mode="light"] .mcp-setup__body h3,
+:root[data-theme-mode="light"] .project-documents-welcome h3 {
+  color: var(--text);
+}
+:root[data-theme-mode="light"] .project-documents-dialog > header p,
+:root[data-theme-mode="light"] .mcp-setup > header p,
+:root[data-theme-mode="light"] .mcp-setup__body section > div:first-child > p,
+:root[data-theme-mode="light"] .project-documents-welcome {
+  color: var(--muted);
+}
+:root[data-theme-mode="light"] .project-documents-layout > aside,
+:root[data-theme-mode="light"] .project-documents-search,
+:root[data-theme-mode="light"] .mcp-setup__body > section {
+  border-color: var(--theme-border);
+  background: var(--light-subtle);
+}
+:root[data-theme-mode="light"] .project-documents-layout aside nav > button,
+:root[data-theme-mode="light"] .project-document-toolbar button,
+:root[data-theme-mode="light"] .project-documents-editor footer button,
+:root[data-theme-mode="light"] .mcp-setup__tokens article,
+:root[data-theme-mode="light"] .project-documents-dialog > header > button,
+:root[data-theme-mode="light"] .mcp-setup > header > button {
+  border-color: var(--theme-border-strong);
+  color: var(--text-secondary);
+  background: var(--theme-panel-raised);
+}
+:root[data-theme-mode="light"] .project-documents-layout aside nav strong,
+:root[data-theme-mode="light"] .mcp-setup__tokens article strong {
+  color: var(--text);
+}
+:root[data-theme-mode="light"] .project-documents-layout aside nav small,
+:root[data-theme-mode="light"] .mcp-setup__tokens article small,
+:root[data-theme-mode="light"] .project-document-toolbar > span {
+  color: var(--muted);
+}
+:root[data-theme-mode="light"] .project-documents-search input,
+:root[data-theme-mode="light"] .project-documents-editor input,
+:root[data-theme-mode="light"] .project-documents-editor select,
+:root[data-theme-mode="light"] .project-documents-editor textarea,
+:root[data-theme-mode="light"] .mcp-setup input,
+:root[data-theme-mode="light"] .mcp-setup select,
+:root[data-theme-mode="light"] .mcp-setup textarea {
+  border-color: var(--theme-border-strong);
+  color: var(--text);
+  background: var(--theme-panel-raised);
+  color-scheme: light;
+}
+:root[data-theme-mode="light"] .project-document-preview,
+:root[data-theme-mode="light"] .mcp-setup__config pre {
+  border-color: var(--theme-border-strong);
+  color: var(--text-secondary);
+  background: var(--light-subtle);
+}
+:root[data-theme-mode="light"] .project-document-preview h1,
+:root[data-theme-mode="light"] .project-document-preview h2,
+:root[data-theme-mode="light"] .project-document-preview h3 {
+  color: var(--text);
+}
+
+/* AI administration */
+:root[data-theme-mode="light"] .project-ai-admin {
+  border-color: var(--theme-border-strong);
+  color: var(--text);
+  background: var(--theme-panel);
+  box-shadow: var(--light-shadow);
+}
+:root[data-theme-mode="light"] .project-ai-admin > header,
+:root[data-theme-mode="light"] .project-ai-admin__status article,
+:root[data-theme-mode="light"] .project-ai-admin__body > section,
+:root[data-theme-mode="light"] .project-ai-policy,
+:root[data-theme-mode="light"] .project-ai-skills > div > article {
+  border-color: var(--theme-border);
+  background: var(--theme-panel-raised);
+}
+:root[data-theme-mode="light"] .project-ai-admin > header p,
+:root[data-theme-mode="light"] .project-ai-admin__status small,
+:root[data-theme-mode="light"] .project-ai-admin__status span,
+:root[data-theme-mode="light"] .project-ai-admin__body header small,
+:root[data-theme-mode="light"] .project-ai-policy > header small,
+:root[data-theme-mode="light"] .project-ai-skills article small,
+:root[data-theme-mode="light"] .project-ai-runs article small,
+:root[data-theme-mode="light"] .project-ai-runs article em {
+  color: var(--muted);
+}
+:root[data-theme-mode="light"] .project-ai-policy input,
+:root[data-theme-mode="light"] .project-ai-policy select,
+:root[data-theme-mode="light"] .project-ai-policy textarea,
+:root[data-theme-mode="light"] .project-ai-skills input,
+:root[data-theme-mode="light"] .project-ai-skills select,
+:root[data-theme-mode="light"] .project-ai-skills textarea {
+  border-color: var(--theme-border-strong);
+  color: var(--text);
+  background: var(--theme-panel-raised);
+  color-scheme: light;
+}
+
+/* Settings, billing, support, and consent */
+:root[data-theme-mode="light"] .project-settings-dialog {
+  box-shadow: var(--light-shadow);
+}
+:root[data-theme-mode="light"] .project-settings-dialog > header,
+:root[data-theme-mode="light"] .project-settings-dialog__layout > nav,
+:root[data-theme-mode="light"] .project-extension-card {
+  border-color: var(--theme-border);
+  background: var(--light-subtle);
+}
+:root[data-theme-mode="light"] .subscriptions-dialog,
+:root[data-theme-mode="light"] .support-dialog {
+  border-color: var(--theme-border-strong);
+  color: var(--text);
+  background: var(--theme-panel-raised);
+  box-shadow: var(--light-shadow);
+  color-scheme: light;
+}
+:root[data-theme-mode="light"] .subscriptions-dialog__header,
+:root[data-theme-mode="light"] .subscriptions-dialog__footer,
+:root[data-theme-mode="light"] .support-dialog > header,
+:root[data-theme-mode="light"] .support-tabs,
+:root[data-theme-mode="light"] .support-cases {
+  border-color: var(--theme-border);
+  background: var(--light-subtle);
+}
+:root[data-theme-mode="light"] .subscriptions-dialog__header p,
+:root[data-theme-mode="light"] .subscriptions-dialog__state,
+:root[data-theme-mode="light"] .subscriptions-dialog__footer,
+:root[data-theme-mode="light"] .support-empty,
+:root[data-theme-mode="light"] .support-case-actions__copy p,
+:root[data-theme-mode="light"] .support-create > header p {
+  color: var(--muted);
+}
+:root[data-theme-mode="light"] .subscriptions-dialog__state strong,
+:root[data-theme-mode="light"] .support-tabs button[aria-current="page"],
+:root[data-theme-mode="light"] .support-case-actions__copy h3,
+:root[data-theme-mode="light"] .support-create h3,
+:root[data-theme-mode="light"] .support-list article strong {
+  color: var(--text);
+}
+:root[data-theme-mode="light"] .subscriptions-dialog__header > button,
+:root[data-theme-mode="light"] .subscriptions-dialog__footer button,
+:root[data-theme-mode="light"] .support-suggestions button,
+:root[data-theme-mode="light"] .support-case-actions__buttons > button,
+:root[data-theme-mode="light"] .support-list article > header button {
+  border-color: var(--theme-border-strong);
+  color: var(--text-secondary);
+  background: var(--theme-panel-raised);
+}
+:root[data-theme-mode="light"] .support-message,
+:root[data-theme-mode="light"] .support-create,
+:root[data-theme-mode="light"] .support-list > article,
+:root[data-theme-mode="light"] .support-case-description {
+  border-color: var(--theme-border);
+  color: var(--text-secondary);
+  background: var(--theme-panel);
+  box-shadow: 0 10px 28px rgba(37, 42, 50, .08);
+}
+:root[data-theme-mode="light"] .support-message p,
+:root[data-theme-mode="light"] .support-list article strong,
+:root[data-theme-mode="light"] .support-case-events li p {
+  color: var(--text);
+}
+:root[data-theme-mode="light"] .support-ask textarea,
+:root[data-theme-mode="light"] .support-create input,
+:root[data-theme-mode="light"] .support-create textarea,
+:root[data-theme-mode="light"] .support-reply textarea {
+  border-color: var(--theme-border-strong);
+  color: var(--text);
+  background: var(--theme-panel-raised);
+}
+:root[data-theme-mode="light"] .privacy-consent {
+  border-color: var(--theme-border-strong);
+  color: var(--text);
+  background: var(--theme-panel-raised);
+  box-shadow: var(--light-shadow);
+}
+:root[data-theme-mode="light"] .privacy-consent p {
+  color: var(--muted);
+}
+:root[data-theme-mode="light"] .privacy-consent strong {
+  color: var(--text);
+}
+:root[data-theme-mode="light"] .privacy-consent button {
+  border-color: var(--theme-border-strong);
+  color: var(--text-secondary);
+  background: var(--theme-panel);
+}

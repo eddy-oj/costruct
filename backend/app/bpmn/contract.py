@@ -1,0 +1,42 @@
+from __future__ import annotations
+
+
+def bpmn_specialist_contract() -> str:
+    """Compact provider contract for a low-credit BPMN specialist turn."""
+
+    return (
+        "BPMN 2.0.2 specialist. Conformance: "
+        "process_modeling_conformance_ready=true and pinned-XSD-valid XML. "
+        "One operation max. create_bpmn_process_v2={board_id,expected_board_revision,document}; revision=current snapshot. "
+        "document={process,pools?,lanes?,nodes?,flows?,messages?,"
+        "correlations?,resources?,performers?,conversations?,conversation_links?,lane_inference?}. process={key,name,primary_participant_name,x?,y?,"
+        "minimum_width?,minimum_height?,view_binding?}. view_binding pairs business_responsibility with business_responsibility, "
+        "or execution_detail with execution_actor. "
+        "Pool={key,name,order?,black_box?}; black-box pools contain no lanes/nodes. "
+        "process is the implicit primary white-box participant; primary_participant_name is required WHO and must differ from the process name. Omit pools for one process. Other pools default black_box=true. "
+        "Lane={key,name,pool_key?,parent_lane_key?,role?,order?}. "
+        "Node={key,node_type,name,lane_key?,pool_key?,role?,rank?,task_type?,gateway_type?,"
+        "event_definition?,event_behavior?,event_reference?,event_expression?,timer_expression_type?,parent_subprocess_key?,"
+        "attached_to_key?,cancel_activity?,called_element?,io_owner_key?,"
+        "loop_characteristic?,is_for_compensation?,is_ad_hoc?,is_transaction?,triggered_by_event?,data_state?,collection?,capacity?,"
+        "category_value?,agent_binding?}. Agent binding v2 records mode, executor, stable capability, optional exact release, accountable role, "
+        "classification, authority, tools/actions, review, takeover, failure, IO, citations, evidence and state. Put AI work in its accountable "
+        "human lane for business views; agent lanes are execution-detail only. "
+        "node_type=bpmnStartEvent|bpmnTask|bpmnSubProcess|bpmnCallActivity|bpmnIntermediateEvent|"
+        "bpmnBoundaryEvent|bpmnEndEvent|bpmnGateway|bpmnDataObject|bpmnDataStore|bpmnDataInput|bpmnDataOutput|bpmnAnnotation|"
+        "bpmnGroup. task_type=task|userTask|serviceTask|manualTask|scriptTask|businessRuleTask|sendTask|receiveTask. "
+        "Omit inapplicable and empty fields. event_behavior=catch|throw. "
+        "gateway_type=exclusive|parallel|inclusive|event_based|complex. loop_characteristic=none|standard|multi_instance_parallel|"
+        "multi_instance_sequential. Flow={key,source_key,target_key,flow_kind?,name?,condition?,is_default?,association_direction?,activity_item_key?}; "
+        "flow_kind=sequence|message|association|data_input|data_output. Sequence flow must remain within one participant and subprocess "
+        "scope; message crosses participants. IO uses bpmnDataInput/Output with io_owner_key and activity_item_key. Boundary events need "
+        "attached_to_key; conditional events need event_expression; subprocess children use parent_subprocess_key. "
+        "Roles are people/teams, not process phases. Unless ownership/swimlanes "
+        "were requested, omit roles/lanes and set lane_inference.enabled=false. Routing=smoothstep. Ordinary create: left-to-right main spine, "
+        "at most 14 nodes/18 flows. Rejoin each branch at a nearby explicit merge gateway; no long fan-in, exception loops, "
+        "duplicate endpoint flows, or duplicate resolution paths. "
+        "patch_bpmn_process payload={board_id,process_id,expected_board_revision,process?,lane_inference?,upsert_pools?,upsert_lanes?,"
+        "upsert_nodes?,upsert_flows?,upsert_messages?,upsert_correlations?,upsert_resources?,upsert_performers?,upsert_conversations?,"
+        "upsert_conversation_links?,upsert_semantic_extensions?,upsert_native_attribute_bindings?,remove?}. Use exact semantic keys; never "
+        "remove and upsert one key. remove supports matching *_keys lists and cascade; extensions are context-checked XML."
+    )
